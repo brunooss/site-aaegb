@@ -74,7 +74,7 @@ export function ParticipationModal({ activeType, onClose }: Props) {
             </div>
 
             <a
-              href="mailto:contato@aaegb.org?subject=Quero%20ser%20Mantenedor%20Recorrente"
+              href="mailto:aaegbbetelcacine@gmail.com?subject=Quero%20ser%20Mantenedor%20Recorrente"
               className="button primary full-width"
             >
               {t('modals.maintainer.cta')}
@@ -263,7 +263,7 @@ export function ParticipationModal({ activeType, onClose }: Props) {
             </div>
 
             <a
-              href="mailto:contato@aaegb.org?subject=Kit%20de%20Mobilizacao%20Igreja"
+              href="mailto:aaegbbetelcacine@gmail.com?subject=Kit%20de%20Mobilizacao%20Igreja"
               className="button primary full-width"
             >
               {t('modals.mobilize.cta')}

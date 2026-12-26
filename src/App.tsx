@@ -6,13 +6,16 @@ import { InteractiveMap } from './components/InteractiveMap'
 import { Testimonials } from './components/Testimonials'
 import { ImpactCounters } from './components/ImpactCounters'
 import { PillarsSection } from './components/PillarsSection'
+import { AboutSection } from './components/AboutSection'
+import { MoreProjects } from './components/MoreProjects'
+import { VolunteerGuide } from './components/VolunteerGuide'
 import { PartnersSection } from './components/PartnersSection'
 import { ParticipationModal, ParticipationType } from './components/ParticipationModal'
 import { Footer } from './components/Footer'
 
 const IMPACT_STATS = [
   { value: '845', key: 'stats.students' },
-  { value: '28', key: 'stats.years' },
+  { value: '29', key: 'stats.years' },
   { value: '91', key: 'stats.villages' },
   { value: '20', key: 'stats.families' },
 ]
@@ -106,6 +109,7 @@ function App() {
           className={`header-nav ${isMobileMenuOpen ? 'mobile-open' : ''}`}
           aria-label="Navegação principal"
         >
+          <a href="#quem-somos" onClick={closeMenu}>{t('nav.about')}</a>
           <a href="#projetos" onClick={closeMenu}>{t('nav.projects')}</a>
           <a href="#impacto" onClick={closeMenu}>{t('nav.impact')}</a>
           <a href="#transparencia" onClick={closeMenu}>{t('nav.transparency')}</a>
@@ -161,6 +165,9 @@ function App() {
           </div>
         </section>
 
+        {/* Who We Are: history, areas and values */}
+        <AboutSection />
+
         {/* Detailed Impact Counters & Cost per Student */}
         <ImpactCounters />
 
@@ -176,6 +183,7 @@ function App() {
           </div>
 
           <ProjectCarousel />
+          <MoreProjects />
         </section>
 
         {/* Interactive Territory Map Section */}
@@ -261,6 +269,9 @@ function App() {
 
         {/* International Partners & Countries Network */}
         <PartnersSection />
+
+        {/* Volunteer opportunities, requirements and travel guidance */}
+        <VolunteerGuide />
 
         {/* How to Participate Section */}
         <section className="section" id="participar">

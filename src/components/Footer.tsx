@@ -29,6 +29,7 @@ export function Footer() {
         <div className="footer-nav-col">
           <h4>{t('footer.links_title')}</h4>
           <ul>
+            <li><a href="#quem-somos">{t('nav.about')}</a></li>
             <li><a href="#projetos">{t('nav.projects')}</a></li>
             <li><a href="#impacto">{t('nav.impact')}</a></li>
             <li><a href="#transparencia">{t('nav.transparency')}</a></li>

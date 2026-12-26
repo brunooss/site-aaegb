@@ -1,12 +1,13 @@
 {
   "nav": {
+    "about": "About us",
     "projects": "Projects",
     "impact": "2025/2026 Impact",
     "transparency": "Transparency",
     "partner": "Become a partner"
   },
   "hero": {
-    "kicker": "Cacine · Guinea-Bissau · Founded in 1997 (28 Years)",
+    "kicker": "Cacine · Guinea-Bissau · Founded in 1997 (29 Years)",
     "h1_line1": "We are a platform for",
     "h1_line2": "community development.",
     "lead_before": "In the 2025/2026 school year, Escola Betel served ",
@@ -15,6 +16,62 @@
     "cta_primary": "Volunteer in the field",
     "cta_secondary": "See our projects ↓"
   },
+  "about": {
+    "eyebrow": "About us",
+    "h2": "Friends of Education in Guinea-Bissau",
+    "p": "AAEGB is a non-profit association of volunteers with an educational, social and philanthropic purpose, based in the village of Cacine, Tombali Region. It promotes education, especially for girls, and trains teachers so they can bring sustainable development to their communities.",
+    "history_title": "Our history",
+    "milestones": [
+      {
+        "year": "1996",
+        "text": "teacher José Valberto Teixeira Oliveira arrives in Cacine and, with the local community and friends from Brazil, begins building the school."
+      },
+      {
+        "year": "1997",
+        "text": "Escola Betel opens on 17 October."
+      },
+      {
+        "year": "2009",
+        "text": "the Régulo Tcherno Camará Library is handed over to the community on 13 November."
+      },
+      {
+        "year": "2010",
+        "text": "AAEGB is constituted by notarial deed on 12 November."
+      },
+      {
+        "year": "2013",
+        "text": "the statutes are published in Guinea-Bissau's Official Bulletin no. 9 of 4 March."
+      },
+      {
+        "year": "2015",
+        "text": "Voice of Peace Radio starts broadcasting in March."
+      },
+      {
+        "year": "2016",
+        "text": "the Student House is completed with help from friends in Hungary and Sweden."
+      }
+    ],
+    "areas_title": "What we do",
+    "areas": [
+      "Creating schools and community libraries",
+      "Teacher training",
+      "Teaching materials for schools",
+      "Training health and education workers",
+      "Preventive and dental health",
+      "Community radio",
+      "Support for small businesses",
+      "Care for the ecosystem"
+    ],
+    "values_title": "Our values",
+    "values": [
+      "Love for others",
+      "Mutual respect",
+      "Honesty",
+      "Solidarity",
+      "Equity",
+      "Social justice"
+    ]
+  },
   "stats": {
     "students": "Students in 2025/2026 (704 Passed)",
     "years": "Years of Escola Betel (Since 1997)",
@@ -22,6 +79,7 @@
     "families": "Student House Boarding Capacity"
   },
   "partners": {
+    "also": "Also listed as partners on AAEGB's website:",
     "eyebrow": "International Solidarity & Volunteering Network",
     "h2": "Partners United for Cacine",
     "p": "The AAEGB mission is driven by sending qualified volunteers, knowledge transfer, and partnerships such as Ser Mais Valia and international allies.",
@@ -34,11 +92,36 @@
   },
   "projects": {
     "school": { "title": "Escola Betel (3 Shifts)", "text": "845 students served from Kindergarten to High School (12th Grade). 704 students passed in the 2025/2026 school year." },
-    "housing": { "title": "Student House (Boarding)", "text": "20 boarding spots for vulnerable students from distant villages, with tutoring, housing, and meals." },
+    "housing": { "title": "Student House (Boarding)", "text": "Completed in 2016 with help from friends in Hungary and Sweden. 20 boarding spots for vulnerable students from distant villages, with tutoring, housing, and meals." },
     "radio": { "title": "Voice of Peace Radio (107.7 MHz)", "text": "'Betel on the Air' program hosted by Prof. Alfa Djaló, promoting education and community awareness." },
     "water": { "title": "School Canteen & Clean Water", "text": "Daily free meals for Primary School (often the child's only daily meal) + dental care with NGO Mundo a Sorrir." },
-    "digital": { "title": "Digital Inclusion & Solar Energy", "text": "Solar power system and Starlink Internet donated by Sweden + Computer Course with volunteers and Prof. Alfa Djaló." },
+    "digital": { "title": "Digital Inclusion & Solar Energy", "text": "Solar power system and Starlink Internet donated by Sweden + Computer Course with volunteers and Prof. Alfa Djaló. Free courses, with 30 places per class." },
     "sports": { "title": "Betel Sports Gymnasium", "text": "Project funded by Hungarian partners. Foundation and footings 100% completed; roof structure next." }
+  },
+  "more_projects": {
+    "title": "Other AAEGB projects",
+    "items": {
+      "library": {
+        "title": "Régulo Tcherno Camará Library",
+        "text": "Serves students and teachers in the Cacine sector and encourages reading, with books donated by friends in Brazil, Portugal, Sweden and Canada."
+      },
+      "teachers": {
+        "title": "Teacher Training",
+        "text": "Training during school holidays for educators from private, public and community schools: teaching methods, disease prevention, human rights and a culture of peace."
+      },
+      "tailoring": {
+        "title": "Irmã Vicentina & Irmã Lúcia Tailoring Workshop",
+        "text": "Free, ongoing vocational training in tailoring for boys and girls in the Cacine sector."
+      },
+      "wells": {
+        "title": "Clean Water is Health",
+        "text": "Drilling artesian wells in villages of the Tombali region, where most communities still have no drinking water."
+      },
+      "mercy": {
+        "title": "Mercy and Help",
+        "text": "Food and free medical and dental care for the families most in need in times of crisis. During COVID-19, 100 families were assisted."
+      }
+    }
   },
   "map": {
     "eyebrow": "Territorial Presence",
@@ -80,6 +163,77 @@
     "raised_label": "Gymnasium Funded (Hungary)",
     "progress_text": "Support the fund for volunteer deployment and ongoing training for our 21 local teachers in Cacine.",
     "cta_all_projects": "See all projects ↑"
+  },
+  "volunteer_guide": {
+    "eyebrow": "Volunteer guide",
+    "h2": "Where you can serve",
+    "p": "Local and international volunteers serve in AAEGB projects without pay. See the roles and the minimum length of service for each project.",
+    "opportunities": [
+      {
+        "place": "Escola Betel",
+        "time": "Full school year (October to July)",
+        "roles": "Pedagogical coordination, early childhood education, teacher training and religious culture."
+      },
+      {
+        "place": "Régulo Tcherno Camará Library",
+        "time": "Full school year (October to July)",
+        "roles": "Librarian and trainer."
+      },
+      {
+        "place": "Student House",
+        "time": "Full school year (October to July)",
+        "roles": "Administration and supervision."
+      },
+      {
+        "place": "Voice of Peace Radio",
+        "time": "At least three months",
+        "roles": "Administration, training and technical support."
+      },
+      {
+        "place": "IT School",
+        "time": "At least three months",
+        "roles": "Administration, training and IT technician."
+      },
+      {
+        "place": "Tailoring Workshop",
+        "time": "At least three months",
+        "roles": "Administration and training."
+      },
+      {
+        "place": "Volunteers' Guest House",
+        "time": "At least three months",
+        "roles": "Cooking and hospitality management."
+      },
+      {
+        "place": "AAEGB administration",
+        "time": "At least three months",
+        "roles": "Administration and treasury."
+      },
+      {
+        "place": "Religious work",
+        "time": "At least three months",
+        "roles": "Bible school, discipleship, evangelism, music and children's teaching."
+      }
+    ],
+    "requirements_title": "Requirements",
+    "requirements": [
+      "Good physical and mental health",
+      "Recommendation from an AAEGB member or partner organisation, or a letter of recommendation",
+      "Financial independence during the stay, including travel and medical insurance",
+      "Conservative clothing and respect for local culture",
+      "No alcohol or illicit substances",
+      "Flexibility to work in an international team"
+    ],
+    "steps_title": "Before and during the trip",
+    "steps": [
+      "Agree the dates with the AAEGB director in advance",
+      "Ask the Embassy of Guinea-Bissau about the visa; AAEGB sends the invitation letter after approval",
+      "Check vaccinations and malaria prevention early with a travel health service",
+      "On arrival, the team leader meets the director to settle the schedule",
+      "Hand donations to the director, who passes them on to the projects",
+      "Do not make promises to villagers; if in doubt, talk to the director"
+    ],
+    "contact": "Applying does not guarantee approval. To apply or ask questions, write to the AAEGB director:"
   },
   "participation": {
     "eyebrow": "Greatest Need: Volunteering & Capacity Building",
@@ -163,8 +317,8 @@
     "about_desc": "Association of Friends of Guinea-Bissau Schools. Represented in Brazil by Associação Mãos Que Compartilham. Transforming lives in Cacine through Christian Education since 1997.",
     "links_title": "Navigation",
     "contact_title": "Contact & Location",
-    "email": "Email: aaegbbetelcacine@gmail.com",
-    "location": "HQ: Escola Betel, Cacine Sector, Tombali Region, Guinea-Bissau",
+    "email": "Emails: aaegbissau@gmail.com (association) · aaegbbetelcacine@gmail.com (Escola Betel)",
+    "location": "HQ: Cacine village, Tombali Region, Guinea-Bissau · P.O. Box 295, 1001 Bissau Codex",
     "rights": "© 2026 AAEGB - Escola Betel de Cacine. All rights reserved."
   },
   "final_cta": {

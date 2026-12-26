@@ -66,15 +66,8 @@ export function Testimonials() {
           <div className="quote-mark">“</div>
           <p className="quote-text">{t('story.blockquote')}</p>
           <div className="quote-author-box">
-            <img
-              src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=80"
-              alt="Sene"
-              className="author-avatar"
-            />
-            <div>
-              <strong className="author-name">Sene</strong>
-              <span className="author-role">{t('story.author_1')}</span>
-            </div>
+            <span className="author-avatar author-initials" aria-hidden="true">JV</span>
+            <strong className="author-name">{t('story.author_1')}</strong>
           </div>
         </article>
 
@@ -82,15 +75,8 @@ export function Testimonials() {
           <div className="quote-mark">“</div>
           <p className="quote-text">{t('story.blockquote_2')}</p>
           <div className="quote-author-box">
-            <img
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
-              alt="Líder Comunitário"
-              className="author-avatar"
-            />
-            <div>
-              <strong className="author-name">Líder Comunitário</strong>
-              <span className="author-role">{t('story.author_2')}</span>
-            </div>
+            <span className="author-avatar author-initials" aria-hidden="true">EB</span>
+            <strong className="author-name">{t('story.author_2')}</strong>
           </div>
         </article>
       </div>

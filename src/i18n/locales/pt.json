@@ -1,12 +1,13 @@
 {
   "nav": {
+    "about": "Quem somos",
     "projects": "Projetos",
     "impact": "Impacto 2025/2026",
     "transparency": "Transparência",
     "partner": "Ser parceiro"
   },
   "hero": {
-    "kicker": "Cacine · Guiné-Bissau · Fundada em 1997 (28 Anos)",
+    "kicker": "Cacine · Guiné-Bissau · Fundada em 1997 (29 Anos)",
     "h1_line1": "Somos uma plataforma de",
     "h1_line2": "desenvolvimento comunitário.",
     "lead_before": "No ano letivo 2025/2026, a Escola Betel atendeu ",
@@ -14,6 +15,62 @@
     "lead_after": " do Setor de Cacine, promovendo educação integral do Ensino Infantil ao Secundário, moradia, alimentação diária, saúde, inclusão digital e capacitação continuada da equipe nacional.",
     "cta_primary": "Seja voluntário no campo",
     "cta_secondary": "Ver nossos projetos ↓"
+  },
+  "about": {
+    "eyebrow": "Quem somos",
+    "h2": "Amigos das Escolas de Guiné-Bissau",
+    "p": "A AAEGB é uma associação de voluntários, sem fins lucrativos, de caráter educativo, social e filantrópico, com sede na vila de Cacine, Região de Tombali. Promove o ensino e a educação, sobretudo das meninas, e capacita professores para que levem desenvolvimento sustentável às suas comunidades.",
+    "history_title": "Nossa história",
+    "milestones": [
+      {
+        "year": "1996",
+        "text": "o professor José Valberto Teixeira Oliveira chega a Cacine e, com a comunidade local e amigos do Brasil, começa a construir a escola."
+      },
+      {
+        "year": "1997",
+        "text": "a Escola Betel é inaugurada em 17 de outubro."
+      },
+      {
+        "year": "2009",
+        "text": "a Biblioteca Régulo Tcherno Camará é entregue à comunidade em 13 de novembro."
+      },
+      {
+        "year": "2010",
+        "text": "a AAEGB é constituída por escritura pública em 12 de novembro."
+      },
+      {
+        "year": "2013",
+        "text": "os estatutos são publicados no Boletim Oficial da Guiné-Bissau n.º 9, de 4 de março."
+      },
+      {
+        "year": "2015",
+        "text": "a Rádio Voz de Paz inicia a sua programação em março."
+      },
+      {
+        "year": "2016",
+        "text": "a Casa do Estudante é concluída com a ajuda de amigos da Hungria e da Suécia."
+      }
+    ],
+    "areas_title": "Ramos de atuação",
+    "areas": [
+      "Criação de escolas e bibliotecas comunitárias",
+      "Formação de professores",
+      "Apoio às escolas com material didático",
+      "Formação de agentes de saúde e educação",
+      "Saúde preventiva e saúde bucal",
+      "Rádios comunitárias",
+      "Apoio a pequenos negócios",
+      "Cuidado com o ecossistema"
+    ],
+    "values_title": "Nossos valores",
+    "values": [
+      "Amor ao próximo",
+      "Respeito mútuo",
+      "Honestidade",
+      "Solidariedade",
+      "Equidade",
+      "Justiça social"
+    ]
   },
   "stats": {
     "students": "Alunos em 2025/2026 (704 Aprovados)",
@@ -47,6 +104,7 @@
     "p3_desc": "Formação da equipe nacional de professores, laboratório de informática, energia solar, Starlink e comunicação comunitária."
   },
   "partners": {
+    "also": "Também listados como parceiros no site da AAEGB:",
     "eyebrow": "Rede Internacional de Solidariedade & Voluntariado",
     "h2": "Parceiros Unidos por Cacine",
     "p": "A missão AAEGB é impulsionada pelo envio de voluntários qualificados, transferência de conhecimento e cooperação com organizações como a Ser Mais Valia, além de parceiros internacionais.",
@@ -59,11 +117,36 @@
   },
   "projects": {
     "school": { "title": "Escola Betel (3 Turnos)", "text": "845 alunos atendidos do Jardim ao Ensino Secundário (12º ano). 704 alunos aprovados no ano letivo 2025/2026." },
-    "housing": { "title": "Casa do Estudante (Internato)", "text": "20 vagas para alunos de aldeias distantes em situação de vulnerabilidade, com reforço escolar, moradia e alimentação." },
+    "housing": { "title": "Casa do Estudante (Internato)", "text": "Concluída em 2016 com a ajuda de amigos da Hungria e da Suécia. 20 vagas para alunos de aldeias distantes em situação de vulnerabilidade, com reforço escolar, moradia e alimentação." },
     "radio": { "title": "Rádio Voz de Paz (107.7 MHz)", "text": "Programa 'Betel no Ar' pelo Prof. Alfa Djaló, promovendo educação integral e comunicação com as comunidades." },
     "water": { "title": "Cantina Escolar & Água Potável", "text": "Alimentação diária para o Ensino Básico (muitas vezes a única refeição do dia) + apoio da ONG Mundo a Sorrir (dentistas)." },
-    "digital": { "title": "Inclusão Digital & Energia Solar", "text": "Sistema Solar e Internet Starlink doados pela Suécia + Curso de Informática com voluntários e o Prof. Alfa Djaló." },
+    "digital": { "title": "Inclusão Digital & Energia Solar", "text": "Sistema Solar e Internet Starlink doados pela Suécia + Curso de Informática com voluntários e o Prof. Alfa Djaló. Cursos gratuitos, com 30 vagas por turma." },
     "sports": { "title": "Ginásio Poliesportivo Betel", "text": "Projeto financiado por parceiros da Hungria. Fundação e alicerces 100% concluídos; estrutura do telhado em andamento." }
+  },
+  "more_projects": {
+    "title": "Outros projetos da AAEGB",
+    "items": {
+      "library": {
+        "title": "Biblioteca Régulo Tcherno Camará",
+        "text": "Serve os estudantes e professores do setor de Cacine e promove o hábito da leitura, com livros doados por amigos do Brasil, Portugal, Suécia e Canadá."
+      },
+      "teachers": {
+        "title": "Formação de Professores",
+        "text": "Capacitação nas férias escolares para educadores de escolas privadas, públicas e comunitárias: didática, prevenção de doenças, direitos humanos e cultura de paz."
+      },
+      "tailoring": {
+        "title": "Alfaiataria Irmã Vicentina & Irmã Lúcia",
+        "text": "Formação profissional gratuita e contínua em alfaiataria para meninos e meninas do setor de Cacine."
+      },
+      "wells": {
+        "title": "Água Potável é Saúde",
+        "text": "Perfuração de poços artesianos em aldeias da região de Tombali, onde a maioria das comunidades ainda não tem água potável."
+      },
+      "mercy": {
+        "title": "Misericórdia e Socorro",
+        "text": "Alimentos e assistência médica e dentária gratuita às famílias mais necessitadas em tempos de crise. Durante a COVID-19, 100 famílias foram assistidas."
+      }
+    }
   },
   "map": {
     "eyebrow": "Presença Territorial",
@@ -105,6 +188,77 @@
     "raised_label": "Ginásio Financiado (Hungria)",
     "progress_text": "Contribua para a ida de voluntários e para a formação continuada dos nossos 21 professores em Cacine.",
     "cta_all_projects": "Ver todos os projetos ↑"
+  },
+  "volunteer_guide": {
+    "eyebrow": "Guia do voluntário",
+    "h2": "Onde você pode servir",
+    "p": "Voluntários nacionais e estrangeiros servem nos projetos da AAEGB sem remuneração. Veja as funções e o tempo mínimo de serviço em cada projeto.",
+    "opportunities": [
+      {
+        "place": "Escola Betel",
+        "time": "Ano letivo completo (outubro a julho)",
+        "roles": "Coordenação pedagógica, educação infantil, formação de professores e cultura religiosa."
+      },
+      {
+        "place": "Biblioteca Régulo Tcherno Camará",
+        "time": "Ano letivo completo (outubro a julho)",
+        "roles": "Bibliotecário(a) e formador(a)."
+      },
+      {
+        "place": "Casa do Estudante",
+        "time": "Ano letivo completo (outubro a julho)",
+        "roles": "Administração e supervisão."
+      },
+      {
+        "place": "Rádio Voz de Paz",
+        "time": "Mínimo de três meses",
+        "roles": "Administração, formação e apoio técnico."
+      },
+      {
+        "place": "Escola de Informática",
+        "time": "Mínimo de três meses",
+        "roles": "Administração, formação e técnico(a) de informática."
+      },
+      {
+        "place": "Alfaiataria",
+        "time": "Mínimo de três meses",
+        "roles": "Administração e formação."
+      },
+      {
+        "place": "Casa dos Voluntários",
+        "time": "Mínimo de três meses",
+        "roles": "Cozinha e gestão de hospitalidade."
+      },
+      {
+        "place": "Administração da AAEGB",
+        "time": "Mínimo de três meses",
+        "roles": "Administração e tesouraria."
+      },
+      {
+        "place": "Trabalho religioso",
+        "time": "Mínimo de três meses",
+        "roles": "Escola bíblica, discipulado, evangelismo, música e ensino infantil."
+      }
+    ],
+    "requirements_title": "Requisitos",
+    "requirements": [
+      "Boa saúde física e mental",
+      "Recomendação de um membro da AAEGB ou de organização parceira, ou carta de recomendação",
+      "Independência financeira durante a estadia, incluindo viagem e seguro médico",
+      "Vestuário conservador e respeito à cultura local",
+      "Não consumir álcool nem substâncias ilícitas",
+      "Flexibilidade para trabalhar em equipe internacional"
+    ],
+    "steps_title": "Antes e durante a viagem",
+    "steps": [
+      "Combine as datas com o diretor da AAEGB com antecedência",
+      "Consulte a Embaixada da Guiné-Bissau sobre o visto; a AAEGB envia a carta-convite após a aprovação",
+      "Verifique com antecedência as vacinas e a prevenção da malária com um serviço de saúde do viajante",
+      "Ao chegar, o líder da equipe se reúne com o diretor para acertar a programação",
+      "Entregue as doações ao diretor, que as encaminha aos projetos",
+      "Não faça promessas aos moradores; em caso de dúvida, fale com o diretor"
+    ],
+    "contact": "A candidatura não garante a aprovação. Para se candidatar ou tirar dúvidas, escreva para o diretor da AAEGB:"
   },
   "participation": {
     "eyebrow": "Maior Necessidade: Voluntariado & Capacitação",
@@ -188,8 +342,8 @@
     "about_desc": "Associação de Amigos das Escolas da Guiné-Bissau. Representada no Brasil pela Associação Mãos Que Compartilham. Transformando vidas no Setor de Cacine através da Educação Cristã desde 1997.",
     "links_title": "Navegação",
     "contact_title": "Contato & Sede",
-    "email": "E-mail: aaegbbetelcacine@gmail.com",
-    "location": "Sede: Escola Betel, Setor de Cacine, Região de Tombali, Guiné-Bissau",
+    "email": "E-mails: aaegbissau@gmail.com (associação) · aaegbbetelcacine@gmail.com (Escola Betel)",
+    "location": "Sede: Vila de Cacine, Região de Tombali, Guiné-Bissau · Caixa Postal 295, 1001 Bissau Codex",
     "rights": "© 2026 AAEGB · Escola Betel de Cacine. Representante no Brasil: Associação Mãos Que Compartilham."
   },
   "final_cta": {
