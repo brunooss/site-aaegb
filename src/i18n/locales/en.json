@@ -20,8 +20,7 @@
     "h1": "Education in Cacine since 1997",
     "lead": "Escola Betel serves 845 children and young people in southern Guinea-Bissau, from kindergarten to 12th grade, with lessons, a daily meal and health care.",
     "donate": "Support a student",
-    "volunteer": "Become a volunteer",
-    "photo_alt": "Escola Betel pupils in their yellow and green uniforms, in Cacine"
+    "volunteer": "Become a volunteer"
   },
   "numbers": {
     "title": "The 2025/2026 school year in numbers",
@@ -303,7 +302,6 @@
     ]
   },
   "more_projects": {
-    "title": "Other AAEGB projects",
     "items": {
       "library": {
         "title": "Régulo Tcherno Camará Library",
@@ -396,5 +394,14 @@
       "Do not make promises to villagers; if in doubt, talk to the director"
     ],
     "contact": "Applying does not guarantee approval. To apply or ask questions, write to the AAEGB director:"
+  },
+  "photos": {
+    "students": "Escola Betel pupils in their yellow and green uniforms, in Cacine",
+    "classroom": "Escola Betel pupils writing in their notebooks in class",
+    "library": "Two students writing at a table in the library",
+    "teachers": "A teacher with his class in an Escola Betel classroom",
+    "yard": "Pupils gathered in the Escola Betel schoolyard, palm trees behind them",
+    "secondary": "Secondary students lined up outside the school",
+    "english": "A student in an Escola Betel T-shirt writing during an activity"
   }
 }

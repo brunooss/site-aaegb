@@ -20,8 +20,7 @@
     "h1": "Utbildning i Cacine sedan 1997",
     "lead": "Escola Betel tar emot 845 barn och unga i södra Guinea-Bissau, från förskola till årskurs 12, med undervisning, daglig måltid och hälsovård.",
     "donate": "Stöd en elev",
-    "volunteer": "Bli volontär",
-    "photo_alt": "Elever på Escola Betel i sina gulgröna uniformer, i Cacine"
+    "volunteer": "Bli volontär"
   },
   "numbers": {
     "title": "Läsåret 2025/2026 i siffror",
@@ -303,7 +302,6 @@
     ]
   },
   "more_projects": {
-    "title": "Fler AAEGB-projekt",
     "items": {
       "library": {
         "title": "Biblioteket Régulo Tcherno Camará",
@@ -396,5 +394,14 @@
       "Ge inga löften till byborna; prata med direktorn om du är osäker"
     ],
     "contact": "En ansökan garanterar inte godkännande. Skriv till AAEGB:s direktor för att ansöka eller ställa frågor:"
+  },
+  "photos": {
+    "students": "Elever på Escola Betel i sina gulgröna uniformer, i Cacine",
+    "classroom": "Elever på Escola Betel skriver i sina häften under lektionen",
+    "library": "Två elever skriver vid ett bord i biblioteket",
+    "teachers": "En lärare med sin klass i ett klassrum på Escola Betel",
+    "yard": "Elever samlade på Escola Betels skolgård med palmer i bakgrunden",
+    "secondary": "Äldre elever uppställda utanför skolan",
+    "english": "En elev i Escola Betels T-shirt skriver under en övning"
   }
 }

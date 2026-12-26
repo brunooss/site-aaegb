@@ -2,16 +2,16 @@ import { useTranslation } from 'react-i18next'
 import type { PhotoName } from '../photos'
 import { Photo } from './Photo'
 
-const PROJECTS: { key: string; photo?: PhotoName }[] = [
-  { key: 'school' },
-  { key: 'canteen' },
-  { key: 'housing' },
-  { key: 'digital' },
-  { key: 'radio' },
-  { key: 'sports' },
+/** Projetos com foto, em destaque. `key` é o caminho do texto nos arquivos de idioma. */
+const FEATURED: { key: string; photo: PhotoName }[] = [
+  { key: 'projects.school', photo: 'classroom' },
+  { key: 'more_projects.items.library', photo: 'library' },
+  { key: 'more_projects.items.teachers', photo: 'teachers' },
 ]
 
-const MORE_PROJECTS = ['library', 'teachers', 'tailoring', 'wells', 'mercy']
+const PROJECTS = ['canteen', 'housing', 'digital', 'radio', 'sports']
+
+const MORE_PROJECTS = ['tailoring', 'wells', 'mercy']
 
 export function Projects() {
   const { t } = useTranslation()
@@ -24,22 +24,23 @@ export function Projects() {
           <p className="lead">{t('projects_section.p')}</p>
         </div>
 
-        <div className="project-grid">
-          {PROJECTS.map(({ key, photo }) => (
-            <article key={key} className="project-card">
-              {photo && (
-                <Photo name={photo} alt="" sizes="(min-width: 900px) 380px, (min-width: 620px) 50vw, 100vw" />
-              )}
-              <div>
-                <h3>{t(`projects.${key}.title`)}</h3>
-                <p>{t(`projects.${key}.text`)}</p>
-              </div>
+        <div className="featured-projects">
+          {FEATURED.map(({ key, photo }) => (
+            <article key={key}>
+              <Photo name={photo} sizes="(min-width: 900px) 740px, 100vw" />
+              <h3>{t(`${key}.title`)}</h3>
+              <p>{t(`${key}.text`)}</p>
             </article>
           ))}
         </div>
 
-        <h3 className="more-title">{t('more_projects.title')}</h3>
         <dl className="more-projects">
+          {PROJECTS.map((key) => (
+            <div key={key}>
+              <dt>{t(`projects.${key}.title`)}</dt>
+              <dd>{t(`projects.${key}.text`)}</dd>
+            </div>
+          ))}
           {MORE_PROJECTS.map((key) => (
             <div key={key}>
               <dt>{t(`more_projects.items.${key}.title`)}</dt>

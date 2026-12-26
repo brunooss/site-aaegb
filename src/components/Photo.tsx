@@ -1,14 +1,15 @@
+import { useTranslation } from 'react-i18next'
 import { PHOTOS, type PhotoName } from '../photos'
 
 interface Props {
   name: PhotoName
-  alt: string
   sizes: string
   className?: string
   priority?: boolean
 }
 
-export function Photo({ name, alt, sizes, className, priority = false }: Props) {
+export function Photo({ name, sizes, className, priority = false }: Props) {
+  const { t } = useTranslation()
   const { base, widths, width, height } = PHOTOS[name]
   return (
     <img
@@ -18,7 +19,7 @@ export function Photo({ name, alt, sizes, className, priority = false }: Props) 
       sizes={sizes}
       width={width}
       height={height}
-      alt={alt}
+      alt={t(`photos.${name}`)}
       loading={priority ? 'eager' : 'lazy'}
       fetchPriority={priority ? 'high' : 'auto'}
     />

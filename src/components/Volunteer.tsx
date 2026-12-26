@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { EMAILS } from '../contacts'
 import { ContactForm } from './ContactForm'
+import { Photo } from './Photo'
 
 interface Opportunity {
   place: string
@@ -17,9 +18,12 @@ export function Volunteer() {
   return (
     <section className="volunteer" id="voluntariado">
       <div className="section">
-        <div className="section-head">
-          <h2>{t('volunteer_guide.h2')}</h2>
-          <p className="lead">{t('volunteer_guide.p')}</p>
+        <div className="split-head">
+          <div className="section-head">
+            <h2>{t('volunteer_guide.h2')}</h2>
+            <p className="lead">{t('volunteer_guide.p')}</p>
+          </div>
+          <Photo name="english" sizes="(min-width: 900px) 560px, 100vw" />
         </div>
 
         <div className="volunteer-grid">

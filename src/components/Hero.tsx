@@ -29,7 +29,6 @@ export function Hero() {
         <Photo
           name="students"
           className="hero-photo"
-          alt={t('hero.photo_alt')}
           sizes="(min-width: 900px) 62vw, 100vw"
           priority
         />

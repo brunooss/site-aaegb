@@ -20,8 +20,7 @@
     "h1": "Educação em Cacine desde 1997",
     "lead": "A Escola Betel atende 845 crianças e jovens no sul da Guiné-Bissau, do jardim de infância ao 12º ano, com aulas, refeição diária e cuidado de saúde.",
     "donate": "Apoiar um aluno",
-    "volunteer": "Ser voluntário",
-    "photo_alt": "Alunos da Escola Betel com o uniforme amarelo e verde, em Cacine"
+    "volunteer": "Ser voluntário"
   },
   "numbers": {
     "title": "O ano letivo 2025/2026 em números",
@@ -303,7 +302,6 @@
     ]
   },
   "more_projects": {
-    "title": "Outros projetos da AAEGB",
     "items": {
       "library": {
         "title": "Biblioteca Régulo Tcherno Camará",
@@ -396,5 +394,14 @@
       "Não faça promessas aos moradores; em caso de dúvida, fale com o diretor"
     ],
     "contact": "A candidatura não garante a aprovação. Para se candidatar ou tirar dúvidas, escreva para o diretor da AAEGB:"
+  },
+  "photos": {
+    "students": "Alunos da Escola Betel com o uniforme amarelo e verde, em Cacine",
+    "classroom": "Alunas da Escola Betel escrevem nos cadernos durante a aula",
+    "library": "Dois estudantes escrevem à mesa da biblioteca",
+    "teachers": "Professor acompanha a turma numa sala da Escola Betel",
+    "yard": "Alunos reunidos no pátio da Escola Betel, com palmeiras ao fundo",
+    "secondary": "Alunos do secundário em fila diante da escola",
+    "english": "Estudante com a camiseta da Escola Betel escreve durante uma atividade"
   }
 }
