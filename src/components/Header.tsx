@@ -1,16 +1,13 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useRoute } from '../router'
+import { ROUTES } from '../routes'
 import { LanguageSelector } from './LanguageSelector'
-
-const NAV_ITEMS = [
-  { href: '#quem-somos', key: 'about' },
-  { href: '#projetos', key: 'projects' },
-  { href: '#resultados', key: 'results' },
-  { href: '#voluntariado', key: 'volunteer' },
-] as const
+import { Link } from './Link'
 
 export function Header() {
   const { t } = useTranslation()
+  const { page } = useRoute()
   const [isOpen, setIsOpen] = useState(false)
   const close = () => setIsOpen(false)
 
@@ -26,27 +23,36 @@ export function Header() {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <a className="brand" href="#top" aria-label={t('nav.home')} onClick={close}>
+        <Link className="brand" to="/" aria-label={t('nav.home')} onClick={close}>
           <img src="/images/logo-aaegb.png" width={480} height={288} alt="" />
           <span>AAEGB</span>
-        </a>
+        </Link>
 
         <nav
           id="menu"
           className={isOpen ? 'site-nav is-open' : 'site-nav'}
           aria-label={t('nav.label')}
         >
-          {NAV_ITEMS.map(({ href, key }) => (
-            <a key={key} href={href} onClick={close}>
-              {t(`nav.${key}`)}
-            </a>
-          ))}
+          {ROUTES.map(
+            ({ path, nav }) =>
+              nav &&
+              nav !== 'donate' && (
+                <Link
+                  key={path}
+                  to={path}
+                  aria-current={path === page ? 'page' : undefined}
+                  onClick={close}
+                >
+                  {t(`nav.${nav}`)}
+                </Link>
+              ),
+          )}
           <LanguageSelector />
         </nav>
 
-        <a className="button button-red header-donate" href="#doar" onClick={close}>
+        <Link className="button button-red header-donate" to="/doar" onClick={close}>
           {t('nav.donate')}
-        </a>
+        </Link>
         <button
           type="button"
           className="menu-toggle"

@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import { Fold } from './Fold'
 import { Photo } from './Photo'
 
 interface Milestone {
@@ -13,30 +14,33 @@ export function About() {
   const values = t('about.values', { returnObjects: true }) as string[]
 
   return (
-    <section className="section about" id="quem-somos">
+    <section className="section about">
       <div className="about-intro">
-        <h2>{t('about.h2')}</h2>
+        <h1>{t('about.h2')}</h1>
         <p className="lead">{t('about.p')}</p>
-        <h3>{t('about.areas_title')}</h3>
-        <ul className="plain-list">
-          {areas.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-        <h3>{t('about.values_title')}</h3>
-        <p>{values.join(', ')}.</p>
+        <Photo name="facade" className="about-photo" sizes="(min-width: 900px) 600px, 100vw" />
       </div>
       <div>
-        <Photo name="facade" className="about-photo" sizes="(min-width: 900px) 600px, 100vw" />
-        <h3>{t('about.history_title')}</h3>
-        <ol className="timeline">
-          {milestones.map(({ year, text }) => (
-            <li key={year}>
-              <strong>{year}</strong>
-              <span>{text}</span>
-            </li>
-          ))}
-        </ol>
+        <Fold title={t('about.history_title')} openOnDesktop>
+          <ol className="timeline">
+            {milestones.map(({ year, text }) => (
+              <li key={year}>
+                <strong>{year}</strong>
+                <span>{text}</span>
+              </li>
+            ))}
+          </ol>
+        </Fold>
+        <Fold title={t('about.areas_title')}>
+          <ul>
+            {areas.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </Fold>
+        <Fold title={t('about.values_title')}>
+          <p>{values.join(', ')}.</p>
+        </Fold>
       </div>
     </section>
   )

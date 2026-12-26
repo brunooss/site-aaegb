@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { EMAILS, PIX_KEY, mailto } from '../contacts'
+import { EMAILS, LINKS, PIX_KEY, mailto } from '../contacts'
 import { CopyButton } from './CopyButton'
 
 interface Amount {
@@ -10,12 +10,13 @@ interface Amount {
 export function Donate() {
   const { t } = useTranslation()
   const amounts = t('donate.amounts', { returnObjects: true }) as Amount[]
+  const steps = t('donate.steps', { returnObjects: true }) as string[]
 
   return (
-    <section className="donate" id="doar">
+    <section className="donate">
       <div className="section donate-inner">
         <div>
-          <h2>{t('donate.h2')}</h2>
+          <h1>{t('donate.h2')}</h1>
           <p className="lead">{t('donate.p')}</p>
           <ul className="amounts" aria-label={t('donate.amounts_label')}>
             {amounts.map(({ value, text }) => (
@@ -25,11 +26,10 @@ export function Donate() {
               </li>
             ))}
           </ul>
-          <p>{t('donate.fund')}</p>
         </div>
 
         <div className="pocket">
-          <h3>{t('donate.pix_title')}</h3>
+          <h2>{t('donate.pix_title')}</h2>
           <p className="pix-key">
             <span>{t('donate.pix_key')}</span>
             <strong>{PIX_KEY}</strong>
@@ -41,13 +41,28 @@ export function Donate() {
             failedLabel={t('form.copy_failed')}
             className="button button-green button-block"
           />
-          <h4>{t('donate.bank')}</h4>
+          <h3>{t('donate.bank')}</h3>
           <p>{t('donate.bank_line')}</p>
           <p className="holder">{t('donate.holder')}</p>
           <div className="pocket-links">
             <a href={mailto(EMAILS.school, t('form.subjects.receipt'))}>{t('donate.receipt')}</a>
             <a href={mailto(EMAILS.association, t('form.subjects.abroad'))}>{t('donate.abroad')}</a>
           </div>
+        </div>
+
+        <div className="donate-steps">
+          <ol className="steps">
+            {steps.map((step) => (
+              <li key={step}>{step}</li>
+            ))}
+          </ol>
+          <p>
+            {t('donate.accounts')}{' '}
+            <a href={LINKS.instagram} target="_blank" rel="noreferrer">
+              @maosquecompartilham
+            </a>
+          </p>
+          <p>{t('donate.fund')}</p>
         </div>
       </div>
     </section>

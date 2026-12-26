@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import { Link } from './Link'
 import { Photo } from './Photo'
 
 const NUMBERS = [
@@ -18,12 +19,12 @@ export function Hero() {
           <h1>{t('hero.h1')}</h1>
           <p>{t('hero.lead')}</p>
           <div className="actions">
-            <a className="button button-green" href="#doar">
+            <Link className="button button-green" to="/doar">
               {t('hero.donate')}
-            </a>
-            <a className="button button-outline" href="#voluntariado">
+            </Link>
+            <Link className="button button-outline" to="/voluntariado">
               {t('hero.volunteer')}
-            </a>
+            </Link>
           </div>
         </div>
         <Photo

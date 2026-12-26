@@ -19,7 +19,7 @@
   "hero": {
     "h1": "Utbildning i Cacine sedan 1997",
     "lead": "Escola Betel tar emot 845 barn och unga i södra Guinea-Bissau, från förskola till årskurs 12, med undervisning, daglig måltid och hälsovård.",
-    "donate": "Stöd en elev",
+    "donate": "Bli fadder",
     "volunteer": "Bli volontär"
   },
   "numbers": {
@@ -80,21 +80,29 @@
     "video_title": "Film från Escola Betel i Cacine"
   },
   "donate": {
-    "h2": "100 real i månaden håller en elev i skolan",
-    "p": "Det är genomsnittskostnaden per elev: skolavgift, uniform, läromedel och en daglig måltid.",
-    "amounts_label": "Exempel på stöd",
+    "h2": "Bli fadder i ett år, från 130 real",
+    "p": "Välj årskurs och ge en gång om året. Stödet hjälper till med utbildning, hälsa och mat i Cacine.",
+    "amounts_label": "Belopp per år och årskurs",
     "amounts": [
       {
-        "value": "R$ 50",
-        "text": "en halv månad för en elev"
+        "value": "R$ 130",
+        "text": "Förskola"
       },
       {
-        "value": "R$ 100",
-        "text": "en månad för en elev"
+        "value": "R$ 175",
+        "text": "Årskurs 1–4"
       },
       {
-        "value": "R$ 1 200",
-        "text": "ett år för en elev"
+        "value": "R$ 200",
+        "text": "Årskurs 5–6"
+      },
+      {
+        "value": "R$ 275",
+        "text": "Årskurs 7–9"
+      },
+      {
+        "value": "R$ 320",
+        "text": "Årskurs 10–12"
       }
     ],
     "pix_title": "Ge från Brasilien via PIX",
@@ -106,13 +114,20 @@
     "holder": "Kontot tillhör Associação Mãos Que Compartilham, som företräder AAEGB i Brasilien.",
     "fund": "Vill du i stället stödja fonden för volontärer och lärarutbildning, skriv det när du skickar kvittot.",
     "receipt": "Skicka kvitto",
-    "abroad": "Ge från ett annat land"
+    "abroad": "Ge från ett annat land",
+    "steps": [
+      "Välj elevens årskurs.",
+      "Ge via PIX eller banköverföring.",
+      "Skicka kvittot med namn och telefonnummer.",
+      "Få nyheter, brev och bilder från eleven."
+    ],
+    "accounts": "Mãos Que Compartilham tar emot gåvor i Brasilien och visar en del av det som skickas på Instagram:"
   },
   "join": {
     "h2": "Fler sätt att hjälpa",
     "student": {
       "title": "Bli fadder",
-      "text": "Följ en elev med månadsstöd till skolavgift, uniform, material och mat.",
+      "text": "Stöd en elev i ett år och få nyheter, brev och bilder.",
       "action": "Jag vill bli fadder"
     },
     "church": {
@@ -204,7 +219,7 @@
       {
         "name": "Associação Mãos Que Compartilham",
         "country": "Brasilien",
-        "role": "Företräder AAEGB i Brasilien"
+        "role": "Samlar in gåvor i Brasilien och företräder AAEGB"
       },
       {
         "name": "Ser Mais Valia",
@@ -244,7 +259,9 @@
     "school": "Escola Betel",
     "address_title": "Adress",
     "address": "Cacine, regionen Tombali, Guinea-Bissau. Box 295, 1001 Bissau Codex",
-    "follow": "Följ oss"
+    "follow": "Följ oss",
+    "pages": "Sidor",
+    "instagram": "Mãos Que Compartilham på Instagram"
   },
   "about": {
     "h2": "Om oss",
@@ -302,6 +319,7 @@
     ]
   },
   "more_projects": {
+    "title": "Fler projekt",
     "items": {
       "library": {
         "title": "Biblioteket Régulo Tcherno Camará",
@@ -393,7 +411,8 @@
       "Lämna gåvor till direktorn, som förmedlar dem till projekten",
       "Ge inga löften till byborna; prata med direktorn om du är osäker"
     ],
-    "contact": "En ansökan garanterar inte godkännande. Skriv till AAEGB:s direktor för att ansöka eller ställa frågor:"
+    "contact": "En ansökan garanterar inte godkännande. Skriv till AAEGB:s direktor för att ansöka eller ställa frågor:",
+    "roles_title": "Uppgifter och minsta tid"
   },
   "photos": {
     "students": "Elever på Escola Betel i sina gulgröna uniformer, i Cacine",
@@ -407,5 +426,30 @@
     "computers": "Elever vid datorplatserna i dataskolan",
     "radio": "Programledare ler vid mikrofonen i Rádio Voz de Paz studio",
     "water": "Vattenposten i Cacine med upphöjd tank och skylten för dricksvattenprojektet"
+  },
+  "paths": {
+    "h2": "Lär känna arbetet",
+    "projects": {
+      "title": "Projekt",
+      "text": "Skola, bibliotek, datorer, radio och rent vatten."
+    },
+    "about": {
+      "title": "Om oss",
+      "text": "AAEGB:s historia och byn Cacine."
+    },
+    "volunteer": {
+      "title": "Volontär",
+      "text": "Uppgifter, minsta tid och hur du ansöker."
+    }
+  },
+  "sponsor": {
+    "p": "En gåva om året hjälper till med utbildning, hälsa och mat. Du får nyheter, brev och bilder från eleven.",
+    "action": "Se belopp och ge",
+    "instagram": "Se på Instagram"
+  },
+  "not_found": {
+    "h1": "Sidan hittades inte",
+    "p": "Adressen kan ha ändrats.",
+    "home": "Till startsidan"
   }
 }

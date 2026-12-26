@@ -13,10 +13,10 @@ export function Results() {
   const items = t('results.items', { returnObjects: true }) as ResultItem[]
 
   return (
-    <section className="section results" id="resultados">
+    <section className="section results">
       <div className="split-head">
         <div className="section-head">
-          <h2>{t('results.h2')}</h2>
+          <h1>{t('results.h2')}</h1>
           <p className="lead">{t('results.p')}</p>
           <a
             className="button button-outline"

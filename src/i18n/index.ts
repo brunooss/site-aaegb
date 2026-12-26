@@ -34,7 +34,6 @@ function initialLanguage(): string {
 function applyToDocument(code: string) {
   const language = LANGUAGES.find((l) => l.code === code) ?? LANGUAGES[0]
   document.documentElement.lang = language.htmlLang
-  document.title = i18n.t('meta.title')
   document
     .querySelector('meta[name="description"]')
     ?.setAttribute('content', i18n.t('meta.description'))

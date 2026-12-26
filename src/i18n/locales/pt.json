@@ -19,7 +19,7 @@
   "hero": {
     "h1": "Educação em Cacine desde 1997",
     "lead": "A Escola Betel atende 845 crianças e jovens no sul da Guiné-Bissau, do jardim de infância ao 12º ano, com aulas, refeição diária e cuidado de saúde.",
-    "donate": "Apoiar um aluno",
+    "donate": "Adotar um aluno",
     "volunteer": "Ser voluntário"
   },
   "numbers": {
@@ -80,21 +80,29 @@
     "video_title": "Vídeo da Escola Betel em Cacine"
   },
   "donate": {
-    "h2": "R$ 100 por mês mantêm um aluno na escola",
-    "p": "É o custo médio por aluno: anuidade, uniforme, material didático e refeição diária.",
-    "amounts_label": "Exemplos de apoio",
+    "h2": "Adote um aluno por um ano, a partir de R$ 130",
+    "p": "Escolha a série e contribua uma vez por ano. O apoio ajuda com educação, saúde e alimentação em Cacine.",
+    "amounts_label": "Valor anual por série",
     "amounts": [
       {
-        "value": "R$ 50",
-        "text": "metade do mês de um aluno"
+        "value": "R$ 130",
+        "text": "Jardim e pré-escola"
       },
       {
-        "value": "R$ 100",
-        "text": "um mês de um aluno"
+        "value": "R$ 175",
+        "text": "1º ao 4º ano"
       },
       {
-        "value": "R$ 1.200",
-        "text": "um ano de um aluno"
+        "value": "R$ 200",
+        "text": "5º ao 6º ano"
+      },
+      {
+        "value": "R$ 275",
+        "text": "7º ao 9º ano"
+      },
+      {
+        "value": "R$ 320",
+        "text": "10º ao 12º ano"
       }
     ],
     "pix_title": "Doe por PIX",
@@ -106,14 +114,21 @@
     "holder": "A conta é da Associação Mãos Que Compartilham, que representa a AAEGB no Brasil.",
     "fund": "Se quiser apoiar o fundo de voluntários e formação de professores, diga isso na mensagem do comprovante.",
     "receipt": "Enviar comprovante",
-    "abroad": "Doar de outro país"
+    "abroad": "Doar de outro país",
+    "steps": [
+      "Escolha a série do aluno.",
+      "Contribua por PIX ou transferência.",
+      "Envie o comprovante com seu nome e telefone.",
+      "Receba notícias, cartas e fotos do aluno."
+    ],
+    "accounts": "A Mãos Que Compartilham recebe as doações no Brasil e mostra parte dos envios no Instagram:"
   },
   "join": {
     "h2": "Outras formas de ajudar",
     "student": {
-      "title": "Apadrinhar um aluno",
-      "text": "Acompanhe um estudante com apoio mensal para anuidade, uniforme, material e refeição.",
-      "action": "Quero apadrinhar"
+      "title": "Adotar um aluno",
+      "text": "Apoie um aluno por um ano e receba notícias, cartas e fotos dele.",
+      "action": "Quero adotar"
     },
     "church": {
       "title": "Mobilizar sua igreja",
@@ -204,7 +219,7 @@
       {
         "name": "Associação Mãos Que Compartilham",
         "country": "Brasil",
-        "role": "Representa a AAEGB no Brasil"
+        "role": "Capta doações no Brasil e representa a AAEGB"
       },
       {
         "name": "Ser Mais Valia",
@@ -244,7 +259,9 @@
     "school": "Escola Betel",
     "address_title": "Sede",
     "address": "Vila de Cacine, região de Tombali, Guiné-Bissau. Caixa Postal 295, 1001 Bissau Codex",
-    "follow": "Acompanhe"
+    "follow": "Acompanhe",
+    "pages": "Páginas",
+    "instagram": "Instagram da Mãos Que Compartilham"
   },
   "about": {
     "h2": "Quem somos",
@@ -302,6 +319,7 @@
     ]
   },
   "more_projects": {
+    "title": "Outros projetos",
     "items": {
       "library": {
         "title": "Biblioteca Régulo Tcherno Camará",
@@ -393,7 +411,8 @@
       "Entregue as doações ao diretor, que as encaminha aos projetos",
       "Não faça promessas aos moradores; em caso de dúvida, fale com o diretor"
     ],
-    "contact": "A candidatura não garante a aprovação. Para se candidatar ou tirar dúvidas, escreva para o diretor da AAEGB:"
+    "contact": "A candidatura não garante a aprovação. Para se candidatar ou tirar dúvidas, escreva para o diretor da AAEGB:",
+    "roles_title": "Funções e tempo mínimo"
   },
   "photos": {
     "students": "Alunos da Escola Betel com o uniforme amarelo e verde, em Cacine",
@@ -407,5 +426,30 @@
     "computers": "Turma nas cabines da Escola de Informática",
     "radio": "Locutor sorri ao microfone no estúdio da Rádio Voz de Paz",
     "water": "Fontanário de Cacine, com caixa d’água elevada e a placa do projeto Água Potável é Saúde"
+  },
+  "paths": {
+    "h2": "Conheça o trabalho",
+    "projects": {
+      "title": "Projetos",
+      "text": "Escola, biblioteca, informática, rádio e água potável."
+    },
+    "about": {
+      "title": "Quem somos",
+      "text": "A história da AAEGB e a vila de Cacine."
+    },
+    "volunteer": {
+      "title": "Voluntariado",
+      "text": "Funções, tempo mínimo e como se candidatar."
+    }
+  },
+  "sponsor": {
+    "p": "Uma contribuição por ano ajuda com educação, saúde e alimentação. Você recebe notícias, cartas e fotos do aluno.",
+    "action": "Ver valores e doar",
+    "instagram": "Ver no Instagram"
+  },
+  "not_found": {
+    "h1": "Página não encontrada",
+    "p": "O endereço pode ter mudado.",
+    "home": "Voltar ao início"
   }
 }

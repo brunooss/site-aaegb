@@ -19,7 +19,7 @@
   "hero": {
     "h1": "Education in Cacine since 1997",
     "lead": "Escola Betel serves 845 children and young people in southern Guinea-Bissau, from kindergarten to 12th grade, with lessons, a daily meal and health care.",
-    "donate": "Support a student",
+    "donate": "Sponsor a student",
     "volunteer": "Become a volunteer"
   },
   "numbers": {
@@ -80,21 +80,29 @@
     "video_title": "Video from Escola Betel in Cacine"
   },
   "donate": {
-    "h2": "R$ 100 a month keeps a student in school",
-    "p": "That is the average cost per student: tuition, uniform, school materials and a daily meal.",
-    "amounts_label": "Examples of support",
+    "h2": "Sponsor a student for a year, from R$ 130",
+    "p": "Choose a grade and give once a year. Your support helps with education, health and food in Cacine.",
+    "amounts_label": "Yearly amount by grade",
     "amounts": [
       {
-        "value": "R$ 50",
-        "text": "half a month for one student"
+        "value": "R$ 130",
+        "text": "Kindergarten and preschool"
       },
       {
-        "value": "R$ 100",
-        "text": "one month for one student"
+        "value": "R$ 175",
+        "text": "Grades 1 to 4"
       },
       {
-        "value": "R$ 1,200",
-        "text": "one year for one student"
+        "value": "R$ 200",
+        "text": "Grades 5 and 6"
+      },
+      {
+        "value": "R$ 275",
+        "text": "Grades 7 to 9"
+      },
+      {
+        "value": "R$ 320",
+        "text": "Grades 10 to 12"
       }
     ],
     "pix_title": "Donate from Brazil by PIX",
@@ -106,13 +114,20 @@
     "holder": "The account belongs to Associação Mãos Que Compartilham, which represents AAEGB in Brazil.",
     "fund": "To support the volunteer and teacher training fund instead, say so when you send your receipt.",
     "receipt": "Send your receipt",
-    "abroad": "Donate from another country"
+    "abroad": "Donate from another country",
+    "steps": [
+      "Choose the student’s grade.",
+      "Give by PIX or bank transfer.",
+      "Send your receipt with your name and phone number.",
+      "Receive news, letters and photos of the student."
+    ],
+    "accounts": "Mãos Que Compartilham receives donations in Brazil and shows part of what is sent on Instagram:"
   },
   "join": {
     "h2": "Other ways to help",
     "student": {
       "title": "Sponsor a student",
-      "text": "Follow one student with monthly support for tuition, uniform, materials and meals.",
+      "text": "Support one student for a year and receive news, letters and photos.",
       "action": "I want to sponsor"
     },
     "church": {
@@ -204,7 +219,7 @@
       {
         "name": "Associação Mãos Que Compartilham",
         "country": "Brazil",
-        "role": "Represents AAEGB in Brazil"
+        "role": "Raises donations in Brazil and represents AAEGB"
       },
       {
         "name": "Ser Mais Valia",
@@ -244,7 +259,9 @@
     "school": "Escola Betel",
     "address_title": "Address",
     "address": "Cacine village, Tombali region, Guinea-Bissau. P.O. Box 295, 1001 Bissau Codex",
-    "follow": "Follow us"
+    "follow": "Follow us",
+    "pages": "Pages",
+    "instagram": "Mãos Que Compartilham on Instagram"
   },
   "about": {
     "h2": "About us",
@@ -302,6 +319,7 @@
     ]
   },
   "more_projects": {
+    "title": "Other projects",
     "items": {
       "library": {
         "title": "Régulo Tcherno Camará Library",
@@ -393,7 +411,8 @@
       "Hand donations to the director, who passes them on to the projects",
       "Do not make promises to villagers; if in doubt, talk to the director"
     ],
-    "contact": "Applying does not guarantee approval. To apply or ask questions, write to the AAEGB director:"
+    "contact": "Applying does not guarantee approval. To apply or ask questions, write to the AAEGB director:",
+    "roles_title": "Roles and minimum stay"
   },
   "photos": {
     "students": "Escola Betel pupils in their yellow and green uniforms, in Cacine",
@@ -407,5 +426,30 @@
     "computers": "Students at the desks of the Computer School",
     "radio": "Presenter smiling at the microphone in the Rádio Voz de Paz studio",
     "water": "Cacine water point, with a raised tank and the sign of the clean water project"
+  },
+  "paths": {
+    "h2": "Get to know the work",
+    "projects": {
+      "title": "Projects",
+      "text": "School, library, computers, radio and clean water."
+    },
+    "about": {
+      "title": "About us",
+      "text": "The story of AAEGB and the village of Cacine."
+    },
+    "volunteer": {
+      "title": "Volunteering",
+      "text": "Roles, minimum stay and how to apply."
+    }
+  },
+  "sponsor": {
+    "p": "One gift a year helps with education, health and food. You receive news, letters and photos of the student.",
+    "action": "See amounts and donate",
+    "instagram": "See it on Instagram"
+  },
+  "not_found": {
+    "h1": "Page not found",
+    "p": "The address may have changed.",
+    "home": "Back to the start"
   }
 }
