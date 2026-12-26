@@ -14,7 +14,9 @@
     "volunteer": "Volontär",
     "results": "Resultat",
     "donate": "Ge en gåva",
-    "home": "AAEGB, startsida"
+    "home": "AAEGB, startsida",
+    "take_part": "Engagera dig",
+    "articles": "Artiklar"
   },
   "hero": {
     "h1": "Utbildning i Cacine sedan 1997",
@@ -81,7 +83,6 @@
   },
   "donate": {
     "h2": "Bli fadder i ett år, från 130 real",
-    "p": "Välj årskurs och ge en gång om året. Stödet hjälper till med utbildning, hälsa och mat i Cacine.",
     "amounts_label": "Belopp per år och årskurs",
     "amounts": [
       {
@@ -105,50 +106,16 @@
         "text": "Årskurs 10–12"
       }
     ],
-    "pix_title": "Ge från Brasilien via PIX",
     "pix_key": "PIX-nyckel (CNPJ)",
     "copy": "Kopiera PIX-nyckeln",
     "copied": "Nyckeln kopierad",
     "bank": "Eller via banköverföring",
     "bank_line": "Cora (403), kontor 0001, konto 6056291-9",
     "holder": "Kontot tillhör Associação Mãos Que Compartilham, som företräder AAEGB i Brasilien.",
-    "fund": "Vill du i stället stödja fonden för volontärer och lärarutbildning, skriv det när du skickar kvittot.",
     "receipt": "Skicka kvitto",
-    "abroad": "Ge från ett annat land",
-    "steps": [
-      "Välj elevens årskurs.",
-      "Ge via PIX eller banköverföring.",
-      "Skicka kvittot med namn och telefonnummer.",
-      "Få nyheter, brev och bilder från eleven."
-    ],
     "accounts": "Mãos Que Compartilham tar emot gåvor i Brasilien och visar en del av det som skickas på Instagram:"
   },
-  "join": {
-    "h2": "Fler sätt att hjälpa",
-    "student": {
-      "title": "Bli fadder",
-      "text": "Stöd en elev i ett år och få nyheter, brev och bilder.",
-      "action": "Jag vill bli fadder"
-    },
-    "church": {
-      "title": "Engagera din kyrka",
-      "text": "Be om bilder, årsrapporten eller ett samtal på nätet med rektorn för att presentera projektet.",
-      "action": "Beställ material"
-    },
-    "pray": {
-      "title": "Be för arbetet",
-      "text": "För de 21 lärarna, volontärernas trygghet, maten i matsalen och elevernas hälsa.",
-      "action": "Skicka ett meddelande"
-    }
-  },
   "form": {
-    "name": "Fullständigt namn",
-    "email": "E-post",
-    "phone": "Telefon eller WhatsApp",
-    "area": "Vad du kan hjälpa till med",
-    "area_hint": "Till exempel: undervisning, IT, hälsa, administration",
-    "church": "Kyrka och ort",
-    "message": "Meddelande",
     "optional": "valfritt",
     "submit": "Öppna färdigt mejl",
     "how": "Knappen öppnar ditt e-postprogram med meddelandet färdigskrivet. Det skickas först när du trycker på Skicka.",
@@ -160,17 +127,14 @@
     "edit": "Tillbaka till formuläret",
     "close": "Stäng",
     "subjects": {
-      "volunteer": "Volontäransökan",
-      "student": "Jag vill bli fadder",
-      "church": "Material till kyrkan",
-      "pray": "Meddelande till teamet i Cacine",
       "receipt": "Kvitto på gåva",
-      "abroad": "Gåva från ett annat land",
       "report": "Beställning av årsrapporten 2025/2026"
     }
   },
   "volunteer_form": {
-    "title": "Jag vill bli volontär"
+    "title": "Jag vill bli volontär",
+    "text": "Berätta om din erfarenhet och när du kan åka. En ansökan garanterar inte godkännande.",
+    "action": "Fyll i formuläret"
   },
   "results": {
     "h2": "Vart stödet går",
@@ -411,7 +375,7 @@
       "Lämna gåvor till direktorn, som förmedlar dem till projekten",
       "Ge inga löften till byborna; prata med direktorn om du är osäker"
     ],
-    "contact": "En ansökan garanterar inte godkännande. Skriv till AAEGB:s direktor för att ansöka eller ställa frågor:",
+    "contact": "Frågor? Skriv till AAEGB:s direktor:",
     "roles_title": "Uppgifter och minsta tid"
   },
   "photos": {

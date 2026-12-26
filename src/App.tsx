@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { Suspense, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
@@ -24,7 +24,9 @@ function App() {
       <Header />
       <main id="top" tabIndex={-1}>
         {route ? (
-          route.render(slug)
+          <Suspense fallback={<div className="page-loading" aria-busy="true" />}>
+            {route.render(slug)}
+          </Suspense>
         ) : (
           <section className="section">
             <h1>{t('not_found.h1')}</h1>

@@ -1,13 +1,19 @@
 import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
 
-import pt from './locales/pt.json'
-import enJson from './locales/en.json'
-import svJson from './locales/sv.json'
+import ptBase from './locales/pt.json'
+import enBase from './locales/en.json'
+import svBase from './locales/sv.json'
+import ptPages from './locales/pages/pt.json'
+import enPages from './locales/pages/en.json'
+import svPages from './locales/pages/sv.json'
+
+// Doação, formulários e artigos ficam em locales/pages.
+const pt = { ...ptBase, ...ptPages }
 
 // O português define a estrutura: se faltar um texto em outro idioma, o build falha.
-const en: typeof pt = enJson
-const sv: typeof pt = svJson
+const en: typeof pt = { ...enBase, ...enPages }
+const sv: typeof pt = { ...svBase, ...svPages }
 
 export const LANGUAGES = [
   { code: 'pt', label: 'PT', name: 'Português', htmlLang: 'pt-BR' },

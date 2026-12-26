@@ -20,7 +20,21 @@ As variáveis `VITE_FIREBASE_*` (veja `.env.example`) só ligam as estatísticas
 - E-mails, PIX e links: `src/contacts.ts`. A conta bancária está nos arquivos de texto, em `donate.bank_line`.
 - Fotos: arquivos em `public/images/fotos`, registrados em `src/photos.ts`.
 
-Os formulários abrem o programa de e-mail da pessoa com a mensagem pronta. O site não guarda dados.
+- Doação, formulários e artigos: textos em `src/i18n/locales/pages`, valores sugeridos e páginas de cartão em `src/giving.ts`, campos dos formulários em `src/forms.ts`.
+
+Os formulários abrem o programa de e-mail da pessoa com a mensagem pronta, e o site não guarda dados.
+Para receber as respostas numa planilha da associação, siga `docs/formularios/README.md`.
+
+## Cartão e doação mensal automática
+
+Crie a página de pagamento no serviço escolhido e cole o endereço em `CARD_LINKS`, em `src/giving.ts`.
+O botão "Doar com cartão" aparece sozinho. Nunca coloque senhas ou chaves secretas no repositório.
+
+## Publicar um artigo
+
+1. Copie `src/content/artigos/_modelo.pt.md` para `nome-do-artigo.pt.md`, só com letras minúsculas, números e hífens.
+2. Preencha o cabeçalho e o texto. Faça também as versões `.en.md` e `.sv.md`.
+3. Abra um pull request. Com o primeiro artigo, "Artigos" aparece no menu.
 
 ## Publicação
 

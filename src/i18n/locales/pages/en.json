@@ -1,0 +1,206 @@
+{
+  "give": {
+    "h1": "Give to Cacine",
+    "lead": "Choose how to help: sponsor a student, give every month or give once.",
+    "origin": "Where are you giving from?",
+    "brazil": "Brazil",
+    "abroad": "Another country",
+    "frequency": "How often?",
+    "monthly": "Every month",
+    "once": "Once",
+    "amount": "How much would you like to give?",
+    "other": "Other amount",
+    "custom": "Amount in Brazilian reais",
+    "invalid": "Enter an amount, such as 80 or 80.50.",
+    "any_amount": "Any amount you choose",
+    "purpose": "How would you like to help?",
+    "purposes": {
+      "student": "Sponsor a student for a year",
+      "general": "Give where it is needed most",
+      "fund": "Support volunteers and teacher training"
+    },
+    "monthly_title": "Monthly gift by PIX",
+    "once_title": "One-time gift by PIX",
+    "monthly_steps": [
+      "Copy the PIX key below and open your bank's app.",
+      "Choose to pay with PIX and paste the key.",
+      "Enter the amount and choose to schedule it and repeat every month.",
+      "Check that the recipient is Associação Mãos Que Compartilham, then confirm."
+    ],
+    "once_text": "Point your bank app's camera at the code, or copy the code and use PIX copy and paste. Before you confirm, check that the recipient is Associação Mãos Que Compartilham.",
+    "qr": "QR code to give by PIX",
+    "copy_code": "Copy PIX code",
+    "code_copied": "Code copied",
+    "card": "Give by card",
+    "abroad_title": "Give from another country",
+    "abroad_text": "PIX only works with a Brazilian bank account. Tell us where you want to give from, and the team will reply with the best way.",
+    "receipt_title": "Let us know",
+    "receipt_text": "Send the receipt by email. That is how we know who gave and what you want to support.",
+    "questions_title": "Common questions",
+    "questions": [
+      {
+        "q": "How do I change or cancel a monthly gift?",
+        "a": "In your bank's app, under scheduled PIX payments. The association has no access to your account and does not charge you."
+      },
+      {
+        "q": "Who receives the money?",
+        "a": "Associação Mãos Que Compartilham, which represents AAEGB in Brazil."
+      },
+      {
+        "q": "Does this site store my bank details?",
+        "a": "No. The payment happens only in your bank's app."
+      }
+    ],
+    "student_title": "Sponsor a student by PIX",
+    "per_year": "per year",
+    "student_receipt": "Send the receipt with your name and phone number to receive news, letters and photos of the student.",
+    "more": "Want to help in another way?",
+    "more_link": "See other ways to get involved",
+    "receipt_name": "My name",
+    "receipt_phone": "My phone number"
+  },
+  "take_part": {
+    "h1": "Get involved",
+    "lead": "Choose how you want to walk alongside Cacine and fill in the form. Someone on the team reads every message.",
+    "how": "How would you like to get involved?",
+    "choose": "Choose an option",
+    "submit": "Send",
+    "sending": "Sending...",
+    "sent": "Message sent",
+    "sent_text": "Thank you for writing. The team will reply using the contact details you left.",
+    "failed": "Your message could not be sent",
+    "failed_text": "Your answers are below. Copy the message and email it to:",
+    "consent": "I allow AAEGB to use these details only to reply to me.",
+    "privacy": "Please do not send documents, passwords or health information here. To correct or delete your details, write to",
+    "forms": {
+      "volunteer": {
+        "option": "Volunteer",
+        "title": "I want to volunteer",
+        "text": "For people who want to serve in Cacine for a period of time. Applying does not guarantee acceptance.",
+        "subject": "Volunteer application"
+      },
+      "team": {
+        "option": "Bring a group or team",
+        "title": "I want to bring a team",
+        "text": "For churches, schools and organizations planning a group trip. Write to us before buying tickets.",
+        "subject": "Volunteer team for Cacine"
+      },
+      "church": {
+        "option": "Involve my church",
+        "title": "I want to involve my church",
+        "text": "Ask for materials, invite the team to an online conversation or tell us how your church wants to help.",
+        "subject": "Church contact"
+      },
+      "partner": {
+        "option": "Propose a partnership",
+        "title": "I want to propose a partnership",
+        "text": "For companies, schools, NGOs and foundations that want to support a project.",
+        "subject": "Partnership proposal"
+      },
+      "student": {
+        "option": "Sponsor a student",
+        "title": "I want to sponsor a student",
+        "text": "Leave your contact details to receive information about the sponsorship program.",
+        "subject": "I want to sponsor a student"
+      },
+      "pray": {
+        "option": "Pray for the mission",
+        "title": "I want to pray for Cacine",
+        "text": "Send a few words or a prayer to the team and the students.",
+        "subject": "Message for the team in Cacine"
+      },
+      "abroad": {
+        "subject": "Giving from another country"
+      },
+      "article": {
+        "title": "Send a text",
+        "subject": "Article proposal"
+      }
+    },
+    "fields": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone or WhatsApp",
+      "place": "City and country",
+      "area": "Where you want to help",
+      "period": "When and for how long",
+      "languages": "Languages you speak",
+      "experience": "Your training and experience",
+      "reference": "Who recommends you",
+      "message": "Message",
+      "group": "Group name",
+      "people": "How many people",
+      "plan": "What the group wants to do",
+      "church": "Church name",
+      "interest": "How we can help",
+      "organization": "Organization name",
+      "support": "Type of support",
+      "bio": "About you, in one sentence",
+      "theme": "Topic",
+      "title": "Title",
+      "text": "Text or summary"
+    },
+    "hints": {
+      "period": "For example: October to December",
+      "reference": "An AAEGB member, a partner organization or your church",
+      "plan": "For example: teaching, health, building work, children's activities",
+      "bio": "Shown next to the text if it is published",
+      "text": "It can be the full text or just the idea"
+    },
+    "options": {
+      "area": [
+        "Teaching and teacher training",
+        "Early childhood education",
+        "Library",
+        "Student House",
+        "Radio and communication",
+        "IT",
+        "Tailoring",
+        "Health",
+        "Kitchen and hospitality",
+        "Administration and accounts",
+        "Religious work",
+        "Other"
+      ],
+      "interest": [
+        "Get photos and the report to present the project",
+        "Arrange an online conversation with the team",
+        "Support a project regularly",
+        "Send volunteers",
+        "Something else"
+      ],
+      "support": [
+        "Funding for a project",
+        "Equipment, books or materials",
+        "Services or technical knowledge",
+        "Sending volunteers",
+        "Other"
+      ],
+      "theme": [
+        "Caring for others",
+        "Humanitarian work",
+        "Education",
+        "Life in Cacine",
+        "Volunteering experience",
+        "Other"
+      ]
+    }
+  },
+  "articles": {
+    "h1": "Articles",
+    "lead": "Writing about caring for others, education and humanitarian work, by people who walk alongside AAEGB.",
+    "empty": "The first articles are being prepared.",
+    "back": "All articles",
+    "missing": "This article was not found",
+    "untranslated": "This article has not been translated into English yet.",
+    "write_title": "Write for us",
+    "write_text": "Have you lived or studied something that helps people care for others? Send us your text or your idea.",
+    "rules": [
+      "The text must be your own and respect everyone it mentions.",
+      "Do not identify children by name, and only send photos you have permission to use.",
+      "Give the source of numbers and facts.",
+      "The team reads every proposal and agrees any changes with you before publishing.",
+      "If your text is accepted, the team takes care of translating it into the site's other languages."
+    ]
+  }
+}

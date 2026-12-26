@@ -1,7 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { EMAILS } from '../contacts'
-import { ContactForm } from './ContactForm'
 import { Fold } from './Fold'
+import { Link } from './Link'
 import { Photo } from './Photo'
 
 interface Opportunity {
@@ -57,18 +57,11 @@ export function Volunteer() {
           </div>
 
           <div className="pocket">
-            <h3>{t('volunteer_form.title')}</h3>
-            <ContactForm
-              to={EMAILS.association}
-              subject={t('form.subjects.volunteer')}
-              fields={[
-                { name: 'name', required: true },
-                { name: 'email', required: true },
-                { name: 'phone' },
-                { name: 'area', required: true },
-                { name: 'message' },
-              ]}
-            />
+            <h2>{t('volunteer_form.title')}</h2>
+            <p>{t('volunteer_form.text')}</p>
+            <Link className="button button-green button-block" to="/participar?como=voluntario">
+              {t('volunteer_form.action')}
+            </Link>
             <p className="form-note">
               {t('volunteer_guide.contact')}{' '}
               <a href={`mailto:${EMAILS.association}`}>{EMAILS.association}</a>

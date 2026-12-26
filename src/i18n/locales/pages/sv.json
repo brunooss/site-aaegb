@@ -1,0 +1,206 @@
+{
+  "give": {
+    "h1": "Ge till Cacine",
+    "lead": "Välj hur du vill hjälpa: bli fadder, ge varje månad eller ge en gång.",
+    "origin": "Varifrån vill du ge?",
+    "brazil": "Brasilien",
+    "abroad": "Ett annat land",
+    "frequency": "Hur ofta?",
+    "monthly": "Varje månad",
+    "once": "En gång",
+    "amount": "Hur mycket vill du ge?",
+    "other": "Annat belopp",
+    "custom": "Belopp i brasilianska real",
+    "invalid": "Skriv ett belopp, till exempel 80 eller 80,50.",
+    "any_amount": "Valfritt belopp",
+    "purpose": "Hur vill du hjälpa?",
+    "purposes": {
+      "student": "Bli fadder för en elev i ett år",
+      "general": "Ge där det behövs mest",
+      "fund": "Stödja volontärer och lärarutbildning"
+    },
+    "monthly_title": "Månadsgåva via PIX",
+    "once_title": "Engångsgåva via PIX",
+    "monthly_steps": [
+      "Kopiera PIX-nyckeln nedan och öppna din banks app.",
+      "Välj att betala med PIX och klistra in nyckeln.",
+      "Skriv beloppet och välj att schemalägga och upprepa varje månad.",
+      "Kontrollera att mottagaren är Associação Mãos Que Compartilham och bekräfta."
+    ],
+    "once_text": "Rikta bankappens kamera mot koden, eller kopiera koden och klistra in den under PIX i appen. Kontrollera att mottagaren är Associação Mãos Que Compartilham innan du bekräftar.",
+    "qr": "QR-kod för att ge via PIX",
+    "copy_code": "Kopiera PIX-koden",
+    "code_copied": "Koden kopierad",
+    "card": "Ge med kort",
+    "abroad_title": "Ge från ett annat land",
+    "abroad_text": "PIX fungerar bara med ett brasilianskt bankkonto. Berätta varifrån du vill ge, så svarar teamet med det bästa sättet.",
+    "receipt_title": "Berätta för oss",
+    "receipt_text": "Skicka kvittot med e-post. Då vet vi vem som har gett och vad du vill stödja.",
+    "questions_title": "Vanliga frågor",
+    "questions": [
+      {
+        "q": "Hur ändrar eller avslutar jag en månadsgåva?",
+        "a": "I din banks app, under schemalagda PIX-betalningar. Föreningen har inte tillgång till ditt konto och drar inga pengar."
+      },
+      {
+        "q": "Vem tar emot pengarna?",
+        "a": "Associação Mãos Que Compartilham, som företräder AAEGB i Brasilien."
+      },
+      {
+        "q": "Sparar webbplatsen mina bankuppgifter?",
+        "a": "Nej. Betalningen sker bara i din banks app."
+      }
+    ],
+    "student_title": "Bli fadder via PIX",
+    "per_year": "per år",
+    "student_receipt": "Skicka kvittot med namn och telefonnummer så får du nyheter, brev och bilder från eleven.",
+    "more": "Vill du hjälpa på ett annat sätt?",
+    "more_link": "Se fler sätt att engagera dig",
+    "receipt_name": "Mitt namn",
+    "receipt_phone": "Mitt telefonnummer"
+  },
+  "take_part": {
+    "h1": "Engagera dig",
+    "lead": "Välj hur du vill vara med och fyll i formuläret. Någon i teamet läser varje meddelande.",
+    "how": "Hur vill du engagera dig?",
+    "choose": "Välj ett alternativ",
+    "submit": "Skicka",
+    "sending": "Skickar...",
+    "sent": "Meddelandet har skickats",
+    "sent_text": "Tack för att du skrev. Teamet svarar via de kontaktuppgifter du lämnade.",
+    "failed": "Det gick inte att skicka",
+    "failed_text": "Dina svar finns nedan. Kopiera meddelandet och mejla det till:",
+    "consent": "Jag tillåter att AAEGB använder uppgifterna enbart för att svara mig.",
+    "privacy": "Skicka inte dokument, lösenord eller hälsouppgifter här. Skriv till oss om du vill rätta eller radera dina uppgifter:",
+    "forms": {
+      "volunteer": {
+        "option": "Bli volontär",
+        "title": "Jag vill bli volontär",
+        "text": "För dig som vill arbeta i Cacine under en period. En ansökan är ingen garanti för att bli antagen.",
+        "subject": "Volontäransökan"
+      },
+      "team": {
+        "option": "Resa med en grupp",
+        "title": "Jag vill komma med en grupp",
+        "text": "För kyrkor, skolor och organisationer som planerar en gruppresa. Skriv till oss innan ni köper biljetter.",
+        "subject": "Volontärgrupp till Cacine"
+      },
+      "church": {
+        "option": "Engagera min kyrka",
+        "title": "Jag vill engagera min kyrka",
+        "text": "Be om material, bjud in teamet till ett samtal på nätet eller berätta hur kyrkan vill hjälpa till.",
+        "subject": "Kontakt från kyrka"
+      },
+      "partner": {
+        "option": "Föreslå ett samarbete",
+        "title": "Jag vill föreslå ett samarbete",
+        "text": "För företag, skolor, organisationer och stiftelser som vill stödja ett projekt.",
+        "subject": "Förslag om samarbete"
+      },
+      "student": {
+        "option": "Bli fadder",
+        "title": "Jag vill bli fadder",
+        "text": "Lämna dina kontaktuppgifter så får du information om fadderprogrammet.",
+        "subject": "Jag vill bli fadder"
+      },
+      "pray": {
+        "option": "Be för arbetet",
+        "title": "Jag vill be för Cacine",
+        "text": "Skicka några ord eller en bön till teamet och eleverna.",
+        "subject": "Meddelande till teamet i Cacine"
+      },
+      "abroad": {
+        "subject": "Gåva från ett annat land"
+      },
+      "article": {
+        "title": "Skicka en text",
+        "subject": "Förslag på artikel"
+      }
+    },
+    "fields": {
+      "name": "Fullständigt namn",
+      "email": "E-post",
+      "phone": "Telefon eller WhatsApp",
+      "place": "Ort och land",
+      "area": "Vad du vill hjälpa till med",
+      "period": "När och hur länge",
+      "languages": "Språk du talar",
+      "experience": "Din utbildning och erfarenhet",
+      "reference": "Vem som rekommenderar dig",
+      "message": "Meddelande",
+      "group": "Gruppens namn",
+      "people": "Antal personer",
+      "plan": "Vad gruppen vill göra",
+      "church": "Kyrkans namn",
+      "interest": "Hur vi kan hjälpa till",
+      "organization": "Organisationens namn",
+      "support": "Typ av stöd",
+      "bio": "Om dig, i en mening",
+      "theme": "Ämne",
+      "title": "Titel",
+      "text": "Text eller sammanfattning"
+    },
+    "hints": {
+      "period": "Till exempel: oktober till december",
+      "reference": "En medlem i AAEGB, en partnerorganisation eller din kyrka",
+      "plan": "Till exempel: undervisning, hälsa, byggarbete, aktiviteter för barn",
+      "bio": "Visas vid texten om den publiceras",
+      "text": "Det kan vara hela texten eller bara idén"
+    },
+    "options": {
+      "area": [
+        "Undervisning och lärarutbildning",
+        "Förskola",
+        "Bibliotek",
+        "Elevhemmet",
+        "Radio och kommunikation",
+        "IT",
+        "Skrädderi",
+        "Hälsa",
+        "Kök och gästfrihet",
+        "Administration och ekonomi",
+        "Religiöst arbete",
+        "Annat"
+      ],
+      "interest": [
+        "Få bilder och rapporten för att presentera projektet",
+        "Boka ett samtal på nätet med teamet",
+        "Stödja ett projekt regelbundet",
+        "Skicka volontärer",
+        "Något annat"
+      ],
+      "support": [
+        "Ekonomiskt stöd till ett projekt",
+        "Utrustning, böcker eller material",
+        "Tjänster eller teknisk kunskap",
+        "Skicka volontärer",
+        "Annat"
+      ],
+      "theme": [
+        "Omsorg om andra",
+        "Humanitärt arbete",
+        "Utbildning",
+        "Livet i Cacine",
+        "Erfarenheter som volontär",
+        "Annat"
+      ]
+    }
+  },
+  "articles": {
+    "h1": "Artiklar",
+    "lead": "Texter om omsorg om andra, utbildning och humanitärt arbete, skrivna av människor som följer AAEGB.",
+    "empty": "De första texterna är på väg.",
+    "back": "Alla artiklar",
+    "missing": "Artikeln hittades inte",
+    "untranslated": "Artikeln är ännu inte översatt till svenska.",
+    "write_title": "Skriv för oss",
+    "write_text": "Har du upplevt eller studerat något som hjälper andra att visa omsorg? Skicka din text eller din idé.",
+    "rules": [
+      "Texten ska vara din egen och visa respekt för alla som nämns.",
+      "Nämn inte barn vid namn och skicka bara bilder som du har tillstånd att använda.",
+      "Ange källa för siffror och fakta.",
+      "Teamet läser alla förslag och kommer överens med dig om ändringar före publicering.",
+      "Om texten antas ordnar teamet översättningen till webbplatsens övriga språk."
+    ]
+  }
+}
