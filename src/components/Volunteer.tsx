@@ -57,7 +57,7 @@ export function Volunteer() {
           </div>
 
           <div className="pocket">
-            <h3>{t('volunteer_form.title')}</h3>
+            <h2>{t('volunteer_form.title')}</h2>
             <ContactForm
               to={EMAILS.association}
               subject={t('form.subjects.volunteer')}

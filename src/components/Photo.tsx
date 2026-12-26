@@ -6,9 +6,11 @@ interface Props {
   sizes: string
   className?: string
   priority?: boolean
+  /** Só ambientação: leitores de tela ignoram. */
+  decorative?: boolean
 }
 
-export function Photo({ name, sizes, className, priority = false }: Props) {
+export function Photo({ name, sizes, className, priority = false, decorative = false }: Props) {
   const { t } = useTranslation()
   const { base, widths, width, height } = PHOTOS[name]
   return (
@@ -19,7 +21,7 @@ export function Photo({ name, sizes, className, priority = false }: Props) {
       sizes={sizes}
       width={width}
       height={height}
-      alt={t(`photos.${name}`)}
+      alt={decorative ? '' : t(`photos.${name}`)}
       loading={priority ? 'eager' : 'lazy'}
       fetchPriority={priority ? 'high' : 'auto'}
     />

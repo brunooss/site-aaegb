@@ -5,22 +5,12 @@ import { ContactForm, type FieldName } from './ContactForm'
 import { Dialog } from './Dialog'
 
 interface Way {
-  key: 'student' | 'church' | 'pray'
+  key: 'church' | 'pray'
   to: string
   fields: { name: FieldName; required?: boolean }[]
 }
 
 const WAYS: Way[] = [
-  {
-    key: 'student',
-    to: EMAILS.school,
-    fields: [
-      { name: 'name', required: true },
-      { name: 'email', required: true },
-      { name: 'phone' },
-      { name: 'message' },
-    ],
-  },
   {
     key: 'church',
     to: EMAILS.association,

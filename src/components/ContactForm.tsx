@@ -1,4 +1,4 @@
-import { useId, useState, type FormEvent } from 'react'
+import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import { useTranslation } from 'react-i18next'
 import { mailto } from '../contacts'
 import { CopyButton } from './CopyButton'
@@ -23,6 +23,13 @@ export function ContactForm({ to, subject, fields }: Props) {
   const id = useId()
   const [values, setValues] = useState<Partial<Record<FieldName, string>>>({})
   const [prepared, setPrepared] = useState<string | null>(null)
+  const result = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (prepared === null) return
+    result.current?.scrollIntoView({ block: 'start' })
+    result.current?.focus({ preventScroll: true })
+  }, [prepared])
 
   const handleSubmit = (event: FormEvent) => {
     event.preventDefault()
@@ -36,8 +43,8 @@ export function ContactForm({ to, subject, fields }: Props) {
 
   if (prepared !== null) {
     return (
-      <div className="form-ready" role="status">
-        <h4>{t('form.ready')}</h4>
+      <div className="form-ready" ref={result} tabIndex={-1}>
+        <h3>{t('form.ready')}</h3>
         <p>
           {t('form.ready_text')} <a href={mailto(to, subject, prepared)}>{to}</a>
         </p>
