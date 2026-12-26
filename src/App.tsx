@@ -1,19 +1,20 @@
+import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
-import { About } from './components/About'
-import { Donate } from './components/Donate'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
-import { Hero } from './components/Hero'
-import { Join } from './components/Join'
-import { Partners } from './components/Partners'
-import { Place } from './components/Place'
-import { Projects } from './components/Projects'
-import { Results } from './components/Results'
-import { Story } from './components/Story'
-import { Volunteer } from './components/Volunteer'
+import { Link } from './components/Link'
+import { useRoute } from './router'
+import { ROUTES } from './routes'
 
 function App() {
   const { t } = useTranslation()
+  const { page, slug } = useRoute()
+  const route = ROUTES.find(({ path }) => path === page)
+  const title = route?.nav ? `${t(`nav.${route.nav}`)} · AAEGB` : t('meta.title')
+
+  useEffect(() => {
+    document.title = title
+  }, [title])
 
   return (
     <>
@@ -21,17 +22,18 @@ function App() {
         {t('nav.skip')}
       </a>
       <Header />
-      <main id="top">
-        <Hero />
-        <About />
-        <Projects />
-        <Results />
-        <Donate />
-        <Story />
-        <Place />
-        <Volunteer />
-        <Join />
-        <Partners />
+      <main id="top" tabIndex={-1}>
+        {route ? (
+          route.render(slug)
+        ) : (
+          <section className="section">
+            <h1>{t('not_found.h1')}</h1>
+            <p className="lead">{t('not_found.p')}</p>
+            <p className="lead">
+              <Link to="/">{t('not_found.home')}</Link>
+            </p>
+          </section>
+        )}
       </main>
       <Footer />
     </>

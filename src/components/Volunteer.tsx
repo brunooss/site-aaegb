@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { EMAILS } from '../contacts'
 import { ContactForm } from './ContactForm'
+import { Fold } from './Fold'
 import { Photo } from './Photo'
 
 interface Opportunity {
@@ -16,11 +17,11 @@ export function Volunteer() {
   const steps = t('volunteer_guide.steps', { returnObjects: true }) as string[]
 
   return (
-    <section className="volunteer" id="voluntariado">
+    <section className="volunteer">
       <div className="section">
         <div className="split-head">
           <div className="section-head">
-            <h2>{t('volunteer_guide.h2')}</h2>
+            <h1>{t('volunteer_guide.h2')}</h1>
             <p className="lead">{t('volunteer_guide.p')}</p>
           </div>
           <Photo name="english" sizes="(min-width: 900px) 560px, 100vw" />
@@ -28,31 +29,31 @@ export function Volunteer() {
 
         <div className="volunteer-grid">
           <div>
-            <ul className="opportunities">
-              {opportunities.map(({ place, time, roles }) => (
-                <li key={place}>
-                  <strong>{place}</strong>
-                  <span>{roles}</span>
-                  <em>{time}</em>
-                </li>
-              ))}
-            </ul>
-            <details>
-              <summary>{t('volunteer_guide.requirements_title')}</summary>
+            <Fold title={t('volunteer_guide.roles_title')} openOnDesktop>
+              <ul className="opportunities">
+                {opportunities.map(({ place, time, roles }) => (
+                  <li key={place}>
+                    <strong>{place}</strong>
+                    <span>{roles}</span>
+                    <em>{time}</em>
+                  </li>
+                ))}
+              </ul>
+            </Fold>
+            <Fold title={t('volunteer_guide.requirements_title')}>
               <ul>
                 {requirements.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-            </details>
-            <details>
-              <summary>{t('volunteer_guide.steps_title')}</summary>
+            </Fold>
+            <Fold title={t('volunteer_guide.steps_title')}>
               <ul>
                 {steps.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-            </details>
+            </Fold>
           </div>
 
           <div className="pocket">

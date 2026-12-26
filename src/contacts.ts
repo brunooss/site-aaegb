@@ -8,6 +8,7 @@ export const EMAILS = {
 export const PIX_KEY = '37.747.064/0001-60'
 
 export const LINKS = {
+  /** Mãos Que Compartilham: capta recursos no Brasil e presta contas do apadrinhamento. */
   instagram: 'https://www.instagram.com/maosquecompartilham/',
   youtube: 'https://www.youtube.com/channel/UCWhKQkB8Q7U8QULtUKTv9-Q',
   schoolMap: 'https://www.google.com/maps/search/?api=1&query=11.1225534%2C-15.0150843',

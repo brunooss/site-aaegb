@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import { LINKS } from '../contacts'
 
 interface Partner {
   name: string
@@ -8,7 +9,7 @@ interface Partner {
 
 /** Na mesma ordem de `partners.items` nos arquivos de idioma. */
 const PARTNER_URLS: (string | null)[] = [
-  null,
+  LINKS.instagram,
   'https://sermaisvalia.org',
   'https://mundoasorrir.org',
   'https://gondviselesalapitvany.hu',
