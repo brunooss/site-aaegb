@@ -1,23 +1,19 @@
 import { useTranslation } from 'react-i18next'
-
-const LANGUAGES = [
-  { code: 'pt', label: 'PT' },
-  { code: 'en', label: 'EN' },
-  { code: 'sv', label: 'SV' },
-]
+import { LANGUAGES } from '../i18n'
 
 export function LanguageSelector() {
-  const { i18n } = useTranslation()
-  const current = i18n.language
+  const { t, i18n } = useTranslation()
 
   return (
-    <div className="lang-selector" role="group" aria-label="Language">
-      {LANGUAGES.map(({ code, label }) => (
+    <div className="lang-selector" role="group" aria-label={t('nav.language')}>
+      {LANGUAGES.map(({ code, label, name, htmlLang }) => (
         <button
           key={code}
-          className={current === code ? 'lang-btn active' : 'lang-btn'}
+          type="button"
+          lang={htmlLang}
+          aria-label={name}
+          aria-pressed={i18n.language === code}
           onClick={() => i18n.changeLanguage(code)}
-          aria-pressed={current === code}
         >
           {label}
         </button>

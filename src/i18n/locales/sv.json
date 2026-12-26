@@ -1,30 +1,260 @@
 {
+  "meta": {
+    "title": "AAEGB · Skolornas vänner i Guinea-Bissau",
+    "description": "AAEGB driver Escola Betel och projekt för hälsa, vatten och radio i Cacine i södra Guinea-Bissau sedan 1997."
+  },
   "nav": {
+    "label": "Huvudmeny",
+    "open": "Öppna menyn",
+    "close": "Stäng menyn",
+    "language": "Språk",
+    "skip": "Hoppa till innehållet",
     "about": "Om oss",
     "projects": "Projekt",
-    "impact": "Resultat 2025/2026",
-    "transparency": "Transparens",
-    "partner": "Bli partner"
+    "volunteer": "Volontär",
+    "results": "Resultat",
+    "donate": "Ge en gåva",
+    "home": "AAEGB, startsida"
   },
   "hero": {
-    "kicker": "Cacine · Guinea-Bissau · Grundad 1997 (29 År)",
-    "h1_line1": "Vi är en plattform för",
-    "h1_line2": "samhällsutveckling.",
-    "lead_before": "Under läsåret 2025/2026 tog Escola Betel hand om ",
-    "lead_strong": "845 barn och ungdomar",
-    "lead_after": " i Cacine-sektorn, med utbildning från förskola till gymnasium, boende, dagliga måltider, hälsovård, digital inkludering och kompetensutveckling för det lokala teamet.",
-    "cta_primary": "Bli volontär på plats",
-    "cta_secondary": "Se våra projekt ↓"
+    "h1": "Utbildning i Cacine sedan 1997",
+    "lead": "Escola Betel tar emot 845 barn och unga i södra Guinea-Bissau, från förskola till årskurs 12, med undervisning, daglig måltid och hälsovård.",
+    "donate": "Stöd en elev",
+    "volunteer": "Bli volontär",
+    "photo_alt": "Elever på Escola Betel i sina gulgröna uniformer, i Cacine"
+  },
+  "numbers": {
+    "title": "Läsåret 2025/2026 i siffror",
+    "items": {
+      "students": "inskrivna elever",
+      "passed": "elever godkända (83,3 %)",
+      "meals": "måltider serverade per år",
+      "boarding": "platser i Studenthuset"
+    },
+    "meals_value": "102 000+"
+  },
+  "projects_section": {
+    "h2": "Vad vi gör i Cacine",
+    "p": "Skolan är hjärtat i arbetet. Runt den finns matsalen, internatet, radion, IT-skolan och de byggen som byborna ber om."
+  },
+  "projects": {
+    "school": {
+      "title": "Escola Betel",
+      "text": "Tre skift, från förskola till årskurs 12, med 21 lärare. Det var med skolan allt började 1997."
+    },
+    "canteen": {
+      "title": "Skolmatsal och hälsa",
+      "text": "En daglig måltid för grundskolan, ofta barnens enda den dagen. Tandläkare från Mundo a Sorrir behandlar eleverna."
+    },
+    "housing": {
+      "title": "Studenthuset",
+      "text": "Internat med 20 platser för elever från avlägsna byar, med boende, mat och läxhjälp. Färdigt 2016 med hjälp av vänner i Ungern och Sverige."
+    },
+    "digital": {
+      "title": "IT-skolan",
+      "text": "Gratis kurser med 30 platser, med volontärer och läraren Alfa Djaló. Solenergin och Starlink-uppkopplingen är skänkta från Sverige."
+    },
+    "radio": {
+      "title": "Fredens Röst Radio",
+      "text": "Närradio på 107,7 FM, i sändning sedan 2015. Programmet \"Betel no Ar\" når byarna med utbildning."
+    },
+    "sports": {
+      "title": "Idrottshallen",
+      "text": "Finansierad av partner i Ungern. Grunden är klar och takkonstruktionen pågår."
+    }
+  },
+  "place": {
+    "h2": "Cacine i södra Guinea-Bissau",
+    "p": "Cacine ligger i regionen Tombali, nära gränsen till Guinea-Conakry. Orten är centrum i en sektor med landsbygdsbyar, så kallade tabancas, som eleverna kommer från.",
+    "villages_value": "Över 90",
+    "villages": "byar i Cacine-sektorn (uppskattning)",
+    "people_value": "20 000",
+    "people": "invånare i sektorn, ungefär",
+    "note": "Det är uppskattningar: den verkliga befolkningen kan vara större än den räknade. Guinea-Bissaus fjärde folkräkning anger 94 byar och 20 383 invånare i sektorn.",
+    "source": "Källa: O Democrata, oktober 2026",
+    "map": "Se skolan på Google Maps"
+  },
+  "story": {
+    "quote": "Oändligt tacksam till Gud och till dig för förmånen att få tjäna vårt folk genom förvandlande utbildning!",
+    "author": "Pastor José Valberto T. Oliveira, rektor för Escola Betel",
+    "watch": "Se filmen från Cacine",
+    "video_title": "Film från Escola Betel i Cacine"
+  },
+  "donate": {
+    "h2": "100 real i månaden håller en elev i skolan",
+    "p": "Det är genomsnittskostnaden per elev: skolavgift, uniform, läromedel och en daglig måltid.",
+    "amounts_label": "Exempel på stöd",
+    "amounts": [
+      {
+        "value": "R$ 50",
+        "text": "en halv månad för en elev"
+      },
+      {
+        "value": "R$ 100",
+        "text": "en månad för en elev"
+      },
+      {
+        "value": "R$ 1 200",
+        "text": "ett år för en elev"
+      }
+    ],
+    "pix_title": "Ge från Brasilien via PIX",
+    "pix_key": "PIX-nyckel (CNPJ)",
+    "copy": "Kopiera PIX-nyckeln",
+    "copied": "Nyckeln kopierad",
+    "bank": "Eller via banköverföring",
+    "bank_line": "Cora (403), kontor 0001, konto 6056291-9",
+    "holder": "Kontot tillhör Associação Mãos Que Compartilham, som företräder AAEGB i Brasilien.",
+    "fund": "Vill du i stället stödja fonden för volontärer och lärarutbildning, skriv det när du skickar kvittot.",
+    "receipt": "Skicka kvitto",
+    "abroad": "Ge från ett annat land"
+  },
+  "join": {
+    "h2": "Fler sätt att hjälpa",
+    "student": {
+      "title": "Bli fadder",
+      "text": "Följ en elev med månadsstöd till skolavgift, uniform, material och mat.",
+      "action": "Jag vill bli fadder"
+    },
+    "church": {
+      "title": "Engagera din kyrka",
+      "text": "Be om bilder, årsrapporten eller ett samtal på nätet med rektorn för att presentera projektet.",
+      "action": "Beställ material"
+    },
+    "pray": {
+      "title": "Be för arbetet",
+      "text": "För de 21 lärarna, volontärernas trygghet, maten i matsalen och elevernas hälsa.",
+      "action": "Skicka ett meddelande"
+    }
+  },
+  "form": {
+    "name": "Fullständigt namn",
+    "email": "E-post",
+    "phone": "Telefon eller WhatsApp",
+    "area": "Vad du kan hjälpa till med",
+    "area_hint": "Till exempel: undervisning, IT, hälsa, administration",
+    "church": "Kyrka och ort",
+    "message": "Meddelande",
+    "optional": "valfritt",
+    "submit": "Öppna färdigt mejl",
+    "how": "Knappen öppnar ditt e-postprogram med meddelandet färdigskrivet. Det skickas först när du trycker på Skicka.",
+    "ready": "Ett steg kvar: skicka",
+    "ready_text": "Kontrollera ditt e-postprogram och tryck på Skicka. Om det inte öppnades kan du kopiera meddelandet och skicka det till:",
+    "copy": "Kopiera meddelandet",
+    "copied": "Meddelandet kopierat",
+    "copy_failed": "Det gick inte att kopiera. Markera texten och kopiera den.",
+    "edit": "Tillbaka till formuläret",
+    "close": "Stäng",
+    "subjects": {
+      "volunteer": "Volontäransökan",
+      "student": "Jag vill bli fadder",
+      "church": "Material till kyrkan",
+      "pray": "Meddelande till teamet i Cacine",
+      "receipt": "Kvitto på gåva",
+      "abroad": "Gåva från ett annat land",
+      "report": "Beställning av årsrapporten 2025/2026"
+    }
+  },
+  "volunteer_form": {
+    "title": "Jag vill bli volontär"
+  },
+  "results": {
+    "h2": "Vart stödet går",
+    "p": "En sammanfattning av vad Escola Betel rapporterat om läsåret 2025/2026.",
+    "done": "I drift",
+    "progress": "Pågår",
+    "items": [
+      {
+        "area": "Skolan",
+        "text": "845 elever: 490 pojkar och 355 flickor. 704 godkända.",
+        "status": "done"
+      },
+      {
+        "area": "Personal",
+        "text": "21 lärare och 3 kockar.",
+        "status": "done"
+      },
+      {
+        "area": "Matsalen",
+        "text": "Gratis daglig måltid i grundskolan.",
+        "status": "done"
+      },
+      {
+        "area": "Internatet",
+        "text": "20 platser, alla upptagna.",
+        "status": "done"
+      },
+      {
+        "area": "El och internet",
+        "text": "Solceller och Starlink installerade med en gåva från Sverige.",
+        "status": "done"
+      },
+      {
+        "area": "Idrottshallen",
+        "text": "Grunden klar, taket byggs. Betalas av partner i Ungern.",
+        "status": "progress"
+      }
+    ],
+    "report": "Beställ årsrapporten via e-post"
+  },
+  "partners": {
+    "h2": "De som står bakom Cacine",
+    "p": "Våra partner skickar volontärer, utbildar den lokala personalen och stöder enskilda byggprojekt.",
+    "also": "Även partner:",
+    "items": [
+      {
+        "name": "Associação Mãos Que Compartilham",
+        "country": "Brasilien",
+        "role": "Företräder AAEGB i Brasilien"
+      },
+      {
+        "name": "Ser Mais Valia",
+        "country": "Portugal",
+        "role": "Specialiserade volontärer och utbildning av personalen"
+      },
+      {
+        "name": "Mundo a Sorrir",
+        "country": "Portugal",
+        "role": "Tandhälsa och förebyggande vård"
+      },
+      {
+        "name": "Gondviselés",
+        "country": "Ungern",
+        "role": "Bygget av idrottshallen"
+      },
+      {
+        "name": "Cacines vänner",
+        "country": "Sverige",
+        "role": "Solenergi, internet och läkarbesök"
+      },
+      {
+        "name": "Vänner i Kanada",
+        "country": "Kanada",
+        "role": "Fadderstöd till elever"
+      },
+      {
+        "name": "Vänner i Senegal",
+        "country": "Senegal",
+        "role": "Regionalt samarbete"
+      }
+    ]
+  },
+  "footer": {
+    "desc": "Föreningen Skolornas vänner i Guinea-Bissau. Driver Escola Betel i Cacine.",
+    "association": "Föreningen AAEGB",
+    "school": "Escola Betel",
+    "address_title": "Adress",
+    "address": "Cacine, regionen Tombali, Guinea-Bissau. Box 295, 1001 Bissau Codex",
+    "follow": "Följ oss"
   },
   "about": {
-    "eyebrow": "Om oss",
-    "h2": "Skolornas vänner i Guinea-Bissau",
+    "h2": "Om oss",
     "p": "AAEGB är en ideell förening av volontärer med pedagogiskt, socialt och filantropiskt syfte, med säte i byn Cacine i Tombali-regionen. Föreningen främjar utbildning, särskilt för flickor, och utbildar lärare så att de kan bidra till hållbar utveckling i sina samhällen.",
     "history_title": "Vår historia",
     "milestones": [
       {
         "year": "1996",
-        "text": "läraren José Valberto Teixeira Oliveira kommer till Cacine och börjar bygga skolan tillsammans med lokalbefolkningen och vänner från Brasilien."
+        "text": "Läraren José Valberto Teixeira Oliveira kommer till Cacine och börjar bygga skolan tillsammans med lokalbefolkningen och vänner från Brasilien."
       },
       {
         "year": "1997",
@@ -32,7 +262,7 @@
       },
       {
         "year": "2009",
-        "text": "biblioteket Régulo Tcherno Camará överlämnas till samhället den 13 november."
+        "text": "Biblioteket Régulo Tcherno Camará överlämnas till samhället den 13 november."
       },
       {
         "year": "2010",
@@ -40,7 +270,7 @@
       },
       {
         "year": "2013",
-        "text": "stadgarna publiceras i Guinea-Bissaus officiella tidning nr 9 den 4 mars."
+        "text": "Stadgarna publiceras i Guinea-Bissaus officiella tidning nr 9 den 4 mars."
       },
       {
         "year": "2015",
@@ -65,38 +295,12 @@
     "values_title": "Våra värderingar",
     "values": [
       "Kärlek till nästan",
-      "Ömsesidig respekt",
-      "Ärlighet",
-      "Solidaritet",
-      "Rättvisa villkor",
-      "Social rättvisa"
+      "ömsesidig respekt",
+      "ärlighet",
+      "solidaritet",
+      "rättvisa villkor",
+      "social rättvisa"
     ]
-  },
-  "stats": {
-    "students": "Elever 2025/2026 (704 Godkända)",
-    "years": "År av Escola Betel (Sedan 1997)",
-    "villages": "Byar i Södern",
-    "families": "Platser i Studenthuset (Internat)"
-  },
-  "partners": {
-    "also": "Listas också som partners på AAEGB:s webbplats:",
-    "eyebrow": "Internationellt nätverk för volontärarbete och solidaritet",
-    "h2": "Partners förenade för Cacine",
-    "p": "AAEGBS uppdrag drivs av utsändning av kvalificerade volontärer, kunskapsöverföring och partnerskap som Ser Mais Valia och internationella allierade.",
-    "volunteer_emphasis": "Våra internationella partnerskap fokuserar i första hand på att skicka volontärer och teknisk kompetensutveckling för det lokala teamet, snarare än ekonomiska överföringar."
-  },
-  "projects_section": {
-    "eyebrow": "Verksamhetsrapport 2025/2026",
-    "h2": "Våra projekt i handling",
-    "p": "Escola Betel drivs i 3 skift och integrerar utbildning, måltider, hållbar infrastruktur och volontärutbildning för att förvandla Cacine."
-  },
-  "projects": {
-    "school": { "title": "Escola Betel (3 Skift)", "text": "845 elever från förskola till gymnasium. 704 elever godkändes under läsåret 2025/2026." },
-    "housing": { "title": "Studenthuset (Internat)", "text": "Färdigställt 2016 med hjälp av vänner i Ungern och Sverige. 20 internatplatser för utsatta elever från avlägsna byar, med läxhjälp, boende och måltider." },
-    "radio": { "title": "Fredens Röst Radio (107.7 MHz)", "text": "Programmet 'Betel i etern' med prof. Alfa Djaló, som främjar utbildning och gemenskap." },
-    "water": { "title": "Skolkantin & Rent vatten", "text": "Daglig gratis måltid för grundskolan (ofta barnets enda måltid) + tandvård med Mundo a Sorrir." },
-    "digital": { "title": "Digital inkludering & Solenergi", "text": "Solcellssystem och Starlink Internet donerat av Sverige + Datorkurs med volontärer och prof. Alfa Djaló. Gratis kurser med 30 platser per grupp." },
-    "sports": { "title": "Betel Idrottshall", "text": "Projekt finansierat av ungerska partners. Grund och fundament 100% färdiga; takstruktur nästa steg." }
   },
   "more_projects": {
     "title": "Fler AAEGB-projekt",
@@ -123,50 +327,8 @@
       }
     }
   },
-  "map": {
-    "eyebrow": "Närvaro i Territoriet",
-    "h2": "Verklig närvaro i Guinea-Bissau (Tombali-regionen).",
-    "p": "Verksamhet i Cacine-sektorn och 91 byar i söder, med stöd av volontärer och sponsorer från Ungern, Sverige, Brasilien, Kanada, Portugal (Ser Mais Valia & Mundo a Sorrir) och Senegal.",
-    "territory": ["Guinea-Bissau (Land)", "Tombali-regionen", "Cacine-sektorn (Betel HQ)", "91 Byar nådda"]
-  },
-  "story": {
-    "eyebrow": "Berättelser & Vittnesbörd",
-    "h2": "Röster från dem som lever förvandlingen",
-    "video_title": "Se det officiella vittnesbördet från Cacine",
-    "video_desc": "Se hur utbildning, skolkantin och infrastruktur bär verklig frukt i barnens och lärarnas liv.",
-    "blockquote": "\"Oändligt tacksam till Gud och dig för förmånen att tjäna vårt folk genom förvandlande utbildning!\"",
-    "author_1": "Pr. José Valberto T. Oliveira (Rektor för Escola Betel)",
-    "blockquote_2": "\"Skolkantinen garanterar den enda dagliga måltiden för många av våra barn, vilket ökar närvaron och lärandet.\"",
-    "author_2": "Pedagogiskt & Kantin-team på Betel",
-    "p": "Varje partnerskap förkortar avstånd, skyddar drömmar och multiplicerar ledare i södra Guinea-Bissau."
-  },
-  "transparency": {
-    "eyebrow": "Verksamhetsrapport 2025/2026",
-    "h2": "Transparens och Skolresultat",
-    "p": "Se de verkliga framstegen från den officiella rapporten 2025/2026 för Escola Betel i Cacine.",
-    "sheet_button": "Se Officiell Rapport 2025/2026 (PDF ↗)",
-    "checks": [
-      "845 inskrivna elever: 490 pojkar och 355 flickor (704 godkändes)",
-      "Byggande av idrottshallen 100% finansierat av ungerska partners",
-      "Skolkantin serverar dagliga måltider i grundskolan",
-      "Starlink Internet + Solenergisystem donerat av svenska volontärer",
-      "Partnerskap med Ser Mais Valia för volontärer och utbildning",
-      "Gratis tandvård och material från NGO Mundo a Sorrir (Portugal)",
-      "21 lärare och dedikerad personal utbildade i fält"
-    ]
-  },
-  "campaign": {
-    "eyebrow": "Volontär- och utbildningsfond",
-    "h2": "Stöd till volontärer och kompetensutveckling",
-    "p": "Observera att byggandet av idrottshallen var helt finansierat av ungerska partners. Fonder som förvaltas av AAEGB är avsedda för stöd till volontärer på plats och kontinuerlig utbildning av vårt lokala lärarteam.",
-    "meta_label": "Kompetensfond",
-    "raised_label": "Hallen finansierad (Ungern)",
-    "progress_text": "Stöd fonden för volontärinsatser och kontinuerlig utbildning för våra 21 lokala lärare i Cacine.",
-    "cta_all_projects": "Se alla projekt ↑"
-  },
   "volunteer_guide": {
-    "eyebrow": "Volontärguide",
-    "h2": "Här kan du hjälpa till",
+    "h2": "Bli volontär i Cacine",
     "p": "Lokala och internationella volontärer arbetar i AAEGB:s projekt utan lön. Se uppgifterna och den kortaste tjänstgöringstiden för varje projekt.",
     "opportunities": [
       {
@@ -234,95 +396,5 @@
       "Ge inga löften till byborna; prata med direktorn om du är osäker"
     ],
     "contact": "En ansökan garanterar inte godkännande. Skriv till AAEGB:s direktor för att ansöka eller ställa frågor:"
-  },
-  "participation": {
-    "eyebrow": "Största behov: Volontärarbete och kompetensutveckling",
-    "h2": "Bli en del av uppdraget att stärk liv i Cacine.",
-    "cards": {
-      "volunteer": { "title": "Bli volontär på plats", "desc": "Vårt STÖRSTA behov! Stöd utbildning av det lokala teamet, datalektioner, hälsa eller internatstyrelse." },
-      "fund": { "title": "Fond för volontärer & utbildning", "desc": "Finansiera volontärinsatser och utbildning för lokala lärare (hallen finansierad av Ungern)." },
-      "maintainer": { "title": "Bli en supporter", "desc": "Säkerställ skolavgift och dagliga måltider för barn i störst behov." },
-      "student": { "title": "Sponsra en elev", "desc": "Sponsra en elev och täck uniform, skolmateriel och måltider." },
-      "pray": { "title": "Be för missionen", "desc": "Be för lärare, elevernas hälsa och fältteamets skydd." },
-      "mobilize": { "title": "Mobilisera din kyrka", "desc": "Dela Escola Betels rapport med din församling och organisera en gåva." }
-    }
-  },
-  "modals": {
-    "close": "Stäng",
-    "maintainer": {
-      "title": "Bli supporter av Escola Betel",
-      "text": "Ditt månatliga stöd håller 21 lärare, 3 kockar och 3 skolskift igång med stabilitet.",
-      "cta": "Fortsätt till supporterprenumeration ↗"
-    },
-    "student": {
-      "title": "Sponsra en elev i Cacine",
-      "impact_title": "Vad ditt sponsring garanterar:",
-      "impact_items": [
-        "Betalning av skolavgift och läroböcker",
-        "Näringsrik daglig måltid i skolkantinen",
-        "Tandvård och förebyggande hälsovård",
-        "Garanterad plats i de 3 skiften (förskola-gymnasium)"
-      ],
-      "form_title": "Anmäl intresse för sponsring:",
-      "name": "Fullständigt namn",
-      "email": "E-postadress",
-      "submit": "Skicka ansökan om sponsring"
-    },
-    "fund": {
-      "title": "Fond för volontärer och lokalt lärarteam",
-      "subtitle": "Obs: Idrottshallen finansierades av ungerska partners. Bidrag till denna fond stödjer volontärinsatser och lokal lärarutbildning:",
-      "custom": "Anpassat belopp ($/R$)",
-      "pix_title": "Bankuppgifter & Officiell PIX (Associação Mãos Que Compartilham):",
-      "pix_key": "37.747.064/0001-60 (PIX / CNPJ)",
-      "bank_info": "Bank: 403 - Cora SCFI | Agentur: 0001 | Konto: 6056291-9 | Mottagare: Associação Mãos Que Compartilham",
-      "cta": "Bekräfta donation / Skicka kvitto ↗"
-    },
-    "volunteer": {
-      "title": "Bli volontär hos AAEGB / Escola Betel (Största behov)",
-      "desc": "Att skicka volontärer och utbilda det lokala teamet är vårt HÖGSTA BEHOV i Cacine! Prioområden: Lärarutbildning, IT/Datorer, Hälsa/Tandvård, Teknik och Internatstyrelse.",
-      "name": "Fullständigt namn",
-      "email": "E-postadress",
-      "phone": "Telefon / WhatsApp",
-      "area": "Kompetensområde (Utbildning, Hälsa, IT, Teknik)",
-      "submit": "Skicka volontäransökan"
-    },
-    "pray": {
-      "title": "Be för missionen i Cacine",
-      "gratitude": "Vi ber att Gud fortsätter att använda dig som en välsignelse för våra elever under läsåret 2026/2027!",
-      "topics_title": "Böneämnen från rapporten 2025/2026:",
-      "topics": [
-        "Visdom och urskillning för rektorn och 21 lärare",
-        "Utsändning och skydd för volontärer och utbildning av teamet",
-        "Matförsörjning till kantinen och underhåll av Studenthuset",
-        "Fysisk hälsa och skydd för 845 elever och volontärer i fält"
-      ],
-      "message_label": "Skicka ett uppmuntrande meddelande till rektor Pr. Valberto och teamet:",
-      "send": "Skicka uppmuntrande meddelande"
-    },
-    "mobilize": {
-      "title": "Mobilisera din kyrka för Cacine",
-      "desc": "Ta Escola Betels 28-årsrapport till din församling med foton, videor och vittnesbörd.",
-      "resources_title": "Tillgängliga resurser för kyrkor:",
-      "resources": [
-        "Officiell rapport 2025/2026 i PDF och fältfoton",
-        "Officiell video och byggframsteg i HD",
-        "Missionspredikan och bildpresentation",
-        "Bokning för presentation på plats eller online med Pr. Valberto"
-      ],
-      "cta": "Ladda ner mobiliseringspaket för kyrkan ↗"
-    }
-  },
-  "footer": {
-    "about_title": "AAEGB & Escola Betel",
-    "about_desc": "Föreningen Guinea-Bissaus Skolors Vänner. Representerad i Brasilien av Associação Mãos Que Compartilham. Förvandlar liv i Cacine sedan 1997.",
-    "links_title": "Navigering",
-    "contact_title": "Kontakt & Plats",
-    "email": "E-post: aaegbissau@gmail.com (föreningen) · aaegbbetelcacine@gmail.com (Escola Betel)",
-    "location": "Säte: Byn Cacine, Tombali-regionen, Guinea-Bissau · Box 295, 1001 Bissau Codex",
-    "rights": "© 2026 AAEGB - Escola Betel de Cacine. Alla rättigheter förbehållna."
-  },
-  "final_cta": {
-    "h2": "Låt oss fortsätta att bygga liv tillsammans i södra Guinea-Bissau.",
-    "button": "Jag vill bli partner nu"
   }
 }

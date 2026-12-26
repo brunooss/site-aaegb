@@ -1,30 +1,260 @@
 {
+  "meta": {
+    "title": "AAEGB · Friends of Schools in Guinea-Bissau",
+    "description": "AAEGB runs Escola Betel and health, water and radio projects in Cacine, southern Guinea-Bissau, since 1997."
+  },
   "nav": {
+    "label": "Main navigation",
+    "open": "Open menu",
+    "close": "Close menu",
+    "language": "Language",
+    "skip": "Skip to content",
     "about": "About us",
     "projects": "Projects",
-    "impact": "2025/2026 Impact",
-    "transparency": "Transparency",
-    "partner": "Become a partner"
+    "volunteer": "Volunteering",
+    "results": "Results",
+    "donate": "Donate",
+    "home": "AAEGB, home"
   },
   "hero": {
-    "kicker": "Cacine · Guinea-Bissau · Founded in 1997 (29 Years)",
-    "h1_line1": "We are a platform for",
-    "h1_line2": "community development.",
-    "lead_before": "In the 2025/2026 school year, Escola Betel served ",
-    "lead_strong": "845 children and youth",
-    "lead_after": " in the Cacine Sector, providing education from Kindergarten to High School, housing, daily meals, health care, digital inclusion, and national team capacity building.",
-    "cta_primary": "Volunteer in the field",
-    "cta_secondary": "See our projects ↓"
+    "h1": "Education in Cacine since 1997",
+    "lead": "Escola Betel serves 845 children and young people in southern Guinea-Bissau, from kindergarten to 12th grade, with lessons, a daily meal and health care.",
+    "donate": "Support a student",
+    "volunteer": "Become a volunteer",
+    "photo_alt": "Escola Betel pupils in their yellow and green uniforms, in Cacine"
+  },
+  "numbers": {
+    "title": "The 2025/2026 school year in numbers",
+    "items": {
+      "students": "students enrolled",
+      "passed": "students passed (83.3%)",
+      "meals": "meals served each year",
+      "boarding": "places in the Student House"
+    },
+    "meals_value": "102,000+"
+  },
+  "projects_section": {
+    "h2": "What we do in Cacine",
+    "p": "The school is the heart of the work. Around it run the canteen, the boarding house, the radio, the IT school and the building work the community asks for."
+  },
+  "projects": {
+    "school": {
+      "title": "Escola Betel",
+      "text": "Three shifts, from kindergarten to 12th grade, with 21 teachers. This is the school that started it all, in 1997."
+    },
+    "canteen": {
+      "title": "School canteen and health",
+      "text": "A daily meal for primary pupils, often their only one that day. Dentists from the NGO Mundo a Sorrir treat the students."
+    },
+    "housing": {
+      "title": "Student House",
+      "text": "A boarding house with 20 places for students from distant villages, with housing, meals and tutoring. Completed in 2016 with friends from Hungary and Sweden."
+    },
+    "digital": {
+      "title": "IT School",
+      "text": "Free courses with 30 places, taught by volunteers and teacher Alfa Djaló. The solar power and Starlink internet were donated from Sweden."
+    },
+    "radio": {
+      "title": "Voice of Peace Radio",
+      "text": "Community radio on 107.7 FM, on air since 2015. The programme \"Betel no Ar\" brings education to the villages."
+    },
+    "sports": {
+      "title": "Sports hall",
+      "text": "Funded by partners in Hungary. The foundations are finished and the roof structure is under way."
+    }
+  },
+  "place": {
+    "h2": "Cacine, in southern Guinea-Bissau",
+    "p": "The village of Cacine lies in the Tombali region, near the border with Guinea-Conakry. It is the centre of a sector of rural villages, called tabancas, where the students come from.",
+    "villages_value": "Over 90",
+    "villages": "villages in the Cacine sector (estimate)",
+    "people_value": "20,000",
+    "people": "people in the sector, approximately",
+    "note": "These are estimates: the real population may be larger than the official count. Guinea-Bissau's 4th census counts 94 villages and 20,383 people in the sector.",
+    "source": "Source: O Democrata, October 2026",
+    "map": "See the school on Google Maps"
+  },
+  "story": {
+    "quote": "Immensely grateful to God and to you for the privilege of serving our people through Transformative Education!",
+    "author": "Pastor José Valberto T. Oliveira, director of Escola Betel",
+    "watch": "Watch the video from Cacine",
+    "video_title": "Video from Escola Betel in Cacine"
+  },
+  "donate": {
+    "h2": "R$ 100 a month keeps a student in school",
+    "p": "That is the average cost per student: tuition, uniform, school materials and a daily meal.",
+    "amounts_label": "Examples of support",
+    "amounts": [
+      {
+        "value": "R$ 50",
+        "text": "half a month for one student"
+      },
+      {
+        "value": "R$ 100",
+        "text": "one month for one student"
+      },
+      {
+        "value": "R$ 1,200",
+        "text": "one year for one student"
+      }
+    ],
+    "pix_title": "Donate from Brazil by PIX",
+    "pix_key": "PIX key (CNPJ)",
+    "copy": "Copy PIX key",
+    "copied": "Key copied",
+    "bank": "Or by bank transfer",
+    "bank_line": "Cora (403), branch 0001, account 6056291-9",
+    "holder": "The account belongs to Associação Mãos Que Compartilham, which represents AAEGB in Brazil.",
+    "fund": "To support the volunteer and teacher training fund instead, say so when you send your receipt.",
+    "receipt": "Send your receipt",
+    "abroad": "Donate from another country"
+  },
+  "join": {
+    "h2": "Other ways to help",
+    "student": {
+      "title": "Sponsor a student",
+      "text": "Follow one student with monthly support for tuition, uniform, materials and meals.",
+      "action": "I want to sponsor"
+    },
+    "church": {
+      "title": "Involve your church",
+      "text": "Ask for photos, the annual report or an online talk with the director to present the project.",
+      "action": "Request material"
+    },
+    "pray": {
+      "title": "Pray for the mission",
+      "text": "For the 21 teachers, the safety of volunteers, food for the canteen and the health of the students.",
+      "action": "Send a message"
+    }
+  },
+  "form": {
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone or WhatsApp",
+    "area": "How you can help",
+    "area_hint": "For example: teaching, IT, health, management",
+    "church": "Church and city",
+    "message": "Message",
+    "optional": "optional",
+    "submit": "Open ready-made email",
+    "how": "The button opens your email app with the message written. It is only sent when you press Send.",
+    "ready": "One step left: send it",
+    "ready_text": "Check your email app and press Send. If it did not open, copy the message and send it to:",
+    "copy": "Copy message",
+    "copied": "Message copied",
+    "copy_failed": "Could not copy. Select the text and copy it.",
+    "edit": "Back to the form",
+    "close": "Close",
+    "subjects": {
+      "volunteer": "Volunteer application",
+      "student": "I want to sponsor a student",
+      "church": "Request for church material",
+      "pray": "Message to the Cacine team",
+      "receipt": "Donation receipt",
+      "abroad": "Donation from another country",
+      "report": "Request for the 2025/2026 annual report"
+    }
+  },
+  "volunteer_form": {
+    "title": "I want to volunteer"
+  },
+  "results": {
+    "h2": "Where your support goes",
+    "p": "A summary of what Escola Betel reported for the 2025/2026 school year.",
+    "done": "Up and running",
+    "progress": "In progress",
+    "items": [
+      {
+        "area": "School",
+        "text": "845 students: 490 boys and 355 girls. 704 passed.",
+        "status": "done"
+      },
+      {
+        "area": "Team",
+        "text": "21 teachers and 3 cooks.",
+        "status": "done"
+      },
+      {
+        "area": "Canteen",
+        "text": "Free daily meal for primary pupils.",
+        "status": "done"
+      },
+      {
+        "area": "Boarding house",
+        "text": "20 places, all taken.",
+        "status": "done"
+      },
+      {
+        "area": "Power and internet",
+        "text": "Solar system and Starlink installed with a donation from Sweden.",
+        "status": "done"
+      },
+      {
+        "area": "Sports hall",
+        "text": "Foundations finished, roof being built. Paid for by partners in Hungary.",
+        "status": "progress"
+      }
+    ],
+    "report": "Request the annual report by email"
+  },
+  "partners": {
+    "h2": "Who stands with Cacine",
+    "p": "Partners send volunteers, train the local team and support specific building projects.",
+    "also": "Also partners:",
+    "items": [
+      {
+        "name": "Associação Mãos Que Compartilham",
+        "country": "Brazil",
+        "role": "Represents AAEGB in Brazil"
+      },
+      {
+        "name": "Ser Mais Valia",
+        "country": "Portugal",
+        "role": "Skilled volunteers and staff training"
+      },
+      {
+        "name": "Mundo a Sorrir",
+        "country": "Portugal",
+        "role": "Dental health and prevention"
+      },
+      {
+        "name": "Gondviselés",
+        "country": "Hungary",
+        "role": "Building the sports hall"
+      },
+      {
+        "name": "Friends of Cacine",
+        "country": "Sweden",
+        "role": "Solar power, internet and medical visits"
+      },
+      {
+        "name": "Friends in Canada",
+        "country": "Canada",
+        "role": "Student sponsorship"
+      },
+      {
+        "name": "Friends in Senegal",
+        "country": "Senegal",
+        "role": "Regional cooperation"
+      }
+    ]
+  },
+  "footer": {
+    "desc": "Association of Friends of Schools in Guinea-Bissau. Runs Escola Betel in Cacine.",
+    "association": "AAEGB association",
+    "school": "Escola Betel",
+    "address_title": "Address",
+    "address": "Cacine village, Tombali region, Guinea-Bissau. P.O. Box 295, 1001 Bissau Codex",
+    "follow": "Follow us"
   },
   "about": {
-    "eyebrow": "About us",
-    "h2": "Friends of Education in Guinea-Bissau",
+    "h2": "About us",
     "p": "AAEGB is a non-profit association of volunteers with an educational, social and philanthropic purpose, based in the village of Cacine, Tombali Region. It promotes education, especially for girls, and trains teachers so they can bring sustainable development to their communities.",
     "history_title": "Our history",
     "milestones": [
       {
         "year": "1996",
-        "text": "teacher José Valberto Teixeira Oliveira arrives in Cacine and, with the local community and friends from Brazil, begins building the school."
+        "text": "Teacher José Valberto Teixeira Oliveira arrives in Cacine and, with the local community and friends from Brazil, begins building the school."
       },
       {
         "year": "1997",
@@ -32,7 +262,7 @@
       },
       {
         "year": "2009",
-        "text": "the Régulo Tcherno Camará Library is handed over to the community on 13 November."
+        "text": "The Régulo Tcherno Camará Library is handed over to the community on 13 November."
       },
       {
         "year": "2010",
@@ -40,7 +270,7 @@
       },
       {
         "year": "2013",
-        "text": "the statutes are published in Guinea-Bissau's Official Bulletin no. 9 of 4 March."
+        "text": "The statutes are published in Guinea-Bissau's Official Bulletin no. 9 of 4 March."
       },
       {
         "year": "2015",
@@ -48,7 +278,7 @@
       },
       {
         "year": "2016",
-        "text": "the Student House is completed with help from friends in Hungary and Sweden."
+        "text": "The Student House is completed with help from friends in Hungary and Sweden."
       }
     ],
     "areas_title": "What we do",
@@ -65,38 +295,12 @@
     "values_title": "Our values",
     "values": [
       "Love for others",
-      "Mutual respect",
-      "Honesty",
-      "Solidarity",
-      "Equity",
-      "Social justice"
+      "mutual respect",
+      "honesty",
+      "solidarity",
+      "equity",
+      "social justice"
     ]
-  },
-  "stats": {
-    "students": "Students in 2025/2026 (704 Passed)",
-    "years": "Years of Escola Betel (Since 1997)",
-    "villages": "Villages Served in the South",
-    "families": "Student House Boarding Capacity"
-  },
-  "partners": {
-    "also": "Also listed as partners on AAEGB's website:",
-    "eyebrow": "International Solidarity & Volunteering Network",
-    "h2": "Partners United for Cacine",
-    "p": "The AAEGB mission is driven by sending qualified volunteers, knowledge transfer, and partnerships such as Ser Mais Valia and international allies.",
-    "volunteer_emphasis": "Our international partnerships focus primarily on sending specialized volunteers and technical capacity building for the local staff, rather than financial resource transfers."
-  },
-  "projects_section": {
-    "eyebrow": "2025/2026 Activity Report",
-    "h2": "Our Projects in Action",
-    "p": "Escola Betel operates in 3 shifts (Kindergarten to 12th Grade) integrating education, daily meals, sustainable infrastructure, and volunteer training to transform Cacine."
-  },
-  "projects": {
-    "school": { "title": "Escola Betel (3 Shifts)", "text": "845 students served from Kindergarten to High School (12th Grade). 704 students passed in the 2025/2026 school year." },
-    "housing": { "title": "Student House (Boarding)", "text": "Completed in 2016 with help from friends in Hungary and Sweden. 20 boarding spots for vulnerable students from distant villages, with tutoring, housing, and meals." },
-    "radio": { "title": "Voice of Peace Radio (107.7 MHz)", "text": "'Betel on the Air' program hosted by Prof. Alfa Djaló, promoting education and community awareness." },
-    "water": { "title": "School Canteen & Clean Water", "text": "Daily free meals for Primary School (often the child's only daily meal) + dental care with NGO Mundo a Sorrir." },
-    "digital": { "title": "Digital Inclusion & Solar Energy", "text": "Solar power system and Starlink Internet donated by Sweden + Computer Course with volunteers and Prof. Alfa Djaló. Free courses, with 30 places per class." },
-    "sports": { "title": "Betel Sports Gymnasium", "text": "Project funded by Hungarian partners. Foundation and footings 100% completed; roof structure next." }
   },
   "more_projects": {
     "title": "Other AAEGB projects",
@@ -123,50 +327,8 @@
       }
     }
   },
-  "map": {
-    "eyebrow": "Territorial Presence",
-    "h2": "Real presence in Guinea-Bissau (Tombali Region).",
-    "p": "Active focus in the Cacine Sector and 91 southern villages, supported by volunteers and partners from Brazil, Sweden, Hungary, Canada, Portugal (Ser Mais Valia & Mundo a Sorrir), and Senegal.",
-    "territory": ["Guinea-Bissau (Country)", "Tombali Region", "Cacine Sector (Betel HQ)", "91 Villages Served"]
-  },
-  "story": {
-    "eyebrow": "Report Stories & Testimonials",
-    "h2": "Voices of those living the transformation",
-    "video_title": "Watch the Official Testimonial from Cacine",
-    "video_desc": "See how education, school meals, and infrastructure are bearing real fruit in the lives of children and teachers.",
-    "blockquote": "\"Immensely grateful to God and to you for the privilege of serving our people through Transformative Education!\"",
-    "author_1": "Pr. José Valberto T. Oliveira (Director of Escola Betel)",
-    "blockquote_2": "\"The school canteen guarantees the only daily meal for many of our children, increasing school attendance and learning.\"",
-    "author_2": "Pedagogical & Canteen Team at Betel",
-    "p": "Each partnership shortens distances, protects dreams, and multiplies community leaders in southern Guinea-Bissau."
-  },
-  "transparency": {
-    "eyebrow": "2025/2026 Financial & Activity Report",
-    "h2": "Transparency and School Results",
-    "p": "Check the real progress of projects recorded in the 2025/2026 Official Report of Escola Betel de Cacine.",
-    "sheet_button": "View 2025/2026 Official Report (Full PDF ↗)",
-    "checks": [
-      "845 students enrolled: 490 boys and 355 girls (704 passed)",
-      "Sports Gymnasium construction 100% funded by Hungarian partners",
-      "Active school canteen serving daily meals in Primary Education",
-      "Starlink Internet + Solar Power System donated by Swedish volunteers",
-      "Partnership with Ser Mais Valia for volunteer sending and training",
-      "Free dental check-ups and supplies by NGO Mundo a Sorrir (Portugal)",
-      "21 teachers and dedicated pedagogical staff trained in the field"
-    ]
-  },
-  "campaign": {
-    "eyebrow": "Volunteering & Capacity Building Fund",
-    "h2": "Volunteer Support & National Team Capacity Building",
-    "p": "Please note that the construction of the Sports Gymnasium was fully funded by Hungarian partners. Funds managed by AAEGB are dedicated to supporting volunteers in the field and providing ongoing capacity building for our local teaching team.",
-    "meta_label": "Capacity Building Fund",
-    "raised_label": "Gymnasium Funded (Hungary)",
-    "progress_text": "Support the fund for volunteer deployment and ongoing training for our 21 local teachers in Cacine.",
-    "cta_all_projects": "See all projects ↑"
-  },
   "volunteer_guide": {
-    "eyebrow": "Volunteer guide",
-    "h2": "Where you can serve",
+    "h2": "Volunteer in Cacine",
     "p": "Local and international volunteers serve in AAEGB projects without pay. See the roles and the minimum length of service for each project.",
     "opportunities": [
       {
@@ -234,95 +396,5 @@
       "Do not make promises to villagers; if in doubt, talk to the director"
     ],
     "contact": "Applying does not guarantee approval. To apply or ask questions, write to the AAEGB director:"
-  },
-  "participation": {
-    "eyebrow": "Greatest Need: Volunteering & Capacity Building",
-    "h2": "Join the mission of empowering lives in Cacine.",
-    "cards": {
-      "volunteer": { "title": "Volunteer in the field", "desc": "Our GREATEST need! Support local team capacity building, computer classes, health, or student house management." },
-      "fund": { "title": "Volunteer & Capacity Building Fund", "desc": "Fund field volunteer placement and ongoing training for local teachers (gymnasium building funded by Hungary)." },
-      "maintainer": { "title": "Become a sustainer", "desc": "Ensure school tuition and daily meals for children most in need." },
-      "student": { "title": "Sponsor a student", "desc": "Sponsor a student covering uniform, school supplies, and daily meals." },
-      "pray": { "title": "Pray for the mission", "desc": "Intercede for teachers, student health, and field team protection." },
-      "mobilize": { "title": "Mobilize your church", "desc": "Share Escola Betel's report with your church and organize a love offering." }
-    }
-  },
-  "modals": {
-    "close": "Close",
-    "maintainer": {
-      "title": "Become a Sustainer of Escola Betel",
-      "text": "Your monthly support keeps 21 teachers, 3 cooks, and 3 school shifts running with stability.",
-      "cta": "Proceed to Sustainer Subscription ↗"
-    },
-    "student": {
-      "title": "Sponsor a Student in Cacine",
-      "impact_title": "What your sponsorship guarantees:",
-      "impact_items": [
-        "Payment of school tuition and textbooks",
-        "Nutritious daily meal in the School Canteen",
-        "Dental and preventive health care",
-        "Guaranteed spot across the 3 shifts (K-12)"
-      ],
-      "form_title": "Express Interest in Sponsoring:",
-      "name": "Full Name",
-      "email": "Email Address",
-      "submit": "Submit Sponsor Application"
-    },
-    "fund": {
-      "title": "Volunteer & National Team Capacity Fund",
-      "subtitle": "Note: Construction of the Sports Gymnasium was funded by Hungarian partners. Contributions to this fund support field volunteer deployment and local teacher training:",
-      "custom": "Custom amount ($/R$)",
-      "pix_title": "Transfer Details & Official PIX (Associação Mãos Que Compartilham):",
-      "pix_key": "37.747.064/0001-60 (PIX / CNPJ)",
-      "bank_info": "Bank: 403 - Cora SCFI | Agency: 0001 | Account: 6056291-9 | Beneficiary: Associação Mãos Que Compartilham",
-      "cta": "Confirm Donation / Send Proof ↗"
-    },
-    "volunteer": {
-      "title": "Volunteer with AAEGB / Escola Betel (Greatest Need)",
-      "desc": "Sending volunteers and training the local team is our HIGHEST NEED in Cacine! Priority areas: Teacher Training, IT/Computers, Health/Dentistry, Engineering, and House Management.",
-      "name": "Full Name",
-      "email": "Email Address",
-      "phone": "Phone / WhatsApp",
-      "area": "Field of Expertise (Education, Health, IT, Engineering)",
-      "submit": "Submit Volunteer Application"
-    },
-    "pray": {
-      "title": "Pray for the Mission in Cacine",
-      "gratitude": "We pray that God continues to use you as a channel of blessing for our students in the 2026/2027 school year!",
-      "topics_title": "2025/2026 Report Prayer Focus:",
-      "topics": [
-        "Wisdom and discernment for the director and 21 teachers",
-        "Deployment and safety of field volunteers and national team training",
-        "Food supplies for the Canteen and Student House maintenance",
-        "Physical health and protection for 845 students and field volunteers"
-      ],
-      "message_label": "Send an encouraging message to Director Pr. Valberto and team:",
-      "send": "Send Encouraging Message"
-    },
-    "mobilize": {
-      "title": "Mobilize Your Church for Cacine",
-      "desc": "Take Escola Betel's 28-year report to your local church with photos, videos, and testimonials.",
-      "resources_title": "Available Church Resources:",
-      "resources": [
-        "2025/2026 Official Report PDF and field photos",
-        "Official video testimony and construction progress in HD",
-        "Missionary sermon outline and slide presentation",
-        "Booking for in-person or online talk with Director Pr. Valberto"
-      ],
-      "cta": "Download Church Mobilization Kit ↗"
-    }
-  },
-  "footer": {
-    "about_title": "AAEGB & Escola Betel",
-    "about_desc": "Association of Friends of Guinea-Bissau Schools. Represented in Brazil by Associação Mãos Que Compartilham. Transforming lives in Cacine through Christian Education since 1997.",
-    "links_title": "Navigation",
-    "contact_title": "Contact & Location",
-    "email": "Emails: aaegbissau@gmail.com (association) · aaegbbetelcacine@gmail.com (Escola Betel)",
-    "location": "HQ: Cacine village, Tombali Region, Guinea-Bissau · P.O. Box 295, 1001 Bissau Codex",
-    "rights": "© 2026 AAEGB - Escola Betel de Cacine. All rights reserved."
-  },
-  "final_cta": {
-    "h2": "Let us continue building lives together in southern Guinea-Bissau.",
-    "button": "I want to be a partner now"
   }
 }
