@@ -4,7 +4,7 @@ import { PIX_KEY } from './contacts'
 export const PIX_RECEIVER = {
   key: PIX_KEY.replace(/\D/g, ''),
   name: 'MAOS QUE COMPARTILHAM',
-  city: 'BRASIL',
+  city: 'FORTALEZA',
 }
 
 /** Os valores de "adote um aluno" ficam em `donate.amounts`, nos arquivos de idioma. */
