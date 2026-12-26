@@ -57,7 +57,11 @@
     "more": "Want to help in another way?",
     "more_link": "See other ways to get involved",
     "receipt_name": "My name",
-    "receipt_phone": "My phone number"
+    "receipt_phone": "My phone number",
+    "copy_email": "Copy email address",
+    "email_copied": "Address copied",
+    "receipt_to": "Send it to",
+    "show_code": "Show the code"
   },
   "take_part": {
     "h1": "Get involved",
@@ -82,7 +86,7 @@
       "team": {
         "option": "Bring a group or team",
         "title": "I want to bring a team",
-        "text": "For churches, schools and organizations planning a group trip. Write to us before buying tickets.",
+        "text": "For churches, schools and organisations planning a group trip. Write to us before buying tickets.",
         "subject": "Volunteer team for Cacine"
       },
       "church": {
@@ -100,7 +104,7 @@
       "student": {
         "option": "Sponsor a student",
         "title": "I want to sponsor a student",
-        "text": "Leave your contact details to receive information about the sponsorship program.",
+        "text": "Leave your contact details to receive information about the sponsorship programme.",
         "subject": "I want to sponsor a student"
       },
       "pray": {
@@ -113,7 +117,7 @@
         "subject": "Giving from another country"
       },
       "article": {
-        "title": "Send a text",
+        "title": "Send your article",
         "subject": "Article proposal"
       }
     },
@@ -133,7 +137,7 @@
       "plan": "What the group wants to do",
       "church": "Church name",
       "interest": "How we can help",
-      "organization": "Organization name",
+      "organization": "Organisation name",
       "support": "Type of support",
       "bio": "About you, in one sentence",
       "theme": "Topic",
@@ -142,7 +146,7 @@
     },
     "hints": {
       "period": "For example: October to December",
-      "reference": "An AAEGB member, a partner organization or your church",
+      "reference": "An AAEGB member, a partner organisation or your church",
       "plan": "For example: teaching, health, building work, children's activities",
       "bio": "Shown next to the text if it is published",
       "text": "It can be the full text or just the idea"
@@ -184,7 +188,9 @@
         "Volunteering experience",
         "Other"
       ]
-    }
+    },
+    "sponsor_now": "Ready to sponsor?",
+    "sponsor_link": "See the amounts and PIX details"
   },
   "articles": {
     "h1": "Articles",
@@ -194,7 +200,7 @@
     "missing": "This article was not found",
     "untranslated": "This article has not been translated into English yet.",
     "write_title": "Write for us",
-    "write_text": "Have you lived or studied something that helps people care for others? Send us your text or your idea.",
+    "write_text": "Have you experienced or studied something that helps people care for others? Send us your text or your idea.",
     "rules": [
       "The text must be your own and respect everyone it mentions.",
       "Do not identify children by name, and only send photos you have permission to use.",
@@ -202,5 +208,9 @@
       "The team reads every proposal and agrees any changes with you before publishing.",
       "If your text is accepted, the team takes care of translating it into the site's other languages."
     ]
+  },
+  "load_error": {
+    "title": "This page could not be opened",
+    "reload": "Reload"
   }
 }

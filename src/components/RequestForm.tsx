@@ -1,4 +1,12 @@
-import { useId, useState, type FormEvent } from 'react'
+import {
+  useEffect,
+  useId,
+  useRef,
+  useState,
+  type Dispatch,
+  type FormEvent,
+  type SetStateAction,
+} from 'react'
 import { useTranslation } from 'react-i18next'
 import { mailto } from '../contacts'
 import { FORM_ENDPOINT, FORMS, submitForm, type FormKey, type FormSpec } from '../forms'
@@ -6,21 +14,44 @@ import { CopyButton } from './CopyButton'
 
 type Status = 'editing' | 'sending' | 'sent' | 'email' | 'failed'
 
+type Values = Record<string, string>
+
+interface Props {
+  form: FormKey
+  /** Respostas guardadas fora daqui, para não se perderem ao trocar de formulário. */
+  shared?: [Values, Dispatch<SetStateAction<Values>>]
+}
+
 /** Envia para a planilha da associação ou, sem ela, prepara o e-mail da pessoa. */
-export function RequestForm({ form }: { form: FormKey }) {
+export function RequestForm({ form, shared }: Props) {
   const { t, i18n } = useTranslation()
   const id = useId()
   const { to, fields }: FormSpec = FORMS[form]
-  const [values, setValues] = useState<Record<string, string>>({})
+  const own = useState<Values>({})
+  const [values, setValues] = shared ?? own
+  const resultRef = useRef<HTMLDivElement>(null)
   const [consent, setConsent] = useState(false)
   const [website, setWebsite] = useState('')
   const [status, setStatus] = useState<Status>('editing')
 
   const subject = t(`take_part.forms.${form}.subject`)
+  const optionsOf = (name: string) =>
+    t(`take_part.options.${name}`, { returnObjects: true }) as string[]
   const answers = fields
     .filter(({ name }) => values[name]?.trim())
-    .map(({ name }): [string, string] => [t(`take_part.fields.${name}`), values[name].trim()])
+    .map(({ name, type }): [string, string] => [
+      t(`take_part.fields.${name}`),
+      // As opções guardam a posição, que não muda quando a pessoa troca o idioma.
+      type === 'select' ? optionsOf(name)[Number(values[name])] : values[name].trim(),
+    ])
   const body = answers.map(([label, value]) => `${label}: ${value}`).join('\n')
+
+  const hasResult = status === 'sent' || status === 'email' || status === 'failed'
+  useEffect(() => {
+    if (!hasResult) return
+    resultRef.current?.focus({ preventScroll: true })
+    resultRef.current?.scrollIntoView({ block: 'start' })
+  }, [hasResult])
 
   const handleSubmit = async (event: FormEvent) => {
     event.preventDefault()
@@ -40,7 +71,7 @@ export function RequestForm({ form }: { form: FormKey }) {
 
   if (status === 'sent') {
     return (
-      <div className="form-ready" role="status">
+      <div className="form-ready" role="status" ref={resultRef} tabIndex={-1}>
         <h3>{t('take_part.sent')}</h3>
         <p>{t('take_part.sent_text')}</p>
       </div>
@@ -49,7 +80,7 @@ export function RequestForm({ form }: { form: FormKey }) {
 
   if (status === 'email' || status === 'failed') {
     return (
-      <div className="form-ready" role="status">
+      <div className="form-ready" role="status" ref={resultRef} tabIndex={-1}>
         <h3>{t(status === 'failed' ? 'take_part.failed' : 'form.ready')}</h3>
         <p>
           {t(status === 'failed' ? 'take_part.failed_text' : 'form.ready_text')}{' '}
@@ -76,7 +107,7 @@ export function RequestForm({ form }: { form: FormKey }) {
     <form className="contact-form" onSubmit={handleSubmit}>
       {fields.map(({ name, type = 'text', required = false, autoComplete, hint }) => {
         const fieldId = `${id}-${name}`
-        const shared = {
+        const control = {
           id: fieldId,
           name,
           required,
@@ -92,18 +123,18 @@ export function RequestForm({ form }: { form: FormKey }) {
               {!required && <span> ({t('form.optional')})</span>}
             </label>
             {type === 'textarea' ? (
-              <textarea rows={4} maxLength={10000} {...shared} />
+              <textarea rows={4} maxLength={10000} {...control} />
             ) : type === 'select' ? (
-              <select {...shared}>
+              <select {...control}>
                 <option value="">{t('take_part.choose')}</option>
-                {(t(`take_part.options.${name}`, { returnObjects: true }) as string[]).map(
-                  (option) => (
-                    <option key={option}>{option}</option>
-                  ),
-                )}
+                {optionsOf(name).map((option, index) => (
+                  <option key={option} value={index}>
+                    {option}
+                  </option>
+                ))}
               </select>
             ) : (
-              <input type={type} autoComplete={autoComplete} maxLength={300} {...shared} />
+              <input type={type} autoComplete={autoComplete} maxLength={300} {...control} />
             )}
             {hint && <small id={`${fieldId}-hint`}>{t(`take_part.hints.${name}`)}</small>}
           </div>

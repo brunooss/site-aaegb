@@ -73,20 +73,28 @@ export default function ArticlesPage({ slug }: { slug: string | null }) {
     <>
       <div className="section page-intro">
         <h1>{t('articles.h1')}</h1>
-        <p className="lead">{t('articles.lead')}</p>
+        <p className="lead">
+          {t('articles.lead')} {articles.length === 0 && t('articles.empty')}
+        </p>
+        {articles.length > 0 && (
+          <p className="lead">
+            <a href="#escreva">{t('articles.write_title')}</a>
+          </p>
+        )}
       </div>
-      <div className="section article-list">
-        {articles.length === 0 && <p>{t('articles.empty')}</p>}
-        {articles.map((article) => (
-          <article key={article.slug} lang={HTML_LANG[article.language]}>
-            <h2>
-              <Link to={`/artigos/${article.slug}`}>{article.title}</Link>
-            </h2>
-            <Byline article={article} />
-            <p>{article.summary}</p>
-          </article>
-        ))}
-      </div>
+      {articles.length > 0 && (
+        <div className="section article-list">
+          {articles.map((article) => (
+            <article key={article.slug} lang={HTML_LANG[article.language]}>
+              <h2>
+                <Link to={`/artigos/${article.slug}`}>{article.title}</Link>
+              </h2>
+              <Byline article={article} />
+              <p>{article.summary}</p>
+            </article>
+          ))}
+        </div>
+      )}
       <div className="section take-part-grid" id="escreva">
         <div>
           <h2>{t('articles.write_title')}</h2>

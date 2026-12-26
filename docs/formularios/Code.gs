@@ -16,7 +16,9 @@ const TABS = {
   abroad: 'Doação do exterior',
   article: 'Artigos',
 };
-const MAX_PER_HOUR = 60;
+// Acima disto, a resposta continua sendo guardada, mas o aviso por e-mail para.
+const MAX_EMAILS_PER_HOUR = 20;
+const MAX_ROWS_PER_HOUR = 500;
 
 function doPost(event) {
   try {
@@ -33,8 +35,10 @@ function doPost(event) {
 
     const lock = LockService.getScriptLock();
     lock.waitLock(10000);
+    let count;
     try {
-      if (tooMany()) return reply(false);
+      count = countThisHour();
+      if (count > MAX_ROWS_PER_HOUR) return reply(false);
       const text = answers.map(([label, value]) => label + ': ' + value).join('\n');
       sheet(tab).appendRow([new Date(), String(data.language).slice(0, 5), 'Novo', safe(text)]);
     } finally {
@@ -42,6 +46,7 @@ function doPost(event) {
     }
 
     // A resposta já está guardada: uma falha no aviso não pode virar erro para a pessoa.
+    if (count > MAX_EMAILS_PER_HOUR) return reply(true);
     try {
       MailApp.sendEmail(
         data.form === 'student' ? SCHOOL : ASSOCIATION,
@@ -74,12 +79,12 @@ function safe(text) {
   return /^[=+\-@\t\r]/.test(text) ? "'" + text : text;
 }
 
-function tooMany() {
+function countThisHour() {
   const cache = CacheService.getScriptCache();
   const key = 'h' + Math.floor(Date.now() / 3600000);
   const count = Number(cache.get(key) || 0) + 1;
   cache.put(key, String(count), 3600);
-  return count > MAX_PER_HOUR;
+  return count;
 }
 
 function reply(ok) {

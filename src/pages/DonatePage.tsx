@@ -2,6 +2,7 @@ import { useId, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { CopyButton } from '../components/CopyButton'
 import { Link } from '../components/Link'
+import { Photo } from '../components/Photo'
 import { PixQr } from '../components/PixQr'
 import { RequestForm } from '../components/RequestForm'
 import { EMAILS, LINKS, PIX_KEY, mailto } from '../contacts'
@@ -21,25 +22,32 @@ const FREQUENCIES: Frequency[] = ['monthly', 'once']
 export default function DonatePage() {
   const { t, i18n } = useTranslation()
   const id = useId()
-  const [origin, setOrigin] = useState<'brazil' | 'abroad'>('brazil')
-  const [frequency, setFrequency] = useState<Frequency>('monthly')
+  const [origin, setOrigin] = useState<'brazil' | 'abroad'>(
+    // PIX exige conta no Brasil; quem lê em outro idioma costuma doar de fora.
+    () => (i18n.language === 'pt' ? 'brazil' : 'abroad'),
+  )
+  const [frequency, setFrequency] = useState<Frequency>('once')
   const [purpose, setPurpose] = useState<Purpose>('student')
   const [grade, setGrade] = useState(0)
-  const [preset, setPreset] = useState<number | null>(SUGGESTED_AMOUNTS[1])
+  const [preset, setPreset] = useState<number | 'custom' | null>(null)
   const [custom, setCustom] = useState('')
 
   const grades = t('donate.amounts', { returnObjects: true }) as { value: string; text: string }[]
   const isStudent = purpose === 'student'
   const plan = isStudent ? 'student' : frequency
-  const amount = isStudent ? parseAmount(grades[grade].value) : (preset ?? parseAmount(custom))
-  const invalid = !isStudent && preset === null && custom.trim() !== '' && amount === null
-  const money = new Intl.NumberFormat(i18n.language === 'pt' ? 'pt-BR' : i18n.language, {
-    style: 'currency',
-    currency: 'BRL',
-    currencyDisplay: 'narrowSymbol',
-    trailingZeroDisplay: 'stripIfInteger',
-  } as Intl.NumberFormatOptions)
-  const amountText = amount ? money.format(amount) : t('give.any_amount')
+  const amount = isStudent
+    ? parseAmount(grades[grade].value)
+    : preset === 'custom'
+      ? parseAmount(custom)
+      : preset
+  const invalid = !isStudent && preset === 'custom' && custom.trim() !== '' && amount === null
+  const number = new Intl.NumberFormat(i18n.language === 'pt' ? 'pt-BR' : i18n.language, {
+    minimumFractionDigits: 2,
+  })
+  /** "R$ 130" em todos os idiomas, igual à tabela de valores. */
+  const price = (value: number) =>
+    `R$\u00a0${Number.isInteger(value) ? number.format(value).slice(0, -3) : number.format(value)}`
+  const amountText = amount ? price(amount) : t('give.any_amount')
   const code = pixCode({ ...PIX_RECEIVER, amount: amount ?? undefined })
   const steps = t('give.monthly_steps', { returnObjects: true }) as string[]
   const questions = t('give.questions', { returnObjects: true }) as { q: string; a: string }[]
@@ -53,12 +61,17 @@ export default function DonatePage() {
 
   return (
     <div className="give-page">
-      <div className="section page-intro">
-        <h1>{t('give.h1')}</h1>
-        <p className="lead">{t('give.lead')}</p>
+      <div className="page-band">
+        <div className="section page-intro">
+          <div>
+            <h1>{t('give.h1')}</h1>
+            <p className="lead">{t('give.lead')}</p>
+          </div>
+          <Photo name="classroom" sizes="(min-width: 900px) 420px, 1px" />
+        </div>
       </div>
 
-      <div className="section give-grid">
+      <div className={origin === 'abroad' ? 'section give-grid is-single' : 'section give-grid'}>
         <div className="give-choices">
           <fieldset>
             <legend>{t('give.origin')}</legend>
@@ -145,20 +158,20 @@ export default function DonatePage() {
                             checked={preset === value}
                             onChange={() => setPreset(value)}
                           />
-                          <span>{money.format(value)}</span>
+                          <span>{price(value)}</span>
                         </label>
                       ))}
                       <label>
                         <input
                           type="radio"
                           name={`${id}-amount`}
-                          checked={preset === null}
-                          onChange={() => setPreset(null)}
+                          checked={preset === 'custom'}
+                          onChange={() => setPreset('custom')}
                         />
                         <span>{t('give.other')}</span>
                       </label>
                     </div>
-                    {preset === null && (
+                    {preset === 'custom' && (
                       <div className="field custom-amount">
                         <label htmlFor={`${id}-custom`}>{t('give.custom')}</label>
                         <input
@@ -208,7 +221,6 @@ export default function DonatePage() {
               )}
               {plan !== 'monthly' && !invalid && (
                 <>
-                  <PixQr code={code} label={t('give.qr')} />
                   <p>{t('give.once_text')}</p>
                   <CopyButton
                     text={code}
@@ -217,7 +229,11 @@ export default function DonatePage() {
                     failedLabel={t('form.copy_failed')}
                     className="button button-green button-block"
                   />
-                  <p className="pix-code">{code}</p>
+                  <PixQr code={code} label={t('give.qr')} />
+                  <details className="pix-code">
+                    <summary>{t('give.show_code')}</summary>
+                    <p>{code}</p>
+                  </details>
                 </>
               )}
               {plan === 'monthly' && (
@@ -251,6 +267,16 @@ export default function DonatePage() {
               >
                 {t('donate.receipt')}
               </a>
+              <p className="receipt-email">
+                {t('give.receipt_to')} <strong>{EMAILS.school}</strong>
+              </p>
+              <CopyButton
+                text={EMAILS.school}
+                label={t('give.copy_email')}
+                doneLabel={t('give.email_copied')}
+                failedLabel={t('form.copy_failed')}
+                className="link-button"
+              />
             </>
           )}
         </div>

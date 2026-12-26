@@ -15,8 +15,7 @@ const ARTICLES = readdirSync(new URL('./src/content/artigos', import.meta.url))
   .filter((file) => /^[a-z0-9-]+\.pt\.md$/.test(file))
   .map((file) => {
     const source = read(`./src/content/artigos/${file}`)
-    const meta = (name: string) =>
-      new RegExp(`^${name}:(.*)$`, 'm').exec(source)?.[1].trim() ?? ''
+    const meta = (name: string) => new RegExp(`^${name}:(.*)$`, 'm').exec(source)?.[1].trim() ?? ''
     return [
       `artigos/${file.replace('.pt.md', '')}`,
       { title: meta('titulo'), description: meta('resumo') },
@@ -31,9 +30,7 @@ const PAGES: Record<string, { title: string; description: string }> = {
   voluntariado: { title: pt.nav.volunteer, description: pt.volunteer_guide.p },
   participar: { title: pt.nav.take_part, description: pt.take_part.lead },
   doar: { title: pt.give.h1, description: pt.give.lead },
-  ...(ARTICLES.length > 0 && {
-    artigos: { title: pt.nav.articles, description: pt.articles.lead },
-  }),
+  artigos: { title: pt.nav.articles, description: pt.articles.lead },
   ...Object.fromEntries(ARTICLES),
 }
 

@@ -53,11 +53,15 @@
     ],
     "student_title": "Bli fadder via PIX",
     "per_year": "per år",
-    "student_receipt": "Skicka kvittot med namn och telefonnummer så får du nyheter, brev och bilder från eleven.",
+    "student_receipt": "Skicka kvittot med namn och telefonnummer så får du nyheter, brev och bilder på eleven.",
     "more": "Vill du hjälpa på ett annat sätt?",
     "more_link": "Se fler sätt att engagera dig",
     "receipt_name": "Mitt namn",
-    "receipt_phone": "Mitt telefonnummer"
+    "receipt_phone": "Mitt telefonnummer",
+    "copy_email": "Kopiera e-postadressen",
+    "email_copied": "Adressen kopierad",
+    "receipt_to": "Skicka till",
+    "show_code": "Visa koden"
   },
   "take_part": {
     "h1": "Engagera dig",
@@ -152,14 +156,14 @@
         "Undervisning och lärarutbildning",
         "Förskola",
         "Bibliotek",
-        "Elevhemmet",
+        "Studenthuset",
         "Radio och kommunikation",
         "IT",
         "Skrädderi",
         "Hälsa",
         "Kök och gästfrihet",
         "Administration och ekonomi",
-        "Religiöst arbete",
+        "Kristet arbete",
         "Annat"
       ],
       "interest": [
@@ -184,11 +188,13 @@
         "Erfarenheter som volontär",
         "Annat"
       ]
-    }
+    },
+    "sponsor_now": "Vill du bli fadder nu?",
+    "sponsor_link": "Se belopp och PIX-uppgifter"
   },
   "articles": {
     "h1": "Artiklar",
-    "lead": "Texter om omsorg om andra, utbildning och humanitärt arbete, skrivna av människor som följer AAEGB.",
+    "lead": "Texter om omsorg om andra, utbildning och humanitärt arbete, skrivna av människor som står AAEGB nära.",
     "empty": "De första texterna är på väg.",
     "back": "Alla artiklar",
     "missing": "Artikeln hittades inte",
@@ -202,5 +208,9 @@
       "Teamet läser alla förslag och kommer överens med dig om ändringar före publicering.",
       "Om texten antas ordnar teamet översättningen till webbplatsens övriga språk."
     ]
+  },
+  "load_error": {
+    "title": "Sidan kunde inte öppnas",
+    "reload": "Ladda om"
   }
 }

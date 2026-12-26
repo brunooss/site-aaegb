@@ -57,7 +57,11 @@
     "more": "Quer ajudar de outro jeito?",
     "more_link": "Veja outras formas de participar",
     "receipt_name": "Meu nome",
-    "receipt_phone": "Meu telefone"
+    "receipt_phone": "Meu telefone",
+    "copy_email": "Copiar e-mail",
+    "email_copied": "E-mail copiado",
+    "receipt_to": "Envie para",
+    "show_code": "Ver o código"
   },
   "take_part": {
     "h1": "Participe",
@@ -184,7 +188,9 @@
         "Experiência de voluntariado",
         "Outro"
       ]
-    }
+    },
+    "sponsor_now": "Já quer adotar?",
+    "sponsor_link": "Veja os valores e o PIX"
   },
   "articles": {
     "h1": "Artigos",
@@ -202,5 +208,9 @@
       "A equipe lê cada proposta e combina os ajustes com você antes de publicar.",
       "Se o texto for aceito, a equipe cuida da tradução para os outros idiomas do site."
     ]
+  },
+  "load_error": {
+    "title": "Não foi possível abrir esta página",
+    "reload": "Recarregar"
   }
 }

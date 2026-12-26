@@ -44,7 +44,10 @@ export function pixCode({ key, name, city, amount }: PixData): string {
 /** Aceita "50", "50,5", "1.200", "1.200,00" e "1,200.00". Devolve null se não for um valor válido. */
 export function parseAmount(text: string): number | null {
   const clean = text.replace(/[R$\s]/g, '')
-  const match = /^(\d[\d.,]*?)(?:[.,](\d{1,2}))?$/.exec(clean)
+  const match =
+    /^(\d+)(?:[.,](\d{1,2}))?$/.exec(clean) ??
+    /^([1-9]\d{0,2}(?:\.\d{3})+)(?:,(\d{1,2}))?$/.exec(clean) ??
+    /^([1-9]\d{0,2}(?:,\d{3})+)(?:\.(\d{1,2}))?$/.exec(clean)
   if (!match) return null
   const whole = match[1].replace(/[.,]/g, '')
   const value = Number(`${whole}.${match[2] ?? '0'}`)
