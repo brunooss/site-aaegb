@@ -16,6 +16,7 @@ As variáveis `VITE_FIREBASE_*` (veja `.env.example`) só ligam as estatísticas
 
 ## Onde mudar cada coisa
 
+- Páginas: `src/routes.tsx`. Ao criar uma, acrescente também o título e a descrição de compartilhamento em `PAGES`, no `vite.config.ts`.
 - Textos e números: `src/i18n/locales/pt.json`, `en.json` e `sv.json`. Os três precisam ter os mesmos campos; se faltar um, o build falha. Os números de destaque da abertura ficam em `src/components/Hero.tsx`.
 - E-mails, PIX e links: `src/contacts.ts`. A conta bancária está nos arquivos de texto, em `donate.bank_line`.
 - Fotos: arquivos em `public/images/fotos`, registrados em `src/photos.ts`.
