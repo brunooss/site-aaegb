@@ -1,199 +1,411 @@
 {
+  "meta": {
+    "title": "AAEGB · Amigos das Escolas da Guiné-Bissau",
+    "description": "A AAEGB mantém a Escola Betel e projetos de saúde, água e comunicação em Cacine, no sul da Guiné-Bissau, desde 1997."
+  },
   "nav": {
+    "label": "Navegação principal",
+    "open": "Abrir menu",
+    "close": "Fechar menu",
+    "language": "Idioma",
+    "skip": "Ir para o conteúdo",
+    "about": "Quem somos",
     "projects": "Projetos",
-    "impact": "Impacto 2025/2026",
-    "transparency": "Transparência",
-    "partner": "Ser parceiro"
+    "volunteer": "Voluntariado",
+    "results": "Resultados",
+    "donate": "Doar",
+    "home": "AAEGB, início"
   },
   "hero": {
-    "kicker": "Cacine · Guiné-Bissau · Fundada em 1997 (28 Anos)",
-    "h1_line1": "Somos uma plataforma de",
-    "h1_line2": "desenvolvimento comunitário.",
-    "lead_before": "No ano letivo 2025/2026, a Escola Betel atendeu ",
-    "lead_strong": "845 crianças e jovens",
-    "lead_after": " do Setor de Cacine, promovendo educação integral do Ensino Infantil ao Secundário, moradia, alimentação diária, saúde, inclusão digital e capacitação continuada da equipe nacional.",
-    "cta_primary": "Seja voluntário no campo",
-    "cta_secondary": "Ver nossos projetos ↓"
+    "h1": "Educação em Cacine desde 1997",
+    "lead": "A Escola Betel atende 845 crianças e jovens no sul da Guiné-Bissau, do jardim de infância ao 12º ano, com aulas, refeição diária e cuidado de saúde.",
+    "donate": "Apoiar um aluno",
+    "volunteer": "Ser voluntário"
   },
-  "stats": {
-    "students": "Alunos em 2025/2026 (704 Aprovados)",
-    "years": "Anos da Escola Betel (Desde 1997)",
-    "villages": "Tabancas beneficiadas no Sul",
-    "families": "Vagas no Internato (Casa do Estudante)"
-  },
-  "impact_counters": {
-    "eyebrow": "Indicadores Numéricos de Impacto",
-    "h2": "Resultados Concretos do Ano Letivo",
-    "p": "Cada número representa uma vida cuidada, um prato de comida servido e um futuro sendo transformado em Cacine.",
-    "students": "Alunos Matriculados",
-    "meals": "Refeições Servidas / Ano",
-    "meals_sub": "Alimentação Gratuita no Ensino Básico",
-    "boarding": "Alunos no Internato",
-    "boarding_sub": "Vagas na Casa do Estudante",
-    "staff": "Educadores & Equipe de Campo",
-    "cost_badge": "Transparência Financeira",
-    "cost_title": "Custo Médio Mensal por Aluno: R$ 100,00",
-    "cost_desc": "Com apenas R$ 100,00 por mês (ou R$ 3,30 por dia), você garante a anuidade escolar, fardamento, material didático e alimentação diária de uma criança em Cacine."
-  },
-  "pillars": {
-    "eyebrow": "Metodologia de Atuação",
-    "h2": "Os 3 Pilares da Missão AAEGB",
-    "p": "Nossos projetos são estruturados em 3 plataformas complementares para garantir a sustentabilidade e o desenvolvimento integral do Povo Nalu.",
-    "p1_title": "1. Plataforma de Infraestrutura",
-    "p1_desc": "Construção e requalificação de edifícios escolares, garantindo ambientes seguros e funcionais.",
-    "p2_title": "2. Plataforma de Dia a Dia & Alimentação",
-    "p2_desc": "Manutenção da cantina escolar, assiduidade diária, internato e saúde bucal das crianças.",
-    "p3_title": "3. Plataforma de Capacitação & Tecnologia",
-    "p3_desc": "Formação da equipe nacional de professores, laboratório de informática, energia solar, Starlink e comunicação comunitária."
-  },
-  "partners": {
-    "eyebrow": "Rede Internacional de Solidariedade & Voluntariado",
-    "h2": "Parceiros Unidos por Cacine",
-    "p": "A missão AAEGB é impulsionada pelo envio de voluntários qualificados, transferência de conhecimento e cooperação com organizações como a Ser Mais Valia, além de parceiros internacionais.",
-    "volunteer_emphasis": "Nossas parcerias internacionais têm foco primordial no envio de voluntários qualificados e na capacitação técnica da equipe local, e não necessariamente no repasse de recursos financeiros."
+  "numbers": {
+    "title": "O ano letivo 2025/2026 em números",
+    "items": {
+      "students": "alunos matriculados",
+      "passed": "alunos aprovados (83,3%)",
+      "meals": "refeições servidas por ano",
+      "boarding": "vagas na Casa do Estudante"
+    },
+    "meals_value": "102 mil+"
   },
   "projects_section": {
-    "eyebrow": "Relatório de Atividades 2025/2026",
-    "h2": "Nossos Projetos em Ação",
-    "p": "A Escola Betel opera em 3 turnos (Jardim ao 12º ano) e integra educação, alimentação diária, infraestrutura sustentável e capacitação de voluntários para transformar Cacine."
+    "h2": "O que fazemos em Cacine",
+    "p": "A escola é o centro do trabalho. À volta dela funcionam a cantina, o internato, a rádio, a escola de informática e as obras que a comunidade pede."
   },
   "projects": {
-    "school": { "title": "Escola Betel (3 Turnos)", "text": "845 alunos atendidos do Jardim ao Ensino Secundário (12º ano). 704 alunos aprovados no ano letivo 2025/2026." },
-    "housing": { "title": "Casa do Estudante (Internato)", "text": "20 vagas para alunos de aldeias distantes em situação de vulnerabilidade, com reforço escolar, moradia e alimentação." },
-    "radio": { "title": "Rádio Voz de Paz (107.7 MHz)", "text": "Programa 'Betel no Ar' pelo Prof. Alfa Djaló, promovendo educação integral e comunicação com as comunidades." },
-    "water": { "title": "Cantina Escolar & Água Potável", "text": "Alimentação diária para o Ensino Básico (muitas vezes a única refeição do dia) + apoio da ONG Mundo a Sorrir (dentistas)." },
-    "digital": { "title": "Inclusão Digital & Energia Solar", "text": "Sistema Solar e Internet Starlink doados pela Suécia + Curso de Informática com voluntários e o Prof. Alfa Djaló." },
-    "sports": { "title": "Ginásio Poliesportivo Betel", "text": "Projeto financiado por parceiros da Hungria. Fundação e alicerces 100% concluídos; estrutura do telhado em andamento." }
+    "school": {
+      "title": "Escola Betel",
+      "text": "Três turnos, do jardim de infância ao 12º ano, com 21 professores. É a escola que deu início a tudo, em 1997."
+    },
+    "canteen": {
+      "title": "Cantina escolar e saúde",
+      "text": "Refeição diária para o ensino básico, muitas vezes a única do dia. Dentistas da ONG Mundo a Sorrir atendem os alunos."
+    },
+    "housing": {
+      "title": "Casa do Estudante",
+      "text": "Internato com 20 vagas para alunos de aldeias distantes, com moradia, alimentação e reforço escolar. Concluído em 2016 com amigos da Hungria e da Suécia."
+    },
+    "digital": {
+      "title": "Escola de Informática",
+      "text": "Cursos gratuitos com 30 vagas, com voluntários e o prof. Alfa Djaló. A energia solar e a internet Starlink foram doadas pela Suécia."
+    },
+    "radio": {
+      "title": "Rádio Voz de Paz",
+      "text": "Rádio comunitária em 107.7 FM, no ar desde 2015. O programa \"Betel no Ar\" leva educação às aldeias."
+    },
+    "sports": {
+      "title": "Ginásio Poliesportivo",
+      "text": "Financiado por parceiros da Hungria. A fundação está pronta e a estrutura do telhado está em andamento."
+    }
   },
-  "map": {
-    "eyebrow": "Presença Territorial",
-    "h2": "Presença real na Guiné-Bissau (Região de Tombali).",
-    "p": "Atuação focada no Setor de Cacine e 91 tabancas do Sul, com apoio de voluntários e parceiros do Brasil, Suécia, Hungria, Canadá, Portugal (Ser Mais Valia e Mundo a Sorrir) e Senegal.",
-    "territory": ["Guiné-Bissau (País)", "Região de Tombali", "Setor de Cacine (Sede Betel)", "91 Tabancas Atendidas"]
+  "place": {
+    "h2": "Cacine, no sul da Guiné-Bissau",
+    "p": "A vila de Cacine fica na região de Tombali, perto da fronteira com a Guiné-Conacri. É o centro de um setor de aldeias rurais, chamadas tabancas, de onde vêm os alunos.",
+    "villages_value": "Mais de 90",
+    "villages": "tabancas no setor de Cacine (estimativa)",
+    "people_value": "20 mil",
+    "people": "habitantes no setor, aproximadamente",
+    "note": "São estimativas: a população real pode ser maior que a contada. O 4º censo da Guiné-Bissau conta 94 tabancas e 20.383 habitantes no setor.",
+    "source": "Fonte: O Democrata, outubro de 2026",
+    "map": "Ver a escola no Google Maps"
   },
   "story": {
-    "eyebrow": "Histórias & Testemunhos do Relatório",
-    "h2": "Vozes de quem vive a transformação",
-    "video_title": "Assista ao Testemunho Oficial de Cacine",
-    "video_desc": "Veja como a educação, a cantina escolar e a infraestrutura estão gerando frutos reais na vida das crianças e educadores.",
-    "blockquote": "\"Imensamente grato a Deus e a você pelo privilégio de servirmos ao nosso povo através da Educação Transformadora!\"",
-    "author_1": "Pr. José Valberto T. Oliveira (Diretor da Escola Betel)",
-    "blockquote_2": "\"A cantina escolar garante a única refeição diária para muitas das nossas crianças, aumentando a frequência e o aprendizado escolar.\"",
-    "author_2": "Equipe Pedagógica & Cantina Betel",
-    "p": "Cada parceria encurta distâncias, protege sonhos e multiplica lideranças comunitárias no Sul da Guiné-Bissau."
+    "quote": "Imensamente grato a Deus e a você pelo privilégio de servirmos ao nosso povo através da Educação Transformadora!",
+    "author": "Pr. José Valberto T. Oliveira, diretor da Escola Betel",
+    "watch": "Assistir ao vídeo de Cacine",
+    "video_title": "Vídeo da Escola Betel em Cacine"
   },
-  "transparency": {
-    "eyebrow": "Prestação de Contas 2025/2026",
-    "h2": "Transparência e Resultados do Ano Letivo",
-    "p": "Confira o progresso real dos projetos registrado na Carta-Relatório 2025/2026 da Escola Betel de Cacine.",
-    "sheet_button": "Ver Carta-Relatório Oficial 2025/2026 (PDF Completo ↗)",
-    "checks": [
-      "845 alunos matriculados: 490 meninos e 355 meninas (704 aprovados)",
-      "Obras do Ginásio Poliesportivo 100% financiadas por parceiros da Hungria",
-      "Cantina escolar ativa servindo refeições diárias no Ensino Básico",
-      "Conexão Starlink + Energia Solar doada por voluntários da Suécia",
-      "Parceria com Ser Mais Valia para envio de voluntários e capacitação",
-      "Atendimentos odontológicos gratuitos pela ONG Mundo a Sorrir (Portugal)",
-      "21 professores e equipe pedagógica dedicada capacitada no campo"
-    ]
+  "donate": {
+    "h2": "R$ 100 por mês mantêm um aluno na escola",
+    "p": "É o custo médio por aluno: anuidade, uniforme, material didático e refeição diária.",
+    "amounts_label": "Exemplos de apoio",
+    "amounts": [
+      {
+        "value": "R$ 50",
+        "text": "metade do mês de um aluno"
+      },
+      {
+        "value": "R$ 100",
+        "text": "um mês de um aluno"
+      },
+      {
+        "value": "R$ 1.200",
+        "text": "um ano de um aluno"
+      }
+    ],
+    "pix_title": "Doe por PIX",
+    "pix_key": "Chave PIX (CNPJ)",
+    "copy": "Copiar chave PIX",
+    "copied": "Chave copiada",
+    "bank": "Ou por transferência",
+    "bank_line": "Cora (403), agência 0001, conta 6056291-9",
+    "holder": "A conta é da Associação Mãos Que Compartilham, que representa a AAEGB no Brasil.",
+    "fund": "Se quiser apoiar o fundo de voluntários e formação de professores, diga isso na mensagem do comprovante.",
+    "receipt": "Enviar comprovante",
+    "abroad": "Doar de outro país"
   },
-  "campaign": {
-    "eyebrow": "Fundo de Capacitação & Voluntariado",
-    "h2": "Apoio a Voluntários e Capacitação da Equipe Nacional",
-    "p": "Esclarecemos que a construção do Ginásio Poliesportivo foi totalmente financiada por parceiros da Hungria. O fundo mantido pela AAEGB é destinado ao envio de voluntários no campo e à capacitação continuada da nossa equipe pedagógica nacional.",
-    "meta_label": "Fundo de Capacitação",
-    "raised_label": "Ginásio Financiado (Hungria)",
-    "progress_text": "Contribua para a ida de voluntários e para a formação continuada dos nossos 21 professores em Cacine.",
-    "cta_all_projects": "Ver todos os projetos ↑"
-  },
-  "participation": {
-    "eyebrow": "Maior Necessidade: Voluntariado & Capacitação",
-    "h2": "Junte-se à missão de capacitar vidas em Cacine.",
-    "cards": {
-      "volunteer": { "title": "Ser voluntário no campo", "desc": "Nossa MAIOR necessidade! Apoie na capacitação da equipe nacional, aulas de informática, saúde ou gestão do internato." },
-      "fund": { "title": "Fundo para Voluntários & Capacitação", "desc": "Financie a ida de voluntários e o treinamento continuado da equipe pedagógica local (obra do ginásio já financiada pela Hungria)." },
-      "maintainer": { "title": "Tornar-se mantenedor", "desc": "Garanta o pagamento da anuidade escolar e alimentação diária das crianças mais necessitadas." },
-      "student": { "title": "Adotar um aluno", "desc": "Apadrinhe um estudante garantindo uniforme, material didático e refeição nutritiva." },
-      "pray": { "title": "Orar pela missão", "desc": "Interceda pelos professores, saúde dos alunos e proteção da equipe de campo." },
-      "mobilize": { "title": "Mobilizar sua igreja", "desc": "Divulgue o relatório da Escola Betel na sua comunidade e organize uma oferta de amor." }
-    }
-  },
-  "modals": {
-    "close": "Fechar",
-    "maintainer": {
-      "title": "Tornar-se Mantenedor da Escola Betel",
-      "text": "Seu apoio mensal ajuda a manter os 21 professores, 3 cozinheiras e o funcionamento dos 3 turnos escolares com estabilidade.",
-      "cta": "Ir para Assinatura de Mantenedor ↗"
-    },
+  "join": {
+    "h2": "Outras formas de ajudar",
     "student": {
-      "title": "Adotar um Aluno em Cacine",
-      "impact_title": "O que o seu apadrinhamento garante:",
-      "impact_items": [
-        "Pagamento da anuidade escolar e material didático",
-        "Refeição diária nutritiva na Cantina Escolar",
-        "Atendimento odontológico e preventivo de saúde",
-        "Vaga garantida nos 3 turnos (Jardim ao Secundário)"
-      ],
-      "form_title": "Demonstrar Interesse em Adotar:",
-      "name": "Seu Nome Completo",
-      "email": "Seu E-mail",
-      "submit": "Enviar Pré-inscrição de Padrinho"
+      "title": "Apadrinhar um aluno",
+      "text": "Acompanhe um estudante com apoio mensal para anuidade, uniforme, material e refeição.",
+      "action": "Quero apadrinhar"
     },
-    "fund": {
-      "title": "Fundo para Voluntários e Capacitação da Equipe Nacional",
-      "subtitle": "Nota: A construção do Ginásio Poliesportivo foi financiada por parceiros da Hungria. As contribuições para este fundo são destinadas exclusivamente ao envio de voluntários no campo e à capacitação continuada da equipe nacional:",
-      "custom": "Outro valor (R$)",
-      "pix_title": "Dados para Transferência & Chave PIX (Associação Mãos Que Compartilham):",
-      "pix_key": "37.747.064/0001-60 (PIX / CNPJ)",
-      "bank_info": "Banco: 403 - Cora SCFI | Agência: 0001 | Conta: 6056291-9 | Favorecido: Associação Mãos Que Compartilham",
-      "cta": "Confirmar Doação / Enviar Comprovante ↗"
-    },
-    "volunteer": {
-      "title": "Seja Voluntário na AAEGB / Escola Betel (Maior Necessidade)",
-      "desc": "O voluntariado e a capacitação da equipe nacional são a nossa MAIOR NECESSIDADE no Setor de Cacine! Áreas prioritárias: Capacitação Pedagógica de Professores, Informática, Saúde/Odontologia, Engenharia e Gestão.",
-      "name": "Nome Completo",
-      "email": "E-mail",
-      "phone": "Telefone / WhatsApp",
-      "area": "Sua Área de Atuação / Especialidade",
-      "submit": "Enviar Candidatura de Voluntário"
+    "church": {
+      "title": "Mobilizar sua igreja",
+      "text": "Peça fotos, o relatório do ano ou uma conversa online com o diretor para apresentar o projeto.",
+      "action": "Pedir material"
     },
     "pray": {
-      "title": "Orar pela Missão em Cacine",
-      "gratitude": "Rogamos a Deus que continue usando você como canal de bênçãos para os nossos alunos no ano letivo 2026/2027!",
-      "topics_title": "Motivos de Oração do Relatório 2025/2026:",
-      "topics": [
-        "Sabedoria e discernimento da diretoria e dos 21 professores",
-        "Envio e proteção dos voluntários no campo e capacitação da equipe",
-        "Suprimento de alimentos para a Cantina Escolar e manutenção do Internato",
-        "Saúde física e proteção das 845 crianças e voluntários no campo"
-      ],
-      "message_label": "Envie uma mensagem de encorajamento ao Diretor Pr. Valberto e equipe:",
-      "send": "Enviar Mensagem de Encorajamento"
-    },
-    "mobilize": {
-      "title": "Mobilizar sua Igreja para Cacine",
-      "desc": "Leve o relatório de 28 anos da Escola Betel para sua igreja local com fotos, vídeos e testemunhos.",
-      "resources_title": "Recursos Disponíveis para Igrejas:",
-      "resources": [
-        "Carta-Relatório 2025/2026 em PDF e fotos de campo",
-        "Vídeo oficial de testemunho e progresso das obras em HD",
-        "Esboço de sermão missionário e apresentação de slides",
-        "Agendamento de palestra presencial/online com o Pr. Valberto"
-      ],
-      "cta": "Baixar Kit de Mobilização da Igreja ↗"
+      "title": "Orar pela missão",
+      "text": "Pelos 21 professores, pela proteção dos voluntários, pelo alimento da cantina e pela saúde dos alunos.",
+      "action": "Enviar uma mensagem"
     }
   },
-  "footer": {
-    "about_title": "AAEGB & Escola Betel",
-    "about_desc": "Associação de Amigos das Escolas da Guiné-Bissau. Representada no Brasil pela Associação Mãos Que Compartilham. Transformando vidas no Setor de Cacine através da Educação Cristã desde 1997.",
-    "links_title": "Navegação",
-    "contact_title": "Contato & Sede",
-    "email": "E-mail: aaegbbetelcacine@gmail.com",
-    "location": "Sede: Escola Betel, Setor de Cacine, Região de Tombali, Guiné-Bissau",
-    "rights": "© 2026 AAEGB · Escola Betel de Cacine. Representante no Brasil: Associação Mãos Que Compartilham."
+  "form": {
+    "name": "Nome completo",
+    "email": "E-mail",
+    "phone": "Telefone ou WhatsApp",
+    "area": "Área em que pode ajudar",
+    "area_hint": "Por exemplo: ensino, informática, saúde, gestão",
+    "church": "Igreja e cidade",
+    "message": "Mensagem",
+    "optional": "opcional",
+    "submit": "Abrir e-mail pronto",
+    "how": "O botão abre o seu programa de e-mail com a mensagem escrita. Ela só é enviada quando você tocar em Enviar.",
+    "ready": "Falta só enviar",
+    "ready_text": "Confira o seu e-mail e toque em Enviar. Se ele não abriu, copie a mensagem e envie para:",
+    "copy": "Copiar mensagem",
+    "copied": "Mensagem copiada",
+    "copy_failed": "Não foi possível copiar. Selecione o texto e copie.",
+    "edit": "Voltar ao formulário",
+    "close": "Fechar",
+    "subjects": {
+      "volunteer": "Candidatura de voluntário",
+      "student": "Quero apadrinhar um aluno",
+      "church": "Pedido de material para igreja",
+      "pray": "Mensagem para a equipe de Cacine",
+      "receipt": "Comprovante de doação",
+      "abroad": "Doação de outro país",
+      "report": "Pedido da Carta-Relatório 2025/2026"
+    }
   },
-  "final_cta": {
-    "h2": "Continuemos juntos construindo vidas no Sul da Guiné-Bissau.",
-    "button": "Quero ser parceiro agora"
+  "volunteer_form": {
+    "title": "Quero ser voluntário"
+  },
+  "results": {
+    "h2": "Para onde vai o apoio",
+    "p": "Resumo do que a Escola Betel relatou sobre o ano letivo 2025/2026.",
+    "done": "Funcionando",
+    "progress": "Em andamento",
+    "items": [
+      {
+        "area": "Escola",
+        "text": "845 alunos: 490 meninos e 355 meninas. 704 aprovados.",
+        "status": "done"
+      },
+      {
+        "area": "Equipe",
+        "text": "21 professores e 3 cozinheiras.",
+        "status": "done"
+      },
+      {
+        "area": "Cantina",
+        "text": "Refeição diária gratuita no ensino básico.",
+        "status": "done"
+      },
+      {
+        "area": "Internato",
+        "text": "20 vagas, todas ocupadas.",
+        "status": "done"
+      },
+      {
+        "area": "Energia e internet",
+        "text": "Sistema solar e Starlink instalados com doação da Suécia.",
+        "status": "done"
+      },
+      {
+        "area": "Ginásio",
+        "text": "Fundação concluída, telhado em construção. Obra paga por parceiros da Hungria.",
+        "status": "progress"
+      }
+    ],
+    "report": "Pedir a Carta-Relatório por e-mail"
+  },
+  "partners": {
+    "h2": "Quem caminha com Cacine",
+    "p": "As parcerias enviam voluntários, formam a equipe local e apoiam obras específicas.",
+    "also": "Também parceiros:",
+    "items": [
+      {
+        "name": "Associação Mãos Que Compartilham",
+        "country": "Brasil",
+        "role": "Representa a AAEGB no Brasil"
+      },
+      {
+        "name": "Ser Mais Valia",
+        "country": "Portugal",
+        "role": "Voluntários especializados e formação da equipe"
+      },
+      {
+        "name": "Mundo a Sorrir",
+        "country": "Portugal",
+        "role": "Saúde oral e prevenção"
+      },
+      {
+        "name": "Gondviselés",
+        "country": "Hungria",
+        "role": "Construção do ginásio"
+      },
+      {
+        "name": "Amigos de Cacine",
+        "country": "Suécia",
+        "role": "Energia solar, internet e consultas médicas"
+      },
+      {
+        "name": "Amigos do Canadá",
+        "country": "Canadá",
+        "role": "Apadrinhamento de alunos"
+      },
+      {
+        "name": "Amigos do Senegal",
+        "country": "Senegal",
+        "role": "Cooperação regional"
+      }
+    ]
+  },
+  "footer": {
+    "desc": "Associação de Amigos das Escolas da Guiné-Bissau. Mantém a Escola Betel de Cacine.",
+    "association": "Associação AAEGB",
+    "school": "Escola Betel",
+    "address_title": "Sede",
+    "address": "Vila de Cacine, região de Tombali, Guiné-Bissau. Caixa Postal 295, 1001 Bissau Codex",
+    "follow": "Acompanhe"
+  },
+  "about": {
+    "h2": "Quem somos",
+    "p": "A AAEGB é uma associação de voluntários, sem fins lucrativos, de caráter educativo, social e filantrópico, com sede na vila de Cacine, Região de Tombali. Promove o ensino e a educação, sobretudo das meninas, e capacita professores para que levem desenvolvimento sustentável às suas comunidades.",
+    "history_title": "Nossa história",
+    "milestones": [
+      {
+        "year": "1996",
+        "text": "O professor José Valberto Teixeira Oliveira chega a Cacine e, com a comunidade local e amigos do Brasil, começa a construir a escola."
+      },
+      {
+        "year": "1997",
+        "text": "A Escola Betel é inaugurada em 17 de outubro."
+      },
+      {
+        "year": "2009",
+        "text": "A Biblioteca Régulo Tcherno Camará é entregue à comunidade em 13 de novembro."
+      },
+      {
+        "year": "2010",
+        "text": "A AAEGB é constituída por escritura pública em 12 de novembro."
+      },
+      {
+        "year": "2013",
+        "text": "Os estatutos são publicados no Boletim Oficial da Guiné-Bissau n.º 9, de 4 de março."
+      },
+      {
+        "year": "2015",
+        "text": "A Rádio Voz de Paz inicia a sua programação em março."
+      },
+      {
+        "year": "2016",
+        "text": "A Casa do Estudante é concluída com a ajuda de amigos da Hungria e da Suécia."
+      }
+    ],
+    "areas_title": "Ramos de atuação",
+    "areas": [
+      "Criação de escolas e bibliotecas comunitárias",
+      "Formação de professores",
+      "Apoio às escolas com material didático",
+      "Formação de agentes de saúde e educação",
+      "Saúde preventiva e saúde bucal",
+      "Rádios comunitárias",
+      "Apoio a pequenos negócios",
+      "Cuidado com o ecossistema"
+    ],
+    "values_title": "Nossos valores",
+    "values": [
+      "Amor ao próximo",
+      "respeito mútuo",
+      "honestidade",
+      "solidariedade",
+      "equidade",
+      "justiça social"
+    ]
+  },
+  "more_projects": {
+    "items": {
+      "library": {
+        "title": "Biblioteca Régulo Tcherno Camará",
+        "text": "Serve os estudantes e professores do setor de Cacine e promove o hábito da leitura, com livros doados por amigos do Brasil, Portugal, Suécia e Canadá."
+      },
+      "teachers": {
+        "title": "Formação de Professores",
+        "text": "Capacitação nas férias escolares para educadores de escolas privadas, públicas e comunitárias: didática, prevenção de doenças, direitos humanos e cultura de paz."
+      },
+      "tailoring": {
+        "title": "Alfaiataria Irmã Vicentina & Irmã Lúcia",
+        "text": "Formação profissional gratuita e contínua em alfaiataria para meninos e meninas do setor de Cacine."
+      },
+      "wells": {
+        "title": "Água Potável é Saúde",
+        "text": "Perfuração de poços artesianos em aldeias da região de Tombali, onde a maioria das comunidades ainda não tem água potável."
+      },
+      "mercy": {
+        "title": "Misericórdia e Socorro",
+        "text": "Alimentos e assistência médica e dentária gratuita às famílias mais necessitadas em tempos de crise. Durante a COVID-19, 100 famílias foram assistidas."
+      }
+    }
+  },
+  "volunteer_guide": {
+    "h2": "Seja voluntário em Cacine",
+    "p": "Voluntários nacionais e estrangeiros servem nos projetos da AAEGB sem remuneração. Veja as funções e o tempo mínimo de serviço em cada projeto.",
+    "opportunities": [
+      {
+        "place": "Escola Betel",
+        "time": "Ano letivo completo (outubro a julho)",
+        "roles": "Coordenação pedagógica, educação infantil, formação de professores e cultura religiosa."
+      },
+      {
+        "place": "Biblioteca Régulo Tcherno Camará",
+        "time": "Ano letivo completo (outubro a julho)",
+        "roles": "Bibliotecário(a) e formador(a)."
+      },
+      {
+        "place": "Casa do Estudante",
+        "time": "Ano letivo completo (outubro a julho)",
+        "roles": "Administração e supervisão."
+      },
+      {
+        "place": "Rádio Voz de Paz",
+        "time": "Mínimo de três meses",
+        "roles": "Administração, formação e apoio técnico."
+      },
+      {
+        "place": "Escola de Informática",
+        "time": "Mínimo de três meses",
+        "roles": "Administração, formação e técnico(a) de informática."
+      },
+      {
+        "place": "Alfaiataria",
+        "time": "Mínimo de três meses",
+        "roles": "Administração e formação."
+      },
+      {
+        "place": "Casa dos Voluntários",
+        "time": "Mínimo de três meses",
+        "roles": "Cozinha e gestão de hospitalidade."
+      },
+      {
+        "place": "Administração da AAEGB",
+        "time": "Mínimo de três meses",
+        "roles": "Administração e tesouraria."
+      },
+      {
+        "place": "Trabalho religioso",
+        "time": "Mínimo de três meses",
+        "roles": "Escola bíblica, discipulado, evangelismo, música e ensino infantil."
+      }
+    ],
+    "requirements_title": "Requisitos",
+    "requirements": [
+      "Boa saúde física e mental",
+      "Recomendação de um membro da AAEGB ou de organização parceira, ou carta de recomendação",
+      "Independência financeira durante a estadia, incluindo viagem e seguro médico",
+      "Vestuário conservador e respeito à cultura local",
+      "Não consumir álcool nem substâncias ilícitas",
+      "Flexibilidade para trabalhar em equipe internacional"
+    ],
+    "steps_title": "Antes e durante a viagem",
+    "steps": [
+      "Combine as datas com o diretor da AAEGB com antecedência",
+      "Consulte a Embaixada da Guiné-Bissau sobre o visto; a AAEGB envia a carta-convite após a aprovação",
+      "Verifique com antecedência as vacinas e a prevenção da malária com um serviço de saúde do viajante",
+      "Ao chegar, o líder da equipe se reúne com o diretor para acertar a programação",
+      "Entregue as doações ao diretor, que as encaminha aos projetos",
+      "Não faça promessas aos moradores; em caso de dúvida, fale com o diretor"
+    ],
+    "contact": "A candidatura não garante a aprovação. Para se candidatar ou tirar dúvidas, escreva para o diretor da AAEGB:"
+  },
+  "photos": {
+    "students": "Alunos da Escola Betel com o uniforme amarelo e verde, em Cacine",
+    "classroom": "Alunas da Escola Betel escrevem nos cadernos durante a aula",
+    "library": "Dois estudantes escrevem à mesa da biblioteca",
+    "teachers": "Professor acompanha a turma numa sala da Escola Betel",
+    "secondary": "Alunos do secundário em fila diante da escola",
+    "english": "Estudante com a camiseta da Escola Betel escreve durante uma atividade",
+    "facade": "Fachada da Escola Betel, com flores pintadas e a frase “Sejam bem vindos!”",
+    "mural": "Mapa da Guiné-Bissau pintado numa parede da escola, entre as frases “Terra de paz” e “Terra de oportunidades”",
+    "computers": "Turma nas cabines da Escola de Informática",
+    "radio": "Locutor sorri ao microfone no estúdio da Rádio Voz de Paz",
+    "water": "Fontanário de Cacine, com caixa d’água elevada e a placa do projeto Água Potável é Saúde"
   }
 }

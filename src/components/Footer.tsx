@@ -1,53 +1,36 @@
 import { useTranslation } from 'react-i18next'
+import { EMAILS, LINKS } from '../contacts'
 
 export function Footer() {
   const { t } = useTranslation()
 
   return (
     <footer className="site-footer">
-      <div className="footer-inner">
-        <div className="footer-brand-col">
-          <a className="brand" href="#top" aria-label="AAEGB - início">
-            <img
-              className="brand-logo"
-              src="/images/logo-aaegb.svg"
-              alt="Logo da AAEGB"
-            />
-            <span>AAEGB</span>
+      <div className="section footer-inner">
+        <div className="footer-brand">
+          <img src="/images/logo-aaegb.png" width={480} height={288} alt="" loading="lazy" />
+          <strong>AAEGB</strong>
+          <p>{t('footer.desc')}</p>
+        </div>
+        <div>
+          <h2>{t('footer.association')}</h2>
+          <a href={`mailto:${EMAILS.association}`}>{EMAILS.association}</a>
+          <h2>{t('footer.school')}</h2>
+          <a href={`mailto:${EMAILS.school}`}>{EMAILS.school}</a>
+        </div>
+        <div>
+          <h2>{t('footer.address_title')}</h2>
+          <p>{t('footer.address')}</p>
+        </div>
+        <div>
+          <h2>{t('footer.follow')}</h2>
+          <a href={LINKS.instagram} target="_blank" rel="noreferrer">
+            Instagram
           </a>
-          <p className="footer-desc">{t('footer.about_desc')}</p>
-          <div className="footer-socials">
-            <a href="https://www.instagram.com/maosquecompartilham/" target="_blank" rel="noreferrer" aria-label="Instagram">
-              📸 Instagram
-            </a>
-            <a href="https://www.youtube.com/channel/UCWhKQkB8Q7U8QULtUKTv9-Q" target="_blank" rel="noreferrer" aria-label="YouTube">
-              ▶ YouTube
-            </a>
-          </div>
-        </div>
-
-        <div className="footer-nav-col">
-          <h4>{t('footer.links_title')}</h4>
-          <ul>
-            <li><a href="#projetos">{t('nav.projects')}</a></li>
-            <li><a href="#impacto">{t('nav.impact')}</a></li>
-            <li><a href="#transparencia">{t('nav.transparency')}</a></li>
-            <li><a href="#participar">{t('nav.partner')}</a></li>
-          </ul>
-        </div>
-
-        <div className="footer-contact-col">
-          <h4>{t('footer.contact_title')}</h4>
-          <p>{t('footer.email')}</p>
-          <p>{t('footer.location')}</p>
-          <a className="footer-sheet-link" href="#transparencia">
-            {t('transparency.sheet_button')}
+          <a href={LINKS.youtube} target="_blank" rel="noreferrer">
+            YouTube
           </a>
         </div>
-      </div>
-
-      <div className="footer-bottom">
-        <p>{t('footer.rights')}</p>
       </div>
     </footer>
   )
