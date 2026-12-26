@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next'
+import { Photo } from './Photo'
 
 interface Milestone {
   year: string
@@ -26,6 +27,7 @@ export function About() {
         <p>{values.join(', ')}.</p>
       </div>
       <div>
+        <Photo name="facade" className="about-photo" sizes="(min-width: 900px) 600px, 100vw" />
         <h3>{t('about.history_title')}</h3>
         <ol className="timeline">
           {milestones.map(({ year, text }) => (

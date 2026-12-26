@@ -400,8 +400,12 @@
     "classroom": "Alunas da Escola Betel escrevem nos cadernos durante a aula",
     "library": "Dois estudantes escrevem à mesa da biblioteca",
     "teachers": "Professor acompanha a turma numa sala da Escola Betel",
-    "yard": "Alunos reunidos no pátio da Escola Betel, com palmeiras ao fundo",
     "secondary": "Alunos do secundário em fila diante da escola",
-    "english": "Estudante com a camiseta da Escola Betel escreve durante uma atividade"
+    "english": "Estudante com a camiseta da Escola Betel escreve durante uma atividade",
+    "facade": "Fachada da Escola Betel, com flores pintadas e a frase “Sejam bem vindos!”",
+    "mural": "Mapa da Guiné-Bissau pintado numa parede da escola, entre as frases “Terra de paz” e “Terra de oportunidades”",
+    "computers": "Turma nas cabines da Escola de Informática",
+    "radio": "Locutor sorri ao microfone no estúdio da Rádio Voz de Paz",
+    "water": "Fontanário de Cacine, com caixa d’água elevada e a placa do projeto Água Potável é Saúde"
   }
 }
