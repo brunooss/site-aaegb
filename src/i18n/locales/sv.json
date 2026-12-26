@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AAEGB · Skolornas vänner i Guinea-Bissau",
-    "description": "AAEGB driver Escola Betel och projekt för hälsa, vatten och radio i Cacine i södra Guinea-Bissau sedan 1997."
+    "description": "AAEGB driver Escola Betel, som öppnade 1997, och projekt för hälsa, vatten och radio i Cacine i södra Guinea-Bissau."
   },
   "nav": {
     "label": "Huvudmeny",
@@ -18,7 +18,7 @@
   },
   "hero": {
     "h1": "Utbildning i Cacine sedan 1997",
-    "lead": "Escola Betel tar emot 845 barn och unga i södra Guinea-Bissau, från förskola till årskurs 12, med undervisning, daglig måltid och hälsovård.",
+    "lead": "Escola Betel tar emot 845 barn och unga i södra Guinea-Bissau, från förskola till årskurs 12, med undervisning, hälsovård och en daglig måltid för grundskolan.",
     "donate": "Bli fadder",
     "volunteer": "Bli volontär"
   },
@@ -54,12 +54,12 @@
       "text": "Gratis kurser med 30 platser, med volontärer och läraren Alfa Djaló. Solenergin och Starlink-uppkopplingen är skänkta från Sverige."
     },
     "radio": {
-      "title": "Fredens Röst Radio",
+      "title": "Radio Fredens Röst",
       "text": "Närradio på 107,7 FM, i sändning sedan 2015. Programmet \"Betel no Ar\" når byarna med utbildning."
     },
     "sports": {
       "title": "Idrottshallen",
-      "text": "Finansierad av partner i Ungern. Grunden är klar och takkonstruktionen pågår."
+      "text": "Finansierad av partner i Ungern. Grunden är klar och arbetet med taket pågår."
     }
   },
   "place": {
@@ -80,7 +80,7 @@
     "video_title": "Film från Escola Betel i Cacine"
   },
   "donate": {
-    "h2": "Bli fadder i ett år, från 130 real",
+    "h2": "Bli fadder i ett år, från R$ 130",
     "p": "Välj årskurs och ge en gång om året. Stödet hjälper till med utbildning, hälsa och mat i Cacine.",
     "amounts_label": "Belopp per år och årskurs",
     "amounts": [
@@ -113,23 +113,22 @@
     "bank_line": "Cora (403), kontor 0001, konto 6056291-9",
     "holder": "Kontot tillhör Associação Mãos Que Compartilham, som företräder AAEGB i Brasilien.",
     "fund": "Vill du i stället stödja fonden för volontärer och lärarutbildning, skriv det när du skickar kvittot.",
-    "receipt": "Skicka kvitto",
+    "receipt": "Öppna e-posten",
     "abroad": "Ge från ett annat land",
     "steps": [
       "Välj elevens årskurs.",
       "Ge via PIX eller banköverföring.",
       "Skicka kvittot med namn och telefonnummer.",
-      "Få nyheter, brev och bilder från eleven."
+      "Få nyheter och brev från eleven samt bilder på eleven."
     ],
-    "accounts": "Mãos Que Compartilham tar emot gåvor i Brasilien och visar en del av det som skickas på Instagram:"
+    "accounts": "Mãos Que Compartilham tar emot gåvor i Brasilien och visar en del av det som skickas på Instagram:",
+    "any_amount": "Alla belopp hjälper, en gång eller varje månad.",
+    "receipt_title": "Har du redan gett? Skicka kvittot",
+    "copy_email": "Kopiera e-postadressen",
+    "email_copied": "E-postadressen kopierad"
   },
   "join": {
     "h2": "Fler sätt att hjälpa",
-    "student": {
-      "title": "Bli fadder",
-      "text": "Stöd en elev i ett år och få nyheter, brev och bilder.",
-      "action": "Jag vill bli fadder"
-    },
     "church": {
       "title": "Engagera din kyrka",
       "text": "Be om bilder, årsrapporten eller ett samtal på nätet med rektorn för att presentera projektet.",
@@ -161,7 +160,6 @@
     "close": "Stäng",
     "subjects": {
       "volunteer": "Volontäransökan",
-      "student": "Jag vill bli fadder",
       "church": "Material till kyrkan",
       "pray": "Meddelande till teamet i Cacine",
       "receipt": "Kvitto på gåva",
@@ -212,9 +210,9 @@
     "report": "Beställ årsrapporten via e-post"
   },
   "partners": {
-    "h2": "De som står bakom Cacine",
+    "h2": "De som står vid Cacines sida",
     "p": "Våra partner skickar volontärer, utbildar den lokala personalen och stöder enskilda byggprojekt.",
-    "also": "Även partner:",
+    "also": "Andra partner:",
     "items": [
       {
         "name": "Associação Mãos Que Compartilham",
@@ -239,7 +237,7 @@
       {
         "name": "Cacines vänner",
         "country": "Sverige",
-        "role": "Solenergi, internet och läkarbesök"
+        "role": "Solenergi, internet och läkarkonsultationer"
       },
       {
         "name": "Vänner i Kanada",
@@ -290,7 +288,7 @@
       },
       {
         "year": "2015",
-        "text": "Fredens Röst Radio börjar sända i mars."
+        "text": "Radio Fredens Röst börjar sända i mars."
       },
       {
         "year": "2016",
@@ -363,7 +361,7 @@
         "roles": "Administration och tillsyn."
       },
       {
-        "place": "Fredens Röst Radio",
+        "place": "Radio Fredens Röst",
         "time": "Minst tre månader",
         "roles": "Administration, utbildning och teknik."
       },
@@ -404,14 +402,14 @@
     ],
     "steps_title": "Före och under resan",
     "steps": [
-      "Bestäm datum med AAEGB:s direktor i god tid",
+      "Bestäm datum med AAEGB:s föreståndare i god tid",
       "Fråga Guinea-Bissaus ambassad om visum; AAEGB skickar inbjudningsbrevet efter godkännande",
       "Kontrollera vaccinationer och malariaskydd i god tid hos en resemedicinsk mottagning",
-      "Vid ankomsten träffar teamledaren direktorn för att bestämma schemat",
-      "Lämna gåvor till direktorn, som förmedlar dem till projekten",
-      "Ge inga löften till byborna; prata med direktorn om du är osäker"
+      "Vid ankomsten träffar teamledaren föreståndaren för att bestämma schemat",
+      "Lämna gåvor till föreståndaren, som förmedlar dem till projekten",
+      "Ge inga löften till byborna; prata med föreståndaren om du är osäker"
     ],
-    "contact": "En ansökan garanterar inte godkännande. Skriv till AAEGB:s direktor för att ansöka eller ställa frågor:",
+    "contact": "En ansökan garanterar inte godkännande. Skriv till AAEGB:s föreståndare för att ansöka eller ställa frågor:",
     "roles_title": "Uppgifter och minsta tid"
   },
   "photos": {
@@ -421,10 +419,10 @@
     "teachers": "En lärare med sin klass i ett klassrum på Escola Betel",
     "secondary": "Äldre elever uppställda utanför skolan",
     "english": "En elev i Escola Betels T-shirt skriver under en övning",
-    "facade": "Betelskolans fasad med målade blommor och orden ”Sejam bem vindos!” (Välkomna!)",
+    "facade": "Escola Betels fasad med målade blommor och orden ”Sejam bem vindos!” (Välkomna!)",
     "mural": "Karta över Guinea-Bissau målad på en skolvägg, mellan orden ”Fredens land” och ”Möjligheternas land” på portugisiska",
-    "computers": "Elever vid datorplatserna i dataskolan",
-    "radio": "Programledare ler vid mikrofonen i Rádio Voz de Paz studio",
+    "computers": "Elever vid datorplatserna i IT-skolan",
+    "radio": "Programledare ler vid mikrofonen i Radio Fredens Rösts studio",
     "water": "Vattenposten i Cacine med upphöjd tank och skylten för dricksvattenprojektet"
   },
   "paths": {
@@ -437,13 +435,17 @@
       "title": "Om oss",
       "text": "AAEGB:s historia och byn Cacine."
     },
+    "results": {
+      "title": "Resultat",
+      "text": "Vart stödet går och vilka våra partner är."
+    },
     "volunteer": {
       "title": "Volontär",
       "text": "Uppgifter, minsta tid och hur du ansöker."
     }
   },
   "sponsor": {
-    "p": "En gåva om året hjälper till med utbildning, hälsa och mat. Du får nyheter, brev och bilder från eleven.",
+    "p": "En gåva om året hjälper till med utbildning, hälsa och mat. Du får nyheter och brev från eleven samt bilder på eleven.",
     "action": "Se belopp och ge",
     "instagram": "Se på Instagram"
   },
@@ -451,5 +453,10 @@
     "h1": "Sidan hittades inte",
     "p": "Adressen kan ha ändrats.",
     "home": "Till startsidan"
+  },
+  "next": {
+    "projects": "Se projekten",
+    "results": "Se vart stödet går",
+    "donate": "Bli fadder"
   }
 }

@@ -30,6 +30,7 @@ export function Donate() {
 
         <div className="pocket">
           <h2>{t('donate.pix_title')}</h2>
+          <p>{t('donate.any_amount')}</p>
           <p className="pix-key">
             <span>{t('donate.pix_key')}</span>
             <strong>{PIX_KEY}</strong>
@@ -44,6 +45,15 @@ export function Donate() {
           <h3>{t('donate.bank')}</h3>
           <p>{t('donate.bank_line')}</p>
           <p className="holder">{t('donate.holder')}</p>
+          <h3>{t('donate.receipt_title')}</h3>
+          <p className="receipt-address">{EMAILS.school}</p>
+          <CopyButton
+            text={EMAILS.school}
+            label={t('donate.copy_email')}
+            doneLabel={t('donate.email_copied')}
+            failedLabel={t('form.copy_failed')}
+            className="button button-outline button-block"
+          />
           <div className="pocket-links">
             <a href={mailto(EMAILS.school, t('form.subjects.receipt'))}>{t('donate.receipt')}</a>
             <a href={mailto(EMAILS.association, t('form.subjects.abroad'))}>{t('donate.abroad')}</a>

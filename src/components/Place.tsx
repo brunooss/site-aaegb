@@ -7,7 +7,7 @@ export function Place() {
 
   return (
     <section className="place">
-      <Photo name="mural" className="place-photo" sizes="(min-width: 900px) 50vw, 100vw" />
+      <Photo name="mural" className="place-photo" sizes="(min-width: 900px) 1250px, 100vw" />
       <div className="place-text">
         <h2>{t('place.h2')}</h2>
         <p className="lead">{t('place.p')}</p>

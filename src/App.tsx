@@ -10,11 +10,20 @@ function App() {
   const { t } = useTranslation()
   const { page, slug } = useRoute()
   const route = ROUTES.find(({ path }) => path === page)
-  const title = route?.nav ? `${t(`nav.${route.nav}`)} · AAEGB` : t('meta.title')
+  const title = !route
+    ? `${t('not_found.h1')} · AAEGB`
+    : route.nav
+      ? `${t(`nav.${route.nav}`)} · AAEGB`
+      : t('meta.title')
+  const description = t(route?.description ?? 'meta.description')
 
   useEffect(() => {
     document.title = title
-  }, [title])
+    document.querySelector('meta[name="description"]')?.setAttribute('content', description)
+    document
+      .querySelector('link[rel="canonical"]')
+      ?.setAttribute('href', `https://site-aaegb.web.app${window.location.pathname}`)
+  }, [title, description, page, slug])
 
   return (
     <>

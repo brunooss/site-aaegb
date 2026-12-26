@@ -47,6 +47,19 @@ function pageMetadata(): Plugin {
         source = swap(source, /(<meta property="og:description" content=")[^"]*(")/, description)
         this.emitFile({ type: 'asset', fileName: `${path}.html`, source })
       }
+
+      // Endereço desconhecido: o Firebase entrega este arquivo com código 404.
+      const notFound = html
+        .replace(/\s*<link rel="canonical"[^>]*>/, '\n    <meta name="robots" content="noindex" />')
+        .replace(/(<title>)[^<]*/, `$1${escape(pt.not_found.h1)} · AAEGB`)
+      this.emitFile({ type: 'asset', fileName: '404.html', source: notFound })
+
+      const urls = ['', ...Object.keys(PAGES)].map((path) => `  <url><loc>${SITE}/${path}</loc></url>`)
+      this.emitFile({
+        type: 'asset',
+        fileName: 'sitemap.xml',
+        source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`,
+      })
     },
   }
 }

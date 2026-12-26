@@ -31,7 +31,7 @@ export function Projects() {
         <div className="featured-projects">
           {FEATURED.map(({ key, photo }) => (
             <article key={key}>
-              <Photo name={photo} sizes="(min-width: 900px) 740px, 100vw" />
+              <Photo name={photo} sizes="(min-width: 900px) 740px, (min-width: 760px) 50vw, 104px" />
               <div>
                 <h2>{t(`${key}.title`)}</h2>
                 <p>{t(`${key}.text`)}</p>
