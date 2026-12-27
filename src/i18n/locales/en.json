@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AAEGB · Friends of Schools in Guinea-Bissau",
-    "description": "AAEGB runs Escola Betel and health, water and radio projects in Cacine, southern Guinea-Bissau, since 1997."
+    "description": "AAEGB runs Escola Betel, open since 1997, and health, water and radio projects in Cacine, southern Guinea-Bissau."
   },
   "nav": {
     "label": "Main navigation",
@@ -20,7 +20,7 @@
   },
   "hero": {
     "h1": "Education in Cacine since 1997",
-    "lead": "Escola Betel serves 845 children and young people in southern Guinea-Bissau, from kindergarten to 12th grade, with lessons, a daily meal and health care.",
+    "lead": "Escola Betel serves 845 children and young people in southern Guinea-Bissau, from kindergarten to 12th grade, with lessons, health care and a daily meal for primary pupils.",
     "donate": "Sponsor a student",
     "volunteer": "Become a volunteer"
   },
@@ -178,7 +178,7 @@
   "partners": {
     "h2": "Who stands with Cacine",
     "p": "Partners send volunteers, train the local team and support specific building projects.",
-    "also": "Also partners:",
+    "also": "Other partners:",
     "items": [
       {
         "name": "Associação Mãos Que Compartilham",
@@ -203,7 +203,7 @@
       {
         "name": "Friends of Cacine",
         "country": "Sweden",
-        "role": "Solar power, internet and medical visits"
+        "role": "Solar power, internet and medical consultations"
       },
       {
         "name": "Friends in Canada",
@@ -385,10 +385,10 @@
     "teachers": "A teacher with his class in an Escola Betel classroom",
     "secondary": "Secondary students lined up outside the school",
     "english": "A student in an Escola Betel T-shirt writing during an activity",
-    "facade": "Front of Betel School, with painted flowers and the words “Sejam bem vindos!” (Welcome!)",
+    "facade": "Front of Escola Betel, with painted flowers and the words “Sejam bem vindos!” (Welcome!)",
     "mural": "Map of Guinea-Bissau painted on a school wall, between the words “Land of peace” and “Land of opportunities” in Portuguese",
-    "computers": "Students at the desks of the Computer School",
-    "radio": "Presenter smiling at the microphone in the Rádio Voz de Paz studio",
+    "computers": "Students at the desks of the IT School",
+    "radio": "Presenter smiling at the microphone in the Voice of Peace Radio studio",
     "water": "Cacine water point, with a raised tank and the sign of the clean water project"
   },
   "paths": {
@@ -400,6 +400,10 @@
     "about": {
       "title": "About us",
       "text": "The story of AAEGB and the village of Cacine."
+    },
+    "results": {
+      "title": "Results",
+      "text": "Where the support goes and who our partners are."
     },
     "volunteer": {
       "title": "Volunteering",
@@ -415,5 +419,10 @@
     "h1": "Page not found",
     "p": "The address may have changed.",
     "home": "Back to the start"
+  },
+  "next": {
+    "projects": "See the projects",
+    "results": "See where the support goes",
+    "donate": "Sponsor a student"
   }
 }

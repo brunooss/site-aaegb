@@ -43,10 +43,14 @@ export default function ArticlesPage({ slug }: { slug: string | null }) {
     }
   }, [i18n.language])
 
+  const article = slug ? articles?.find((item) => item.slug === slug) : undefined
+  useEffect(() => {
+    if (article) document.title = `${article.title} · AAEGB`
+  }, [article])
+
   if (articles === null) return <div className="section page-intro" aria-busy="true" />
 
   if (slug) {
-    const article = articles.find((item) => item.slug === slug)
     return (
       <div className="section article-page">
         <Link to="/artigos">{t('articles.back')}</Link>

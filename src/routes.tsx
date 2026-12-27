@@ -2,6 +2,7 @@ import { lazy, type ReactNode } from 'react'
 import { HAS_ARTICLES } from './articles'
 import { About } from './components/About'
 import { Hero } from './components/Hero'
+import { NextStep } from './components/NextStep'
 import { Partners } from './components/Partners'
 import { Paths } from './components/Paths'
 import { Place } from './components/Place'
@@ -28,6 +29,8 @@ export interface Route {
   path: string
   /** Nome em `nav`, usado no menu, no rodapé e no título da aba. A abertura não tem. */
   nav?: NavKey
+  /** Caminho, nos textos, da descrição para buscadores. */
+  description?: string
   /** `slug` é o segundo nível do endereço, como em `/artigos/meu-texto`. */
   render: (slug: string | null) => ReactNode
 }
@@ -47,31 +50,56 @@ export const ROUTES: Route[] = [
   {
     path: '/quem-somos',
     nav: 'about',
+    description: 'paths.about.text',
     render: () => (
       <>
         <About />
         <Place />
+        <NextStep to="/projetos" label="projects" />
       </>
     ),
   },
-  { path: '/projetos', nav: 'projects', render: () => <Projects /> },
+  {
+    path: '/projetos',
+    nav: 'projects',
+    description: 'projects_section.p',
+    render: () => (
+      <>
+        <Projects />
+        <NextStep to="/resultados" label="results" />
+      </>
+    ),
+  },
   {
     path: '/resultados',
     nav: 'results',
+    description: 'results.p',
     render: () => (
       <>
         <Results />
         <Partners />
+        <NextStep to="/doar" label="donate" />
       </>
     ),
   },
-  { path: '/voluntariado', nav: 'volunteer', render: () => <Volunteer /> },
-  { path: '/participar', nav: 'take_part', render: () => <TakePartPage /> },
+  {
+    path: '/voluntariado',
+    nav: 'volunteer',
+    description: 'volunteer_guide.p',
+    render: () => <Volunteer />,
+  },
+  {
+    path: '/participar',
+    nav: 'take_part',
+    description: 'take_part.lead',
+    render: () => <TakePartPage />,
+  },
   {
     path: '/artigos',
     // Fora do menu até o primeiro artigo ser publicado.
     nav: HAS_ARTICLES ? 'articles' : undefined,
+    description: 'articles.lead',
     render: (slug) => <ArticlesPage slug={slug} />,
   },
-  { path: '/doar', nav: 'donate', render: () => <DonatePage /> },
+  { path: '/doar', nav: 'donate', description: 'give.lead', render: () => <DonatePage /> },
 ]

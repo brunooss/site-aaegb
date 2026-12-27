@@ -10,11 +10,11 @@ export function Footer() {
     <footer className="site-footer">
       <div className="section footer-inner">
         <div className="footer-brand">
-          <img src="/images/logo-aaegb.png" width={480} height={288} alt="" loading="lazy" />
+          <img src="/images/logo-aaegb.webp" width={260} height={156} alt="" loading="lazy" />
           <strong>AAEGB</strong>
           <p>{t('footer.desc')}</p>
         </div>
-        <nav aria-label={t('footer.pages')}>
+        <nav className="footer-pages" aria-label={t('footer.pages')}>
           <h2>{t('footer.pages')}</h2>
           {ROUTES.map(
             ({ path, nav }) =>
@@ -35,7 +35,7 @@ export function Footer() {
           <h2>{t('footer.address_title')}</h2>
           <p>{t('footer.address')}</p>
         </div>
-        <div>
+        <div className="footer-follow">
           <h2>{t('footer.follow')}</h2>
           <a href={LINKS.instagram} target="_blank" rel="noreferrer">
             {t('footer.instagram')}

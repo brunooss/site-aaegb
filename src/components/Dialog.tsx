@@ -14,9 +14,13 @@ export function Dialog({ label, onClose, children, wide = false }: Props) {
   const ref = useRef<HTMLDialogElement>(null)
 
   useEffect(() => {
+    const opener = document.activeElement
     const dialog = ref.current
     if (dialog && !dialog.open) dialog.showModal()
-    return () => dialog?.close()
+    return () => {
+      dialog?.close()
+      if (opener instanceof HTMLElement) opener.focus()
+    }
   }, [])
 
   return (

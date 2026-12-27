@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AAEGB · Amigos das Escolas da Guiné-Bissau",
-    "description": "A AAEGB mantém a Escola Betel e projetos de saúde, água e comunicação em Cacine, no sul da Guiné-Bissau, desde 1997."
+    "description": "A AAEGB mantém a Escola Betel, aberta em 1997, e projetos de saúde, água e rádio em Cacine, no sul da Guiné-Bissau."
   },
   "nav": {
     "label": "Navegação principal",
@@ -20,7 +20,7 @@
   },
   "hero": {
     "h1": "Educação em Cacine desde 1997",
-    "lead": "A Escola Betel atende 845 crianças e jovens no sul da Guiné-Bissau, do jardim de infância ao 12º ano, com aulas, refeição diária e cuidado de saúde.",
+    "lead": "A Escola Betel atende 845 crianças e jovens no sul da Guiné-Bissau, do jardim de infância ao 12º ano, com aulas, cuidado de saúde e refeição diária para o ensino básico.",
     "donate": "Adotar um aluno",
     "volunteer": "Ser voluntário"
   },
@@ -36,7 +36,7 @@
   },
   "projects_section": {
     "h2": "O que fazemos em Cacine",
-    "p": "A escola é o centro do trabalho. À volta dela funcionam a cantina, o internato, a rádio, a escola de informática e as obras que a comunidade pede."
+    "p": "A escola é o centro do trabalho. Ao redor dela funcionam a cantina, o internato, a rádio, a escola de informática e as obras que a comunidade pede."
   },
   "projects": {
     "school": {
@@ -57,7 +57,7 @@
     },
     "radio": {
       "title": "Rádio Voz de Paz",
-      "text": "Rádio comunitária em 107.7 FM, no ar desde 2015. O programa \"Betel no Ar\" leva educação às aldeias."
+      "text": "Rádio comunitária em 107,7 FM, no ar desde 2015. O programa \"Betel no Ar\" leva educação às aldeias."
     },
     "sports": {
       "title": "Ginásio Poliesportivo",
@@ -95,7 +95,7 @@
       },
       {
         "value": "R$ 200",
-        "text": "5º ao 6º ano"
+        "text": "5º e 6º ano"
       },
       {
         "value": "R$ 275",
@@ -178,7 +178,7 @@
   "partners": {
     "h2": "Quem caminha com Cacine",
     "p": "As parcerias enviam voluntários, formam a equipe local e apoiam obras específicas.",
-    "also": "Também parceiros:",
+    "also": "Outros parceiros:",
     "items": [
       {
         "name": "Associação Mãos Que Compartilham",
@@ -193,7 +193,7 @@
       {
         "name": "Mundo a Sorrir",
         "country": "Portugal",
-        "role": "Saúde oral e prevenção"
+        "role": "Saúde bucal e prevenção"
       },
       {
         "name": "Gondviselés",
@@ -208,7 +208,7 @@
       {
         "name": "Amigos do Canadá",
         "country": "Canadá",
-        "role": "Apadrinhamento de alunos"
+        "role": "Adoção de alunos"
       },
       {
         "name": "Amigos do Senegal",
@@ -389,7 +389,7 @@
     "mural": "Mapa da Guiné-Bissau pintado numa parede da escola, entre as frases “Terra de paz” e “Terra de oportunidades”",
     "computers": "Turma nas cabines da Escola de Informática",
     "radio": "Locutor sorri ao microfone no estúdio da Rádio Voz de Paz",
-    "water": "Fontanário de Cacine, com caixa d’água elevada e a placa do projeto Água Potável é Saúde"
+    "water": "Ponto de água de Cacine, com caixa d’água elevada e a placa do projeto Água Potável é Saúde"
   },
   "paths": {
     "h2": "Conheça o trabalho",
@@ -400,6 +400,10 @@
     "about": {
       "title": "Quem somos",
       "text": "A história da AAEGB e a vila de Cacine."
+    },
+    "results": {
+      "title": "Resultados",
+      "text": "Para onde vai o apoio e quem são os parceiros."
     },
     "volunteer": {
       "title": "Voluntariado",
@@ -415,5 +419,10 @@
     "h1": "Página não encontrada",
     "p": "O endereço pode ter mudado.",
     "home": "Voltar ao início"
+  },
+  "next": {
+    "projects": "Conheça os projetos",
+    "results": "Veja para onde vai o apoio",
+    "donate": "Adote um aluno"
   }
 }

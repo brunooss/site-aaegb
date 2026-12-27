@@ -34,19 +34,29 @@ function readSaved(): string | null {
 function initialLanguage(): string {
   const fromUrl = new URLSearchParams(window.location.search).get('lang')
   const wanted = [fromUrl, readSaved()].find((code) => LANGUAGES.some((l) => l.code === code))
-  return wanted ?? 'pt'
+  if (wanted) return wanted
+  // Primeira visita: português, inglês ou sueco, conforme o aparelho; inglês para os demais.
+  const device = navigator.languages.map((tag) => tag.slice(0, 2).toLowerCase())
+  return device.find((code) => LANGUAGES.some((l) => l.code === code)) ?? 'en'
 }
 
 function applyToDocument(code: string) {
   const language = LANGUAGES.find((l) => l.code === code) ?? LANGUAGES[0]
   document.documentElement.lang = language.htmlLang
-  document
-    .querySelector('meta[name="description"]')
-    ?.setAttribute('content', i18n.t('meta.description'))
+}
+
+/** Quem chegou por um link com `?lang=` e trocou o idioma não volta ao anterior ao recarregar. */
+function dropLanguageFromUrl(code: string) {
+  const url = new URL(window.location.href)
+  const fromUrl = url.searchParams.get('lang')
+  if (!fromUrl || fromUrl === code) return
+  url.searchParams.delete('lang')
+  window.history.replaceState(null, '', url)
 }
 
 i18n.on('languageChanged', (code) => {
   applyToDocument(code)
+  dropLanguageFromUrl(code)
   try {
     localStorage.setItem(STORAGE_KEY, code)
   } catch {
