@@ -14,7 +14,9 @@
     "volunteer": "Volunteering",
     "results": "Results",
     "donate": "Donate",
-    "home": "AAEGB, home"
+    "home": "AAEGB, home",
+    "take_part": "Get involved",
+    "articles": "Articles"
   },
   "hero": {
     "h1": "Education in Cacine since 1997",
@@ -81,7 +83,6 @@
   },
   "donate": {
     "h2": "Sponsor a student for a year, from R$ 130",
-    "p": "Choose a grade and give once a year. Your support helps with education, health and food in Cacine.",
     "amounts_label": "Yearly amount by grade",
     "amounts": [
       {
@@ -105,49 +106,16 @@
         "text": "Grades 10 to 12"
       }
     ],
-    "pix_title": "Donate from Brazil by PIX",
     "pix_key": "PIX key (CNPJ)",
     "copy": "Copy PIX key",
     "copied": "Key copied",
     "bank": "Or by bank transfer",
     "bank_line": "Cora (403), branch 0001, account 6056291-9",
     "holder": "The account belongs to Associação Mãos Que Compartilham, which represents AAEGB in Brazil.",
-    "fund": "To support the volunteer and teacher training fund instead, say so when you send your receipt.",
-    "receipt": "Open your email app",
-    "abroad": "Donate from another country",
-    "steps": [
-      "Choose the student’s grade.",
-      "Give by PIX or bank transfer.",
-      "Send your receipt with your name and phone number.",
-      "Receive news, letters and photos of the student."
-    ],
-    "accounts": "Mãos Que Compartilham receives donations in Brazil and shows part of what is sent on Instagram:",
-    "any_amount": "Any amount helps, once or every month.",
-    "receipt_title": "Already donated? Send your receipt",
-    "copy_email": "Copy email address",
-    "email_copied": "Email address copied"
-  },
-  "join": {
-    "h2": "Other ways to help",
-    "church": {
-      "title": "Involve your church",
-      "text": "Ask for photos, the annual report or an online talk with the director to present the project.",
-      "action": "Request material"
-    },
-    "pray": {
-      "title": "Pray for the mission",
-      "text": "For the 21 teachers, the safety of volunteers, food for the canteen and the health of the students.",
-      "action": "Send a message"
-    }
+    "receipt": "Send your receipt",
+    "accounts": "Mãos Que Compartilham receives donations in Brazil and shows part of what is sent on Instagram:"
   },
   "form": {
-    "name": "Full name",
-    "email": "Email",
-    "phone": "Phone or WhatsApp",
-    "area": "How you can help",
-    "area_hint": "For example: teaching, IT, health, management",
-    "church": "Church and city",
-    "message": "Message",
     "optional": "optional",
     "submit": "Open ready-made email",
     "how": "The button opens your email app with the message written. It is only sent when you press Send.",
@@ -159,16 +127,14 @@
     "edit": "Back to the form",
     "close": "Close",
     "subjects": {
-      "volunteer": "Volunteer application",
-      "church": "Request for church material",
-      "pray": "Message to the Cacine team",
       "receipt": "Donation receipt",
-      "abroad": "Donation from another country",
       "report": "Request for the 2025/2026 annual report"
     }
   },
   "volunteer_form": {
-    "title": "I want to volunteer"
+    "title": "I want to volunteer",
+    "text": "Tell us about your experience and when you can go. Applying does not guarantee approval.",
+    "action": "Fill in the form"
   },
   "results": {
     "h2": "Where your support goes",
@@ -409,7 +375,7 @@
       "Hand donations to the director, who passes them on to the projects",
       "Do not make promises to villagers; if in doubt, talk to the director"
     ],
-    "contact": "Applying does not guarantee approval. To apply or ask questions, write to the AAEGB director:",
+    "contact": "Questions? Write to the AAEGB director:",
     "roles_title": "Roles and minimum stay"
   },
   "photos": {

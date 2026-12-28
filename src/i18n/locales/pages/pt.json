@@ -1,0 +1,216 @@
+{
+  "give": {
+    "h1": "Doe para Cacine",
+    "lead": "Escolha como ajudar: adote um aluno, doe todo mês ou uma única vez.",
+    "origin": "De onde você vai doar?",
+    "brazil": "Brasil",
+    "abroad": "Outro país",
+    "frequency": "Com que frequência?",
+    "monthly": "Todo mês",
+    "once": "Uma vez",
+    "amount": "Quanto você quer doar?",
+    "other": "Outro valor",
+    "custom": "Valor em reais",
+    "invalid": "Digite um valor, como 80 ou 80,50.",
+    "any_amount": "O valor que você escolher",
+    "purpose": "Como você quer ajudar?",
+    "purposes": {
+      "student": "Adotar um aluno por um ano",
+      "general": "Apoiar onde for mais necessário",
+      "fund": "Apoiar voluntários e formação de professores"
+    },
+    "monthly_title": "Doação mensal por PIX",
+    "once_title": "Doação única por PIX",
+    "monthly_steps": [
+      "Copie a chave PIX abaixo e abra o app do seu banco.",
+      "Escolha pagar com PIX e cole a chave.",
+      "Digite o valor e escolha a opção de agendar e repetir todo mês.",
+      "Confira se quem recebe é a Associação Mãos Que Compartilham e confirme."
+    ],
+    "once_text": "Aponte a câmera do app do seu banco para o código, ou copie o código e use PIX copia e cola. Antes de confirmar, veja se quem recebe é a Associação Mãos Que Compartilham.",
+    "qr": "QR code para doar por PIX",
+    "copy_code": "Copiar código PIX",
+    "code_copied": "Código copiado",
+    "card": "Doar com cartão",
+    "abroad_title": "Doar de outro país",
+    "abroad_text": "O PIX só funciona com conta em banco no Brasil. Conte de onde você quer doar, e a equipe responde com o melhor caminho.",
+    "receipt_title": "Conte para nós",
+    "receipt_text": "Envie o comprovante por e-mail. É assim que sabemos quem doou e o que você quer apoiar.",
+    "questions_title": "Perguntas frequentes",
+    "questions": [
+      {
+        "q": "Como mudo ou cancelo a doação mensal?",
+        "a": "No app do seu banco, na área de PIX agendados. A associação não tem acesso à sua conta e não faz cobranças."
+      },
+      {
+        "q": "Quem recebe o dinheiro?",
+        "a": "A Associação Mãos Que Compartilham, que representa a AAEGB no Brasil."
+      },
+      {
+        "q": "O site guarda os dados do meu banco?",
+        "a": "Não. O pagamento acontece só no app do seu banco."
+      }
+    ],
+    "student_title": "Adote um aluno por PIX",
+    "per_year": "por ano",
+    "student_receipt": "Envie o comprovante com seu nome e telefone para receber notícias, cartas e fotos do aluno.",
+    "more": "Quer ajudar de outro jeito?",
+    "more_link": "Veja outras formas de participar",
+    "receipt_name": "Meu nome",
+    "receipt_phone": "Meu telefone",
+    "copy_email": "Copiar e-mail",
+    "email_copied": "E-mail copiado",
+    "receipt_to": "Envie para",
+    "show_code": "Ver o código"
+  },
+  "take_part": {
+    "h1": "Participe",
+    "lead": "Escolha como você quer caminhar com Cacine e preencha o formulário. Uma pessoa da equipe lê cada mensagem.",
+    "how": "Como você quer participar?",
+    "choose": "Escolha uma opção",
+    "submit": "Enviar",
+    "sending": "Enviando...",
+    "sent": "Mensagem enviada",
+    "sent_text": "Obrigado por escrever. A equipe vai responder pelo contato que você deixou.",
+    "failed": "Não foi possível enviar",
+    "failed_text": "Suas respostas estão abaixo. Copie a mensagem e envie por e-mail para:",
+    "consent": "Autorizo a AAEGB a usar estes dados só para responder ao meu contato.",
+    "privacy": "Não envie documentos, senhas nem dados de saúde por aqui. Para corrigir ou apagar seus dados, escreva para",
+    "forms": {
+      "volunteer": {
+        "option": "Ser voluntário",
+        "title": "Quero ser voluntário",
+        "text": "Para quem quer servir em Cacine por um período. O envio não garante a aprovação.",
+        "subject": "Candidatura de voluntário"
+      },
+      "team": {
+        "option": "Levar um grupo ou equipe",
+        "title": "Quero levar uma equipe",
+        "text": "Para igrejas, escolas e organizações que planejam uma viagem em grupo. Escreva antes de comprar passagens.",
+        "subject": "Equipe de voluntários para Cacine"
+      },
+      "church": {
+        "option": "Envolver minha igreja",
+        "title": "Quero envolver minha igreja",
+        "text": "Peça material, convide a equipe para uma conversa online ou conte como sua igreja quer apoiar.",
+        "subject": "Contato de igreja"
+      },
+      "partner": {
+        "option": "Propor uma parceria",
+        "title": "Quero propor uma parceria",
+        "text": "Para empresas, escolas, ONGs e fundações que querem apoiar um projeto.",
+        "subject": "Proposta de parceria"
+      },
+      "student": {
+        "option": "Adotar um aluno",
+        "title": "Quero adotar um aluno",
+        "text": "Deixe seu contato para receber as informações do programa Adote um aluno.",
+        "subject": "Quero adotar um aluno"
+      },
+      "pray": {
+        "option": "Orar pela missão",
+        "title": "Quero orar por Cacine",
+        "text": "Envie uma palavra ou uma oração para a equipe e os alunos.",
+        "subject": "Mensagem para a equipe de Cacine"
+      },
+      "abroad": {
+        "subject": "Doação de outro país"
+      },
+      "article": {
+        "title": "Enviar um texto",
+        "subject": "Proposta de artigo"
+      }
+    },
+    "fields": {
+      "name": "Nome completo",
+      "email": "E-mail",
+      "phone": "Telefone ou WhatsApp",
+      "place": "Cidade e país",
+      "area": "Área em que quer ajudar",
+      "period": "Quando e por quanto tempo",
+      "languages": "Idiomas que você fala",
+      "experience": "Sua formação e experiência",
+      "reference": "Quem recomenda você",
+      "message": "Mensagem",
+      "group": "Nome do grupo",
+      "people": "Quantas pessoas",
+      "plan": "O que o grupo quer fazer",
+      "church": "Nome da igreja",
+      "interest": "Como podemos ajudar",
+      "organization": "Nome da organização",
+      "support": "Tipo de apoio",
+      "bio": "Sobre você, em uma frase",
+      "theme": "Tema",
+      "title": "Título",
+      "text": "Texto ou resumo"
+    },
+    "hints": {
+      "period": "Por exemplo: de outubro a dezembro",
+      "reference": "Um membro da AAEGB, uma organização parceira ou a sua igreja",
+      "plan": "Por exemplo: aulas, saúde, obras, atividades com crianças",
+      "bio": "Aparece junto do texto, se ele for publicado",
+      "text": "Pode ser o texto completo ou só a ideia"
+    },
+    "options": {
+      "area": [
+        "Ensino e formação de professores",
+        "Educação infantil",
+        "Biblioteca",
+        "Casa do Estudante",
+        "Rádio e comunicação",
+        "Informática",
+        "Alfaiataria",
+        "Saúde",
+        "Cozinha e hospitalidade",
+        "Administração e tesouraria",
+        "Trabalho religioso",
+        "Outra"
+      ],
+      "interest": [
+        "Receber fotos e relatório para apresentar o projeto",
+        "Marcar uma conversa online com a equipe",
+        "Apoiar um projeto regularmente",
+        "Enviar voluntários",
+        "Outro assunto"
+      ],
+      "support": [
+        "Apoio financeiro a um projeto",
+        "Equipamentos, livros ou materiais",
+        "Serviços ou conhecimento técnico",
+        "Envio de voluntários",
+        "Outro"
+      ],
+      "theme": [
+        "Cuidado com o próximo",
+        "Ação humanitária",
+        "Educação",
+        "Vida em Cacine",
+        "Experiência de voluntariado",
+        "Outro"
+      ]
+    },
+    "sponsor_now": "Já quer adotar?",
+    "sponsor_link": "Veja os valores e o PIX"
+  },
+  "articles": {
+    "h1": "Artigos",
+    "lead": "Textos sobre cuidado com o próximo, educação e ação humanitária, escritos por quem caminha com a AAEGB.",
+    "empty": "Os primeiros textos estão em preparação.",
+    "back": "Todos os artigos",
+    "missing": "Este artigo não foi encontrado",
+    "untranslated": "Este artigo ainda não foi traduzido para o português.",
+    "write_title": "Escreva para nós",
+    "write_text": "Você viveu ou estudou algo que ajuda outras pessoas a cuidar do próximo? Envie seu texto ou a sua ideia.",
+    "rules": [
+      "O texto precisa ser seu e respeitar todas as pessoas citadas.",
+      "Não identifique crianças pelo nome e só mande fotos com autorização.",
+      "Cite a fonte de números e fatos.",
+      "A equipe lê cada proposta e combina os ajustes com você antes de publicar.",
+      "Se o texto for aceito, a equipe cuida da tradução para os outros idiomas do site."
+    ]
+  },
+  "load_error": {
+    "title": "Não foi possível abrir esta página",
+    "reload": "Recarregar"
+  }
+}

@@ -47,6 +47,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .skip-link { position: absolute; left: -999px; top: 0; z-index: 30; background: var(--white); padding: 12px 20px; }
 .skip-link:focus { left: 0; }
 main:focus { outline: none; }
+.page-loading { min-height: 100vh; }
 
 /* Botões */
 .button {
@@ -82,7 +83,7 @@ main:focus { outline: none; }
 .lang-selector button[aria-pressed='true'] { color: var(--green); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .menu-toggle { display: none; width: 48px; height: 48px; padding: 12px; border: 0; background: none; cursor: pointer; }
 
-@media (max-width: 940px) {
+@media (max-width: 1120px) {
   .menu-toggle { display: block; order: 1; margin-right: -12px; }
   .header-inner { gap: 8px; }
   .site-nav {
@@ -192,29 +193,17 @@ main:focus { outline: none; }
 
 /* Doar */
 .donate { background: var(--yellow); }
-.donate-inner { display: grid; gap: 40px clamp(40px, 7vw, 104px); align-items: start; }
-.amounts { margin: 24px 0 0; }
-@media (min-width: 900px) { .amounts { margin-bottom: 24px; } }
-.amounts li { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: baseline; padding: 10px 0; border-top: 1px solid rgb(18 36 28 / 0.3); }
-.amounts strong { font-family: var(--display); font-size: 1.5rem; }
-.steps { margin: 0 0 24px; padding-left: 22px; list-style: decimal; }
-.steps li { padding: 4px 0 4px 6px; }
-.donate-inner p + p { margin-top: 16px; }
 /* O bolso do uniforme: remendo branco com a barra verde em cima */
 .pocket { background: var(--white); border-top: 20px solid var(--green); border-radius: 4px 4px 18px 18px; padding: clamp(24px, 3vw, 36px); }
 .pocket h2, .pocket h3 { font-size: 1.5rem; }
 .pocket h3:not(:first-child) { margin-top: 28px; font-size: 1.125rem; }
+.pocket h2 + p { margin-top: 8px; }
+.pocket p + .button { margin-top: 16px; }
+.pocket .button + .form-note { margin-top: 16px; }
 .pix-key { margin: 16px 0 20px; }
 .pix-key span { display: block; color: var(--ink-soft); }
 .pix-key strong { display: block; white-space: nowrap; font-family: var(--display); font-size: clamp(1.25rem, 5.4vw, 1.625rem); letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
 .holder { color: var(--ink-soft); margin-top: 8px; }
-.receipt-address { margin: 8px 0 12px; overflow-wrap: anywhere; }
-.pocket-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 20px; padding-top: 12px; border-top: 1px solid var(--line); }
-.pocket-links a { padding: 8px 0; }
-@media (min-width: 900px) {
-  .donate-inner { grid-template-columns: 7fr 5fr; grid-template-rows: auto 1fr; row-gap: 0; }
-  .donate-inner .pocket { grid-area: 1 / 2 / 3; }
-}
 
 /* Depoimento e vídeo */
 .story { display: grid; gap: 40px clamp(40px, 7vw, 104px); align-items: center; }
@@ -270,11 +259,6 @@ summary { padding: 16px 0; cursor: pointer; font-family: var(--display); font-we
 .form-ready a, .form-note a { overflow-wrap: anywhere; }
 .form-ready pre { margin: 16px 0; padding: 16px; background: var(--white); border: 1px solid var(--line); border-radius: 6px; font: inherit; white-space: pre-wrap; overflow-wrap: anywhere; }
 
-/* Outras formas de ajudar */
-.join-grid { display: grid; gap: 32px clamp(32px, 5vw, 64px); margin-top: 36px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
-.join-grid article { display: flex; flex-direction: column; align-items: flex-start; border-top: 4px solid var(--yellow); padding-top: 20px; }
-.join-grid p { margin: 10px 0 20px; }
-.join-grid .button { margin-top: auto; }
 
 .dialog { width: min(560px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 0; border: 0; border-radius: 12px; color: var(--ink); }
 .dialog-wide { width: min(1000px, calc(100vw - 32px)); }

@@ -1,8 +1,9 @@
-import { useEffect } from 'react'
+import { Suspense, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { Link } from './components/Link'
+import { LoadBoundary } from './components/LoadBoundary'
 import { useRoute } from './router'
 import { ROUTES } from './routes'
 
@@ -33,7 +34,11 @@ function App() {
       <Header />
       <main id="top" tabIndex={-1}>
         {route ? (
-          route.render(slug)
+          <LoadBoundary key={page}>
+            <Suspense fallback={<div className="page-loading" aria-busy="true" />}>
+              {route.render(slug)}
+            </Suspense>
+          </LoadBoundary>
         ) : (
           <section className="section">
             <h1>{t('not_found.h1')}</h1>

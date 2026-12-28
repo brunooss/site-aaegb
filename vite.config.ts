@@ -1,10 +1,26 @@
-import { readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 
 const SITE = 'https://site-aaegb.web.app'
 
-const pt = JSON.parse(readFileSync(new URL('./src/i18n/locales/pt.json', import.meta.url), 'utf8'))
+const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf8')
+const pt = {
+  ...JSON.parse(read('./src/i18n/locales/pt.json')),
+  ...JSON.parse(read('./src/i18n/locales/pages/pt.json')),
+}
+
+/** Artigos publicados em português; o endereço vem do nome do arquivo. */
+const ARTICLES = readdirSync(new URL('./src/content/artigos', import.meta.url))
+  .filter((file) => /^[a-z0-9-]+\.pt\.md$/.test(file))
+  .map((file) => {
+    const source = read(`./src/content/artigos/${file}`)
+    const meta = (name: string) => new RegExp(`^${name}:(.*)$`, 'm').exec(source)?.[1].trim() ?? ''
+    return [
+      `artigos/${file.replace('.pt.md', '')}`,
+      { title: meta('titulo'), description: meta('resumo') },
+    ] as const
+  })
 
 /** Páginas de `src/routes.tsx`, com o título e o texto que aparecem ao compartilhar o link. */
 const PAGES: Record<string, { title: string; description: string }> = {
@@ -12,7 +28,10 @@ const PAGES: Record<string, { title: string; description: string }> = {
   projetos: { title: pt.nav.projects, description: pt.projects_section.p },
   resultados: { title: pt.nav.results, description: pt.results.p },
   voluntariado: { title: pt.nav.volunteer, description: pt.volunteer_guide.p },
-  doar: { title: pt.donate.h2, description: pt.donate.p },
+  participar: { title: pt.nav.take_part, description: pt.take_part.lead },
+  doar: { title: pt.give.h1, description: pt.give.lead },
+  artigos: { title: pt.nav.articles, description: pt.articles.lead },
+  ...Object.fromEntries(ARTICLES),
 }
 
 const escape = (text: string) =>
@@ -54,7 +73,9 @@ function pageMetadata(): Plugin {
         .replace(/(<title>)[^<]*/, `$1${escape(pt.not_found.h1)} · AAEGB`)
       this.emitFile({ type: 'asset', fileName: '404.html', source: notFound })
 
-      const urls = ['', ...Object.keys(PAGES)].map((path) => `  <url><loc>${SITE}/${path}</loc></url>`)
+      // Sem artigos publicados, a página existe, mas ainda não é divulgada.
+      const listed = Object.keys(PAGES).filter((path) => path !== 'artigos' || ARTICLES.length > 0)
+      const urls = ['', ...listed].map((path) => `  <url><loc>${SITE}/${path}</loc></url>`)
       this.emitFile({
         type: 'asset',
         fileName: 'sitemap.xml',

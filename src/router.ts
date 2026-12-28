@@ -37,3 +37,14 @@ export function useRoute() {
   const [first = '', slug = null] = pathname.split('/').filter(Boolean)
   return { page: `/${first}`, slug }
 }
+
+/** Parte do endereço depois de `?`. */
+export function useSearch() {
+  return useSyncExternalStore(subscribe, () => window.location.search)
+}
+
+/** Atualiza o `?` do endereço sem trocar de página nem rolar a tela. */
+export function replaceSearch(search: string) {
+  window.history.replaceState(null, '', `${window.location.pathname}?${search}`)
+  listeners.forEach((listener) => listener())
+}

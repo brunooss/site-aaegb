@@ -1,8 +1,7 @@
-import type { ReactNode } from 'react'
+import { lazy, type ReactNode } from 'react'
+import { HAS_ARTICLES } from './articles'
 import { About } from './components/About'
-import { Donate } from './components/Donate'
 import { Hero } from './components/Hero'
-import { Join } from './components/Join'
 import { NextStep } from './components/NextStep'
 import { Partners } from './components/Partners'
 import { Paths } from './components/Paths'
@@ -13,7 +12,18 @@ import { Sponsor } from './components/Sponsor'
 import { Story } from './components/Story'
 import { Volunteer } from './components/Volunteer'
 
-type NavKey = 'about' | 'projects' | 'results' | 'volunteer' | 'donate'
+const DonatePage = lazy(() => import('./pages/DonatePage'))
+const TakePartPage = lazy(() => import('./pages/TakePartPage'))
+const ArticlesPage = lazy(() => import('./pages/ArticlesPage'))
+
+type NavKey =
+  | 'about'
+  | 'projects'
+  | 'results'
+  | 'volunteer'
+  | 'take_part'
+  | 'articles'
+  | 'donate'
 
 export interface Route {
   path: string
@@ -79,14 +89,17 @@ export const ROUTES: Route[] = [
     render: () => <Volunteer />,
   },
   {
-    path: '/doar',
-    nav: 'donate',
-    description: 'donate.p',
-    render: () => (
-      <>
-        <Donate />
-        <Join />
-      </>
-    ),
+    path: '/participar',
+    nav: 'take_part',
+    description: 'take_part.lead',
+    render: () => <TakePartPage />,
   },
+  {
+    path: '/artigos',
+    // Fora do menu até o primeiro artigo ser publicado.
+    nav: HAS_ARTICLES ? 'articles' : undefined,
+    description: 'articles.lead',
+    render: (slug) => <ArticlesPage slug={slug} />,
+  },
+  { path: '/doar', nav: 'donate', description: 'give.lead', render: () => <DonatePage /> },
 ]
