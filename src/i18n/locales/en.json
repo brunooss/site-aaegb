@@ -225,7 +225,8 @@
     "address": "Cacine village, Tombali region, Guinea-Bissau. P.O. Box 295, 1001 Bissau Codex",
     "follow": "Follow us",
     "pages": "Pages",
-    "instagram": "Mãos Que Compartilham on Instagram"
+    "instagram": "Mãos Que Compartilham on Instagram",
+    "consent": "Visit statistics"
   },
   "about": {
     "h2": "About us",
@@ -424,5 +425,13 @@
     "projects": "See the projects",
     "results": "See where the support goes",
     "donate": "Sponsor a student"
+  },
+  "consent": {
+    "title": "May we count your visit?",
+    "text": "We use Google Analytics to see which pages are read and to improve the site. It stores cookies on your device and only starts if you accept. The site works the same if you decline.",
+    "accept": "Accept",
+    "deny": "Decline",
+    "now_granted": "Statistics are currently on for this device.",
+    "now_denied": "Statistics are currently off for this device."
   }
 }

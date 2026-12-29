@@ -14,6 +14,8 @@ npm run lint
 
 As variáveis `VITE_FIREBASE_*` (veja `.env.example`) só ligam as estatísticas de visita. O site abre sem elas.
 
+O Google Analytics só carrega depois que a pessoa aceita o aviso (`src/consent.ts`). A escolha pode ser mudada em "Estatísticas de visita", no rodapé.
+
 ## Onde mudar cada coisa
 
 - Páginas: `src/routes.tsx`. Ao criar uma, acrescente também o título e a descrição de compartilhamento em `PAGES`, no `vite.config.ts`.

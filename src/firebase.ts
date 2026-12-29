@@ -1,5 +1,5 @@
 import { initializeApp } from 'firebase/app'
-import { getAnalytics, isSupported } from 'firebase/analytics'
+import { getAnalytics, isSupported, setAnalyticsCollectionEnabled, type Analytics } from 'firebase/analytics'
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
@@ -11,8 +11,13 @@ const firebaseConfig = {
   measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 }
 
-export async function startAnalytics(): Promise<void> {
-  if (!firebaseConfig.apiKey || !firebaseConfig.measurementId) return
-  if (!(await isSupported())) return
-  getAnalytics(initializeApp(firebaseConfig))
+let analytics: Analytics | null = null
+
+/** Liga ou desliga as estatísticas. Só é chamado depois de um aceite. */
+export async function setAnalytics(isAllowed: () => boolean): Promise<void> {
+  if (!analytics) {
+    if (!(await isSupported()) || !isAllowed()) return
+    analytics = getAnalytics(initializeApp(firebaseConfig))
+  }
+  setAnalyticsCollectionEnabled(analytics, isAllowed())
 }

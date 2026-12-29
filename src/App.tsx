@@ -1,5 +1,6 @@
 import { Suspense, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
+import { ConsentNotice } from './components/ConsentNotice'
 import { Footer } from './components/Footer'
 import { Header } from './components/Header'
 import { Link } from './components/Link'
@@ -31,6 +32,7 @@ function App() {
       <a className="skip-link" href="#top">
         {t('nav.skip')}
       </a>
+      <ConsentNotice />
       <Header />
       <main id="top" tabIndex={-1}>
         {route ? (

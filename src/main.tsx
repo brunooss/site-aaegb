@@ -5,6 +5,7 @@ import '@fontsource-variable/atkinson-hyperlegible-next/index.css'
 import './index.css'
 import './i18n'
 import App from './App.tsx'
+import { startConsent } from './consent.ts'
 
 // Aba aberta antes de uma publicação: se um arquivo antigo sumiu, recarrega uma vez.
 window.addEventListener('vite:preloadError', (event) => {
@@ -25,7 +26,5 @@ createRoot(document.getElementById('root')!).render(
   </StrictMode>,
 )
 
-// As estatísticas de visita carregam depois da página e nunca impedem que ela abra.
-import('./firebase.ts')
-  .then(({ startAnalytics }) => startAnalytics())
-  .catch((error: unknown) => console.warn('Analytics indisponível:', error))
+// As estatísticas de visita só carregam com o aceite da pessoa.
+startConsent()
