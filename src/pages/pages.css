@@ -50,6 +50,17 @@ legend { padding: 0; margin-bottom: 12px; font-family: var(--display); font-weig
 .receipt-email { margin-top: 16px; overflow-wrap: anywhere; }
 .give-steps { margin-top: 16px; padding-left: 22px; list-style: decimal; }
 .give-steps li { padding: 4px 0; }
+.sponsorship { padding-block: 0 var(--space); }
+.sponsorship-steps { display: grid; gap: 24px 40px; margin-bottom: 36px; counter-reset: step; }
+.sponsorship-steps li { position: relative; padding: 2px 0 0 52px; counter-increment: step; }
+.sponsorship-steps li::before { content: counter(step); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--green); color: var(--white); font-family: var(--display); font-weight: 700; }
+.sponsorship-steps p { margin-top: 4px; }
+@media (min-width: 760px) { .sponsorship-steps { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px) { .sponsorship-steps { grid-template-columns: repeat(3, 1fr); } }
+.usd-table { margin: 8px 0 20px; }
+.usd-table div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.usd-table dd { font-family: var(--display); font-weight: 700; }
+
 .give-questions { padding-top: 0; }
 .give-questions summary { margin-left: 1.25rem; list-style-position: outside; }
 .give-questions h2 { margin-bottom: 24px; }

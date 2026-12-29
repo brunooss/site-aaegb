@@ -296,7 +296,7 @@
       },
       "tailoring": {
         "title": "Irmã Vicentina & Irmã Lúcia Tailoring Workshop",
-        "text": "Free, ongoing vocational training in tailoring for boys and girls in the Cacine sector."
+        "text": "Free, ongoing vocational training for boys and girls in the Cacine sector, with practical lessons in hand and machine sewing."
       },
       "wells": {
         "title": "Clean Water is Health",
@@ -390,7 +390,8 @@
     "mural": "Map of Guinea-Bissau painted on a school wall, between the words “Land of peace” and “Land of opportunities” in Portuguese",
     "computers": "Students at the desks of the IT School",
     "radio": "Presenter smiling at the microphone in the Voice of Peace Radio studio",
-    "water": "Cacine water point, with a raised tank and the sign of the clean water project"
+    "water": "Cacine water point, with a raised tank and the sign of the clean water project",
+    "tailoring": "Sewing machines at the tailoring workshop, with scissors and thread on the table"
   },
   "paths": {
     "h2": "Get to know the work",
@@ -412,7 +413,7 @@
     }
   },
   "sponsor": {
-    "p": "One gift a year helps with education, health and food. You receive news, letters and photos of the student.",
+    "p": "One gift a year helps support the teachers and maintain the school. You receive a photo of the student and, at the end of the school year, the school's report.",
     "action": "See amounts and donate",
     "instagram": "See it on Instagram"
   },
