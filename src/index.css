@@ -47,6 +47,8 @@ button, input, textarea { font: inherit; color: inherit; }
 .skip-link { position: absolute; left: -999px; top: 0; z-index: 30; background: var(--white); padding: 12px 20px; }
 .skip-link:focus { left: 0; }
 main:focus { outline: none; }
+/* Área de toque de pelo menos 24 px nos links dentro do texto, sem mudar as linhas. */
+main p a:not(.button) { padding-block: 3px; }
 .page-loading { min-height: 100vh; }
 
 /* Botões */

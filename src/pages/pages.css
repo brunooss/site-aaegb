@@ -87,3 +87,7 @@ legend { padding: 0; margin-bottom: 12px; font-family: var(--display); font-weig
 .article-note { color: var(--ink-soft); padding-top: 16px; border-top: 1px solid var(--line); }
 .form-ready:focus { outline: none; }
 .form-ready { scroll-margin-top: 16px; }
+
+.privacy-page section { max-width: 68ch; margin-top: 32px; }
+.privacy-page h2 { margin-bottom: 8px; font-size: 1.5rem; }
+.privacy-page .article-note { max-width: 68ch; margin-top: 40px; }
