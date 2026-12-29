@@ -37,7 +37,7 @@
   },
   "projects_section": {
     "h2": "Vad vi gör i Cacine",
-    "p": "Skolan är hjärtat i arbetet. Runt den finns matsalen, internatet, radion, IT-skolan och de byggen som byborna ber om."
+    "p": "Skolan är hjärtat i arbetet. Runt den finns matsalen, internatet, radion, IT-skolan, skrädderiet och de byggen som byborna ber om."
   },
   "projects": {
     "school": {
@@ -392,7 +392,7 @@
     "computers": "Elever vid datorplatserna i IT-skolan",
     "radio": "Programledare ler vid mikrofonen i Radio Fredens Rösts studio",
     "water": "Vattenposten i Cacine med upphöjd tank och skylten för dricksvattenprojektet",
-    "tailoring": "Symaskiner i skrädderiet, med sax och tråd på bordet"
+    "tailoring": "Elever lär sig sy för hand under en lektion utomhus"
   },
   "paths": {
     "h2": "Lär känna arbetet",
