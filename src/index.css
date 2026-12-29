@@ -286,7 +286,7 @@ body:has(dialog[open]) { overflow: hidden; }
 /* Parceiros */
 .partners { border-top: 1px solid var(--line); }
 .partner-list { display: grid; gap: 28px 32px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); }
-@media (min-width: 760px) { .partner-list { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 760px) { .partner-list { grid-template-columns: repeat(3, 1fr); } }
 .partner-list strong { display: block; font-family: var(--display); font-size: 1.1875rem; font-weight: 600; line-height: 1.25; }
 .partner-list span { color: var(--ink-soft); }
 .other-partners { margin-top: 36px; }
