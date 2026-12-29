@@ -16,7 +16,6 @@ const PARTNER_URLS: (string | null)[] = [
   null,
   'https://www.cacine.se',
   null,
-  null,
 ]
 
 const OTHER_PARTNERS = [
