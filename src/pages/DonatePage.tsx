@@ -208,6 +208,26 @@ export default function DonatePage() {
             <>
               <h2>{t('give.abroad_title')}</h2>
               <p>{t('give.abroad_text')}</p>
+              <h3>{t('give.sweden_title')}</h3>
+              <p>{t('give.sweden_text')}</p>
+              <div className="sweden-links">
+                <a
+                  className="button button-green button-block"
+                  href={LINKS.swedenStudent}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {t('give.sweden_student')}
+                </a>
+                <a
+                  className="button button-outline button-block"
+                  href={LINKS.swedenGift}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  {t('give.sweden_gift')}
+                </a>
+              </div>
               <h3>{t('sponsorship.usd_title')}</h3>
               <dl className="usd-table">
                 {STUDENT_USD.map((value, index) => (

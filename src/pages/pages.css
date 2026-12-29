@@ -57,6 +57,8 @@ legend { padding: 0; margin-bottom: 12px; font-family: var(--display); font-weig
 .sponsorship-steps p { margin-top: 4px; }
 @media (min-width: 760px) { .sponsorship-steps { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1100px) { .sponsorship-steps { grid-template-columns: repeat(3, 1fr); } }
+
+.sweden-links { display: grid; gap: 12px; margin-top: 16px; }
 .usd-table { margin: 8px 0 20px; }
 .usd-table div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .usd-table dd { font-family: var(--display); font-weight: 700; }
