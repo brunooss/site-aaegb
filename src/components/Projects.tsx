@@ -9,13 +9,14 @@ const FEATURED: { key: string; photo: PhotoName }[] = [
   { key: 'more_projects.items.library', photo: 'library' },
   { key: 'more_projects.items.teachers', photo: 'teachers' },
   { key: 'projects.digital', photo: 'computers' },
+  { key: 'more_projects.items.tailoring', photo: 'tailoring' },
   { key: 'projects.radio', photo: 'radio' },
   { key: 'more_projects.items.wells', photo: 'water' },
 ]
 
 const PROJECTS = ['canteen', 'housing', 'sports']
 
-const MORE_PROJECTS = ['tailoring', 'mercy']
+const MORE_PROJECTS = ['mercy']
 
 export function Projects() {
   const { t } = useTranslation()

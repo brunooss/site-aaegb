@@ -8,6 +8,9 @@ export const PIX_RECEIVER = {
 }
 
 /** Os valores de "adote um aluno" ficam em `donate.amounts`, nos arquivos de idioma. */
+/** Os mesmos valores em dólar, da carta da escola aos padrinhos (com os selos do 7º ao 12º ano). */
+export const STUDENT_USD = [17, 27, 31, 45, 53]
+
 export const SUGGESTED_AMOUNTS = [50, 100, 200]
 
 /**

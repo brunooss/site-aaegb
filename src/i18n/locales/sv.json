@@ -297,7 +297,7 @@
       },
       "tailoring": {
         "title": "Skrädderiet Irmã Vicentina & Irmã Lúcia",
-        "text": "Gratis och löpande yrkesutbildning i skrädderi för pojkar och flickor i Cacine-sektorn."
+        "text": "Gratis och löpande yrkesutbildning för pojkar och flickor i Cacine-sektorn, med praktiska lektioner i att sy för hand och på maskin."
       },
       "wells": {
         "title": "Rent vatten är hälsa",
@@ -391,7 +391,8 @@
     "mural": "Karta över Guinea-Bissau målad på en skolvägg, mellan orden ”Fredens land” och ”Möjligheternas land” på portugisiska",
     "computers": "Elever vid datorplatserna i IT-skolan",
     "radio": "Programledare ler vid mikrofonen i Radio Fredens Rösts studio",
-    "water": "Vattenposten i Cacine med upphöjd tank och skylten för dricksvattenprojektet"
+    "water": "Vattenposten i Cacine med upphöjd tank och skylten för dricksvattenprojektet",
+    "tailoring": "Symaskiner i skrädderiet, med sax och tråd på bordet"
   },
   "paths": {
     "h2": "Lär känna arbetet",
@@ -413,7 +414,7 @@
     }
   },
   "sponsor": {
-    "p": "En gåva om året hjälper till med utbildning, hälsa och mat. Du får nyheter och brev från eleven samt bilder på eleven.",
+    "p": "En gåva om året hjälper till att stödja lärarna och underhålla skolan. Du får ett foto på eleven och, i slutet av läsåret, skolans rapport.",
     "action": "Se belopp och ge",
     "instagram": "Se på Instagram"
   },

@@ -297,7 +297,7 @@
       },
       "tailoring": {
         "title": "Alfaiataria Irmã Vicentina & Irmã Lúcia",
-        "text": "Formação profissional gratuita e contínua em alfaiataria para meninos e meninas do setor de Cacine."
+        "text": "Formação profissional gratuita e contínua para meninos e meninas do setor de Cacine, com aulas práticas de costura à mão e à máquina."
       },
       "wells": {
         "title": "Água Potável é Saúde",
@@ -391,7 +391,8 @@
     "mural": "Mapa da Guiné-Bissau pintado numa parede da escola, entre as frases “Terra de paz” e “Terra de oportunidades”",
     "computers": "Turma nas cabines da Escola de Informática",
     "radio": "Locutor sorri ao microfone no estúdio da Rádio Voz de Paz",
-    "water": "Ponto de água de Cacine, com caixa d’água elevada e a placa do projeto Água Potável é Saúde"
+    "water": "Ponto de água de Cacine, com caixa d’água elevada e a placa do projeto Água Potável é Saúde",
+    "tailoring": "Máquinas de costura da alfaiataria, com tesoura e linhas sobre a mesa"
   },
   "paths": {
     "h2": "Conheça o trabalho",
@@ -413,7 +414,7 @@
     }
   },
   "sponsor": {
-    "p": "Uma contribuição por ano ajuda com educação, saúde e alimentação. Você recebe notícias, cartas e fotos do aluno.",
+    "p": "Uma contribuição por ano ajuda a apoiar os educadores e a manter a escola. Você recebe uma foto do aluno e, no fim do ano letivo, o relatório da escola.",
     "action": "Ver valores e doar",
     "instagram": "Ver no Instagram"
   },
