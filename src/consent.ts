@@ -61,6 +61,13 @@ export function clearCookies() {
 
 export function startConsent() {
   apply(state.consent)
+  // A escolha feita em uma aba vale também nas outras que estão abertas.
+  window.addEventListener('storage', (event) => {
+    if (!HAS_ANALYTICS || (event.key !== KEY && event.key !== null)) return
+    const consent = readSaved()
+    update({ consent, isOpen: consent === null })
+    apply(consent)
+  })
 }
 
 export function choose(consent: 'granted' | 'denied') {
