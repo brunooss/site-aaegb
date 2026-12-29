@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { EMAILS, LINKS } from '../contacts'
+import { HAS_ANALYTICS, openConsent } from '../consent'
 import { ROUTES } from '../routes'
 import { Link } from './Link'
 
@@ -43,6 +44,11 @@ export function Footer() {
           <a href={LINKS.youtube} target="_blank" rel="noreferrer">
             YouTube
           </a>
+          {HAS_ANALYTICS && (
+            <button type="button" className="footer-consent" onClick={openConsent}>
+              {t('footer.consent')}
+            </button>
+          )}
         </div>
       </div>
     </footer>

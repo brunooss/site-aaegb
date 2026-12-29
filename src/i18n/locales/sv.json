@@ -225,7 +225,8 @@
     "address": "Cacine, regionen Tombali, Guinea-Bissau. Box 295, 1001 Bissau Codex",
     "follow": "Följ oss",
     "pages": "Sidor",
-    "instagram": "Mãos Que Compartilham på Instagram"
+    "instagram": "Mãos Que Compartilham på Instagram",
+    "consent": "Besöksstatistik"
   },
   "about": {
     "h2": "Om oss",
@@ -424,5 +425,13 @@
     "projects": "Se projekten",
     "results": "Se vart stödet går",
     "donate": "Bli fadder"
+  },
+  "consent": {
+    "title": "Får vi räkna ditt besök?",
+    "text": "Vi använder Google Analytics för att se vilka sidor som läses och förbättra webbplatsen. Tjänsten sparar kakor på din enhet och startar bara om du godkänner. Webbplatsen fungerar likadant om du avböjer.",
+    "accept": "Godkänn",
+    "deny": "Avböj",
+    "now_granted": "Statistiken är just nu på för den här enheten.",
+    "now_denied": "Statistiken är just nu av för den här enheten."
   }
 }

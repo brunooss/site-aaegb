@@ -225,7 +225,8 @@
     "address": "Vila de Cacine, região de Tombali, Guiné-Bissau. Caixa Postal 295, 1001 Bissau Codex",
     "follow": "Acompanhe",
     "pages": "Páginas",
-    "instagram": "Instagram da Mãos Que Compartilham"
+    "instagram": "Instagram da Mãos Que Compartilham",
+    "consent": "Estatísticas de visita"
   },
   "about": {
     "h2": "Quem somos",
@@ -424,5 +425,13 @@
     "projects": "Conheça os projetos",
     "results": "Veja para onde vai o apoio",
     "donate": "Adote um aluno"
+  },
+  "consent": {
+    "title": "Podemos contar sua visita?",
+    "text": "Usamos o Google Analytics para saber quais páginas são lidas e melhorar o site. Ele grava cookies no seu aparelho e só liga se você aceitar. O site funciona igual se você recusar.",
+    "accept": "Aceitar",
+    "deny": "Recusar",
+    "now_granted": "Hoje as estatísticas estão ligadas neste aparelho.",
+    "now_denied": "Hoje as estatísticas estão desligadas neste aparelho."
   }
 }
