@@ -10,6 +10,7 @@ import {
   CARD_LINKS,
   PIX_RECEIVER,
   PURPOSES,
+  STUDENT_USD,
   SUGGESTED_AMOUNTS,
   type Frequency,
   type Purpose,
@@ -51,11 +52,17 @@ export default function DonatePage() {
   const code = pixCode({ ...PIX_RECEIVER, amount: amount ?? undefined })
   const steps = t('give.monthly_steps', { returnObjects: true }) as string[]
   const questions = t('give.questions', { returnObjects: true }) as { q: string; a: string }[]
+  const sponsorSteps = t('sponsorship.steps', { returnObjects: true }) as { h: string; p: string }[]
+  const sponsorQuestions = t('sponsorship.questions', { returnObjects: true }) as {
+    q: string
+    a: string
+  }[]
   const receiptBody = [
     t(`give.purposes.${purpose}`) + (isStudent ? ` (${grades[grade].text})` : ''),
     `${amountText}, ${t(isStudent ? 'give.per_year' : `give.${frequency}`).toLowerCase()}`,
     `${t('give.receipt_name')}: `,
     `${t('give.receipt_phone')}: `,
+    ...(isStudent ? [`${t('sponsorship.receipt_child')}: `] : []),
   ].join('\n')
   const cardLink = origin === 'abroad' ? CARD_LINKS.abroad : CARD_LINKS[plan]
 
@@ -201,6 +208,15 @@ export default function DonatePage() {
             <>
               <h2>{t('give.abroad_title')}</h2>
               <p>{t('give.abroad_text')}</p>
+              <h3>{t('sponsorship.usd_title')}</h3>
+              <dl className="usd-table">
+                {STUDENT_USD.map((value, index) => (
+                  <div key={value}>
+                    <dt>{grades[index].text}</dt>
+                    <dd>US$&nbsp;{value}</dd>
+                  </div>
+                ))}
+              </dl>
               {cardLink && (
                 <a className="button button-red button-block" href={cardLink}>
                   {t('give.card')}
@@ -279,6 +295,29 @@ export default function DonatePage() {
               />
             </>
           )}
+        </div>
+      </div>
+
+      <div className="section sponsorship">
+        <div className="section-head">
+          <h2>{t('sponsorship.title')}</h2>
+          <p className="lead">{t('sponsorship.lead')}</p>
+        </div>
+        <ol className="sponsorship-steps">
+          {sponsorSteps.map(({ h, p }) => (
+            <li key={h}>
+              <h3>{h}</h3>
+              <p>{p}</p>
+            </li>
+          ))}
+        </ol>
+        <div className="give-questions">
+          {sponsorQuestions.map(({ q, a }) => (
+            <details key={q}>
+              <summary>{q}</summary>
+              <p>{a}</p>
+            </details>
+          ))}
         </div>
       </div>
 

@@ -53,7 +53,7 @@
     ],
     "student_title": "Bli fadder via PIX",
     "per_year": "per år",
-    "student_receipt": "Skicka kvittot med namn och telefonnummer så får du nyheter, brev och bilder på eleven.",
+    "student_receipt": "Skicka kvittot med namn och telefonnummer och berätta om du föredrar en pojke eller en flicka. Skolan svarar med ett foto och en presentation av eleven.",
     "more": "Vill du hjälpa på ett annat sätt?",
     "more_link": "Se fler sätt att engagera dig",
     "receipt_name": "Mitt namn",
@@ -142,7 +142,9 @@
       "bio": "Om dig, i en mening",
       "theme": "Ämne",
       "title": "Titel",
-      "text": "Text eller sammanfattning"
+      "text": "Text eller sammanfattning",
+      "child": "Pojke eller flicka",
+      "level": "Skolnivå"
     },
     "hints": {
       "period": "Till exempel: oktober till december",
@@ -187,6 +189,17 @@
         "Livet i Cacine",
         "Erfarenheter som volontär",
         "Annat"
+      ],
+      "child": [
+        "Pojke",
+        "Flicka",
+        "Spelar ingen roll"
+      ],
+      "level": [
+        "Förskola",
+        "Grundskola",
+        "Gymnasium",
+        "Där behovet är störst"
       ]
     },
     "sponsor_now": "Vill du bli fadder nu?",
@@ -212,5 +225,55 @@
   "load_error": {
     "title": "Sidan kunde inte öppnas",
     "reload": "Ladda om"
+  },
+  "sponsorship": {
+    "title": "Så fungerar det att bli fadder",
+    "lead": "Programmet drivs av Escola Betel och gåvan är årlig. Skolan inbjuder dig att be för eleven och följa med tills studierna är klara.",
+    "usd_title": "Bli fadder: belopp per år",
+    "receipt_child": "Jag föredrar pojke, flicka eller spelar ingen roll",
+    "steps": [
+      {
+        "h": "Välj",
+        "p": "Berätta för skolan om du föredrar en pojke eller en flicka och vilken skolnivå."
+      },
+      {
+        "h": "Ge senast den 30 september",
+        "p": "Gåvan är årlig. Skicka kvittot efter överföringen så att skolan kan registrera den."
+      },
+      {
+        "h": "Lär känna eleven",
+        "p": "När betalningen är bekräftad får du ett foto och en presentation av eleven via e-post eller WhatsApp."
+      },
+      {
+        "h": "Följ året",
+        "p": "I slutet av läsåret skickar skolan en allmän rapport om de viktigaste aktiviteterna."
+      },
+      {
+        "h": "Förnya",
+        "p": "Senast i slutet av augusti frågar skolan om du vill fortsätta. När eleven skrivs in på nytt får du ett nytt foto."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Får jag nyheter om eleven under året?",
+        "a": "Nej. Teamet är litet och kan inte skicka foton eller rapporter om varje elev under året. Du får ett foto i början och vid förnyelsen, och den allmänna rapporten i slutet av läsåret."
+      },
+      {
+        "q": "Vad händer om eleven slutar?",
+        "a": "Om eleven slutar studera eller flyttar går det redan betalda beloppet till en annan elev i samma situation."
+      },
+      {
+        "q": "Vad används pengarna till?",
+        "a": "De stödjer lärarna och underhållet av skolan. Även familjerna i Guinea-Bissau bidrar. Ibland går en del till elever som inte kan betala, eller till Studenthuset för hygienartiklar och sjukvård."
+      },
+      {
+        "q": "Kan jag ge mer eller skicka en present?",
+        "a": "Ja. Skolan lämnar över den till eleven och skickar ett foto från överlämningen. Presenter skickas med post, märkta med elevens namn: Amigos das Escolas da Guiné-Bissau, A/C José Valberto Teixeira Oliveira, Caixa Postal 295, Guinea-Bissau, Västafrika (via Portugal)."
+      },
+      {
+        "q": "Måste jag hålla kontakt med eleven?",
+        "a": "Nej. Om du inte vill ha direkt kontakt skickar skolan bara de nödvändigaste handlingarna."
+      }
+    ]
   }
 }

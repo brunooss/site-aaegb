@@ -82,7 +82,15 @@ export const FORMS = {
   },
   student: {
     to: EMAILS.school,
-    fields: [NAME, EMAIL, PHONE, PLACE, MESSAGE],
+    fields: [
+      NAME,
+      EMAIL,
+      PHONE,
+      PLACE,
+      { name: 'child', type: 'select', required: true },
+      { name: 'level', type: 'select', required: true },
+      MESSAGE,
+    ],
   },
   pray: {
     to: EMAILS.association,

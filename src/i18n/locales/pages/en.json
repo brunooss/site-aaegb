@@ -53,7 +53,7 @@
     ],
     "student_title": "Sponsor a student by PIX",
     "per_year": "per year",
-    "student_receipt": "Send the receipt with your name and phone number to receive news, letters and photos of the student.",
+    "student_receipt": "Send the receipt with your name and phone number, and say whether you prefer a boy or a girl. The school replies with a photo and an introduction to the student.",
     "more": "Want to help in another way?",
     "more_link": "See other ways to get involved",
     "receipt_name": "My name",
@@ -142,7 +142,9 @@
       "bio": "About you, in one sentence",
       "theme": "Topic",
       "title": "Title",
-      "text": "Text or summary"
+      "text": "Text or summary",
+      "child": "Boy or girl",
+      "level": "School level"
     },
     "hints": {
       "period": "For example: October to December",
@@ -187,6 +189,17 @@
         "Life in Cacine",
         "Volunteering experience",
         "Other"
+      ],
+      "child": [
+        "Boy",
+        "Girl",
+        "No preference"
+      ],
+      "level": [
+        "Early years",
+        "Primary",
+        "Secondary",
+        "Where the need is greatest"
       ]
     },
     "sponsor_now": "Ready to sponsor?",
@@ -212,5 +225,55 @@
   "load_error": {
     "title": "This page could not be opened",
     "reload": "Reload"
+  },
+  "sponsorship": {
+    "title": "How sponsoring a student works",
+    "lead": "The programme is run by Escola Betel, and the gift is yearly. The school invites you to pray for the student and to walk alongside them until they finish their studies.",
+    "usd_title": "Sponsor a student: amount per year",
+    "receipt_child": "I prefer a boy, a girl or no preference",
+    "steps": [
+      {
+        "h": "Choose",
+        "p": "Tell the school whether you prefer a boy or a girl, and which school level."
+      },
+      {
+        "h": "Give by 30 September",
+        "p": "The gift is yearly. After the transfer, send the receipt so the school can record it."
+      },
+      {
+        "h": "Meet the student",
+        "p": "Once the payment is confirmed, you receive a photo and an introduction to the student by email or WhatsApp."
+      },
+      {
+        "h": "Follow the year",
+        "p": "At the end of the school year, the school sends a general report on its main activities."
+      },
+      {
+        "h": "Renew",
+        "p": "By the end of August, the school asks whether you want to continue. When enrolment is renewed, you receive an updated photo."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Will I get news of the student during the year?",
+        "a": "No. The team is small and cannot send photos or reports on each student during the year. You receive a photo at the start and at renewal, and the general report at the end of the school year."
+      },
+      {
+        "q": "What if the student leaves the school?",
+        "a": "If they stop studying or move to another town, the amount already paid goes to another student in the same situation."
+      },
+      {
+        "q": "What is the money used for?",
+        "a": "It supports the teachers and the upkeep of the school. Guinean families contribute too. Sometimes part of it helps students who cannot pay, or supports the Student House with hygiene supplies and medical care."
+      },
+      {
+        "q": "Can I give more or send a present?",
+        "a": "Yes. The school hands it to the student and sends you a photo of the delivery. Presents go by post, marked with the student's name: Amigos das Escolas da Guiné-Bissau, A/C José Valberto Teixeira Oliveira, Caixa Postal 295, Guinea-Bissau, West Africa (via Portugal)."
+      },
+      {
+        "q": "Do I have to keep in touch with the student?",
+        "a": "No. If you prefer not to have direct contact, the school sends only the essential documents."
+      }
+    ]
   }
 }

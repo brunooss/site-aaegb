@@ -53,7 +53,7 @@
     ],
     "student_title": "Adote um aluno por PIX",
     "per_year": "por ano",
-    "student_receipt": "Envie o comprovante com seu nome e telefone para receber notícias, cartas e fotos do aluno.",
+    "student_receipt": "Envie o comprovante com seu nome e telefone, e diga se prefere menino ou menina. A escola responde com uma foto e a apresentação do aluno.",
     "more": "Quer ajudar de outro jeito?",
     "more_link": "Veja outras formas de participar",
     "receipt_name": "Meu nome",
@@ -142,7 +142,9 @@
       "bio": "Sobre você, em uma frase",
       "theme": "Tema",
       "title": "Título",
-      "text": "Texto ou resumo"
+      "text": "Texto ou resumo",
+      "child": "Menino ou menina",
+      "level": "Nível escolar"
     },
     "hints": {
       "period": "Por exemplo: de outubro a dezembro",
@@ -187,6 +189,17 @@
         "Vida em Cacine",
         "Experiência de voluntariado",
         "Outro"
+      ],
+      "child": [
+        "Menino",
+        "Menina",
+        "Tanto faz"
+      ],
+      "level": [
+        "Educação infantil",
+        "Ensino básico",
+        "Ensino secundário",
+        "Onde houver mais necessidade"
       ]
     },
     "sponsor_now": "Já quer adotar?",
@@ -212,5 +225,55 @@
   "load_error": {
     "title": "Não foi possível abrir esta página",
     "reload": "Recarregar"
+  },
+  "sponsorship": {
+    "title": "Como funciona o Adote um aluno",
+    "lead": "O programa é da Escola Betel, e a contribuição é anual. A escola convida você a orar pelo aluno e a caminhar com ele até o fim dos estudos.",
+    "usd_title": "Adote um aluno: valor por ano",
+    "receipt_child": "Prefiro menino, menina ou tanto faz",
+    "steps": [
+      {
+        "h": "Escolha",
+        "p": "Diga à escola se prefere menino ou menina e o nível escolar."
+      },
+      {
+        "h": "Contribua até 30 de setembro",
+        "p": "A contribuição é anual. Depois de transferir, envie o comprovante para a escola registrar."
+      },
+      {
+        "h": "Conheça o aluno",
+        "p": "Com o pagamento confirmado, você recebe por e-mail ou WhatsApp uma foto e a apresentação do aluno."
+      },
+      {
+        "h": "Acompanhe o ano",
+        "p": "No fim do ano letivo, a escola envia um relatório geral com as principais atividades."
+      },
+      {
+        "h": "Renove",
+        "p": "Até o fim de agosto, a escola pergunta se você quer continuar. Na renovação da matrícula, você recebe uma foto atualizada."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Recebo notícias do aluno durante o ano?",
+        "a": "Não. A equipe é pequena e não consegue enviar fotos nem relatórios de cada aluno ao longo do ano. Você recebe a foto no início e na renovação, e o relatório geral no fim do ano letivo."
+      },
+      {
+        "q": "E se o aluno sair da escola?",
+        "a": "Se ele parar de estudar ou mudar de cidade, o valor já pago passa para outro aluno na mesma situação."
+      },
+      {
+        "q": "Para que serve o valor?",
+        "a": "Ele apoia os educadores e a manutenção da escola. As famílias guineenses também contribuem. Às vezes, parte do valor atende alunos que não conseguem pagar ou apoia a Casa do Estudante, com higiene e assistência médica."
+      },
+      {
+        "q": "Posso doar mais ou mandar um presente?",
+        "a": "Pode. A escola entrega ao aluno e envia uma foto da entrega. Presentes vão pelo correio, com o nome do aluno: Amigos das Escolas da Guiné-Bissau, A/C José Valberto Teixeira Oliveira, Caixa Postal 295, Guiné-Bissau, África Ocidental (via Portugal)."
+      },
+      {
+        "q": "Preciso manter contato com o aluno?",
+        "a": "Não. Se você preferir não ter contato direto, a escola envia só a documentação essencial."
+      }
+    ]
   }
 }
