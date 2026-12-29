@@ -209,10 +209,6 @@
       "Om texten antas ordnar teamet översättningen till webbplatsens övriga språk."
     ]
   },
-  "load_error": {
-    "title": "Sidan kunde inte öppnas",
-    "reload": "Ladda om"
-  },
   "privacy": {
     "h1": "Integritet",
     "lead": "Kort om vad webbplatsen gör med dina uppgifter.",
@@ -245,5 +241,9 @@
     "contact_title": "Dina uppgifter",
     "contact": "Vill du veta vilka uppgifter vi har om dig, eller rätta eller radera dem? Skriv till",
     "updated": "Uppdaterad den 29 december 2026."
+  },
+  "load_error": {
+    "title": "Sidan kunde inte öppnas",
+    "reload": "Ladda om"
   }
 }

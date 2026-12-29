@@ -209,10 +209,6 @@
       "If your text is accepted, the team takes care of translating it into the site's other languages."
     ]
   },
-  "load_error": {
-    "title": "This page could not be opened",
-    "reload": "Reload"
-  },
   "privacy": {
     "h1": "Privacy",
     "lead": "What this site does with your data, in a few words.",
@@ -245,5 +241,9 @@
     "contact_title": "Your data",
     "contact": "To find out what data we hold about you, or to correct or delete it, write to",
     "updated": "Updated on 29 December 2026."
+  },
+  "load_error": {
+    "title": "This page could not be opened",
+    "reload": "Reload"
   }
 }
