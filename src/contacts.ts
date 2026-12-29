@@ -13,6 +13,9 @@ export const LINKS = {
   youtube: 'https://www.youtube.com/channel/UCWhKQkB8Q7U8QULtUKTv9-Q',
   schoolMap: 'https://www.google.com/maps/search/?api=1&query=11.1225534%2C-15.0150843',
   census: 'https://www.odemocratagb.com/?p=59408',
+  /** Cacineföreningen, na Suécia: recebe por Swish e bankgiro. */
+  swedenStudent: 'https://cacine.se/stodja-ett-barns-skolgang/',
+  swedenGift: 'https://cacine.se/engagera-dig/ge-en-gava/',
   videoId: 'nInRgZrVanc',
 } as const
 
