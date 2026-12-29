@@ -17,7 +17,7 @@ export const PHOTOS = {
   computers: { base: '/images/fotos/informatica', widths: [320, 800, 1600], width: 1600, height: 1200 },
   radio: { base: '/images/fotos/radio', widths: [320, 800, 1600], width: 1600, height: 1200 },
   water: { base: '/images/fotos/agua', widths: [320, 800, 1600], width: 1600, height: 900 },
-  tailoring: { base: '/images/fotos/alfaiataria', widths: [320, 700, 1400], width: 1400, height: 1050 },
+  tailoring: { base: '/images/fotos/alfaiataria-aula', widths: [320, 700, 1400], width: 1400, height: 1009 },
   english: { base: '/images/fotos/ingles', widths: [700, 1400], width: 1400, height: 1050 },
 } satisfies Record<string, PhotoSource>
 
