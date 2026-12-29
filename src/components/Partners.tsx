@@ -12,7 +12,8 @@ const PARTNER_URLS: (string | null)[] = [
   LINKS.instagram,
   'https://sermaisvalia.org',
   'https://mundoasorrir.org',
-  'https://gondviselesalapitvany.hu',
+  // Gondviselés: o site deles foi invadido (visto em 29/12/2026). Religar quando estiver limpo.
+  null,
   'https://www.cacine.se',
   null,
   null,

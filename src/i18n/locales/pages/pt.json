@@ -212,5 +212,38 @@
   "load_error": {
     "title": "Não foi possível abrir esta página",
     "reload": "Recarregar"
+  },
+  "privacy": {
+    "h1": "Privacidade",
+    "lead": "O que este site faz com os seus dados, em poucas palavras.",
+    "sections": [
+      {
+        "h": "Formulários",
+        "p": "Os formulários preparam uma mensagem no seu programa de e-mail. O site não guarda o que você escreve. Se você enviar, a mensagem chega à caixa de e-mail da associação ou da Escola Betel, que a usa para responder ao seu contato."
+      },
+      {
+        "h": "Doações",
+        "p": "O pagamento acontece só no app do seu banco. O site não vê nem guarda dados da sua conta. Se você enviar o comprovante, ele chega por e-mail à Escola Betel."
+      },
+      {
+        "h": "Estatísticas de visita",
+        "p": "O Google Analytics só liga se você aceitar. Ele grava cookies no seu aparelho e envia ao Google dados como as páginas visitadas e o tipo de aparelho. Você pode mudar a escolha quando quiser, em \"Estatísticas de visita\", no rodapé."
+      },
+      {
+        "h": "O que fica no seu aparelho",
+        "p": "O site guarda no seu navegador o idioma escolhido e a sua resposta sobre as estatísticas. Você pode apagar isso ao limpar os dados do navegador."
+      },
+      {
+        "h": "Serviços de outras empresas",
+        "p": "O site fica hospedado no Firebase, do Google, que recebe dados técnicos da conexão, como o endereço IP. O vídeo da página inicial vem do YouTube e só carrega quando você toca para assistir. Links para outros sites seguem as regras de cada um."
+      },
+      {
+        "h": "Fotos",
+        "p": "Não identificamos crianças pelo nome nas fotos. Se você aparece em uma foto, ou é responsável por alguém que aparece, e quer que ela saia do site, escreva para nós."
+      }
+    ],
+    "contact_title": "Seus dados",
+    "contact": "Para saber que dados seus temos, corrigir ou apagar, escreva para",
+    "updated": "Atualizado em 29 de dezembro de 2026."
   }
 }

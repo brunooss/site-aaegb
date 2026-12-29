@@ -66,8 +66,9 @@ export function Header() {
           aria-label={t('nav.label')}
         >
           {ROUTES.map(
-            ({ path, nav }) =>
+            ({ path, nav, listed }) =>
               nav &&
+              !listed &&
               nav !== 'donate' && (
                 <Link
                   key={path}

@@ -18,8 +18,9 @@ export function Footer() {
         <nav className="footer-pages" aria-label={t('footer.pages')}>
           <h2>{t('footer.pages')}</h2>
           {ROUTES.map(
-            ({ path, nav }) =>
-              nav && (
+            ({ path, nav, listed }) =>
+              nav &&
+              listed !== 'nowhere' && (
                 <Link key={path} to={path}>
                   {t(`nav.${nav}`)}
                 </Link>

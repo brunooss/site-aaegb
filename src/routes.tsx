@@ -15,6 +15,7 @@ import { Volunteer } from './components/Volunteer'
 const DonatePage = lazy(() => import('./pages/DonatePage'))
 const TakePartPage = lazy(() => import('./pages/TakePartPage'))
 const ArticlesPage = lazy(() => import('./pages/ArticlesPage'))
+const PrivacyPage = lazy(() => import('./pages/PrivacyPage'))
 
 type NavKey =
   | 'about'
@@ -24,11 +25,14 @@ type NavKey =
   | 'take_part'
   | 'articles'
   | 'donate'
+  | 'privacy'
 
 export interface Route {
   path: string
   /** Nome em `nav`, usado no menu, no rodapé e no título da aba. A abertura não tem. */
   nav?: NavKey
+  /** Onde o link aparece. Sem isto, no menu e no rodapé. */
+  listed?: 'footer' | 'nowhere'
   /** Caminho, nos textos, da descrição para buscadores. */
   description?: string
   /** `slug` é o segundo nível do endereço, como em `/artigos/meu-texto`. */
@@ -97,9 +101,17 @@ export const ROUTES: Route[] = [
   {
     path: '/artigos',
     // Fora do menu até o primeiro artigo ser publicado.
-    nav: HAS_ARTICLES ? 'articles' : undefined,
+    nav: 'articles',
+    listed: HAS_ARTICLES ? undefined : 'nowhere',
     description: 'articles.lead',
     render: (slug) => <ArticlesPage slug={slug} />,
   },
   { path: '/doar', nav: 'donate', description: 'give.lead', render: () => <DonatePage /> },
+  {
+    path: '/privacidade',
+    nav: 'privacy',
+    listed: 'footer',
+    description: 'privacy.lead',
+    render: () => <PrivacyPage />,
+  },
 ]

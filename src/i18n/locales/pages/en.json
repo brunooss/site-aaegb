@@ -212,5 +212,38 @@
   "load_error": {
     "title": "This page could not be opened",
     "reload": "Reload"
+  },
+  "privacy": {
+    "h1": "Privacy",
+    "lead": "What this site does with your data, in a few words.",
+    "sections": [
+      {
+        "h": "Forms",
+        "p": "The forms prepare a message in your email app. The site does not store what you write. If you send it, the message reaches the mailbox of the association or of Escola Betel, which uses it to reply to you."
+      },
+      {
+        "h": "Donations",
+        "p": "The payment happens only in your bank's app. The site does not see or store your account details. If you send the receipt, it reaches Escola Betel by email."
+      },
+      {
+        "h": "Visit statistics",
+        "p": "Google Analytics is only switched on if you accept. It stores cookies on your device and sends Google data such as the pages you visit and your type of device. You can change your choice at any time under \"Visit statistics\" at the bottom of the page."
+      },
+      {
+        "h": "What stays on your device",
+        "p": "The site saves in your browser the language you chose and your answer about statistics. You can remove this by clearing your browser data."
+      },
+      {
+        "h": "Services from other companies",
+        "p": "The site is hosted on Firebase, by Google, which receives technical connection data such as the IP address. The video on the home page comes from YouTube and only loads when you press to watch it. Links to other sites follow the rules of each site."
+      },
+      {
+        "h": "Photos",
+        "p": "We do not identify children by name in photos. If you appear in a photo, or are responsible for someone who does, and want it removed from the site, write to us."
+      }
+    ],
+    "contact_title": "Your data",
+    "contact": "To find out what data we hold about you, or to correct or delete it, write to",
+    "updated": "Updated on 29 December 2026."
   }
 }

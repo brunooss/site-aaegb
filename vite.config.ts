@@ -31,6 +31,7 @@ const PAGES: Record<string, { title: string; description: string }> = {
   participar: { title: pt.nav.take_part, description: pt.take_part.lead },
   doar: { title: pt.give.h1, description: pt.give.lead },
   artigos: { title: pt.nav.articles, description: pt.articles.lead },
+  privacidade: { title: pt.privacy.h1, description: pt.privacy.lead },
   ...Object.fromEntries(ARTICLES),
 }
 

@@ -212,5 +212,38 @@
   "load_error": {
     "title": "Sidan kunde inte öppnas",
     "reload": "Ladda om"
+  },
+  "privacy": {
+    "h1": "Integritet",
+    "lead": "Kort om vad webbplatsen gör med dina uppgifter.",
+    "sections": [
+      {
+        "h": "Formulär",
+        "p": "Formulären förbereder ett meddelande i ditt e-postprogram. Webbplatsen sparar inte det du skriver. Om du skickar meddelandet kommer det till föreningens eller Escola Betels e-post och används för att svara dig."
+      },
+      {
+        "h": "Gåvor",
+        "p": "Betalningen sker bara i din banks app. Webbplatsen varken ser eller sparar dina kontouppgifter. Om du skickar kvittot kommer det till Escola Betel via e-post."
+      },
+      {
+        "h": "Besöksstatistik",
+        "p": "Google Analytics slås bara på om du godkänner det. Tjänsten sparar kakor på din enhet och skickar uppgifter till Google, till exempel vilka sidor du besöker och vilken typ av enhet du använder. Du kan ändra ditt val när du vill under \"Besöksstatistik\" längst ned på sidan."
+      },
+      {
+        "h": "Det som sparas på din enhet",
+        "p": "Webbplatsen sparar ditt språkval och ditt svar om statistiken i webbläsaren. Du kan ta bort det genom att rensa webbläsarens data."
+      },
+      {
+        "h": "Tjänster från andra företag",
+        "p": "Webbplatsen ligger på Firebase, som drivs av Google och tar emot tekniska uppgifter om anslutningen, till exempel IP-adressen. Filmen på startsidan kommer från YouTube och laddas först när du väljer att titta. För länkar till andra webbplatser gäller deras egna regler."
+      },
+      {
+        "h": "Bilder",
+        "p": "Vi anger inte barns namn i samband med bilder. Om du syns på en bild, eller ansvarar för någon som gör det, och vill att den tas bort kan du skriva till oss."
+      }
+    ],
+    "contact_title": "Dina uppgifter",
+    "contact": "Vill du veta vilka uppgifter vi har om dig, eller rätta eller radera dem? Skriv till",
+    "updated": "Uppdaterad den 29 december 2026."
   }
 }
